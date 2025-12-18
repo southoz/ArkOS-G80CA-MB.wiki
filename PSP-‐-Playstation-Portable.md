@@ -1,3 +1,31 @@
+# Controls - PPSSPP Standalone (SDL and GO Version)
+***
+## Odroid Go Super
+![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
+### General
+* 0 - B Button (Right)
+* 1 - A Button (Bottom)
+* 2 - X Button (Top)
+* 3 - Y Button (Left)
+* 4 - L1 Button
+* 5 - R1 Button
+* 8 - D-Pad Up
+* 9 - D-Pad Down
+* 10 - D-Pad Left
+* 11 - D-Pad Right
+* 12 - Select Button
+* 13 - Start Button
+* A0- - Left X Axis minus (Left)
+* A0+ - Left X Axis plus (Right)
+* A1- - Left Y Axis minus (Up)
+* A1+ - Left Y Axis plus (Down)
+### Hotkeys in combination with 12 (Select)
+* L3 + R3 - PPSSPP Menu
+* L2 - Save State
+* R2 - Load State
+* Start + Select - Quit PPSSPP
+***
+
 `[ControlMapping]
 Up = 10-19
 Down = 10-20
