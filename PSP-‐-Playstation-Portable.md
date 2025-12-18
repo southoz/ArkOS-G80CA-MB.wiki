@@ -2,31 +2,39 @@
 ***
 ## Controls
 ![](https://wiki.recalbox.com/tutorials/controllers/controllers/use-psp-as-controller/psp-config.png)
-### General
-* 0 - B Button (Right)
-* 1 - A Button (Bottom)
-* 2 - X Button (Top)
-* 3 - Y Button (Left)
-* 4 - L1 Button
-* 5 - R1 Button
-* 8 - D-Pad Up
-* 9 - D-Pad Down
-* 10 - D-Pad Left
-* 11 - D-Pad Right
-* 12 - Select Button
-* 13 - Start Button
-* A0- - Left X Axis minus (Left)
-* A0+ - Left X Axis plus (Right)
-* A1- - Left Y Axis minus (Up)
-* A1+ - Left Y Axis plus (Down)
-### Hotkeys in combination with 12 (Select)
+
+### Emulator Game Controls
+
+| PSP         | G80CA-MB                     |
+|-------------|------------------------------|
+| Circle      | B Button (Right)             |
+| Square      | A Button (Bottom)            |
+| Triangle    | X Button (Top)               |
+| Square      | Y Button (Left)              |
+| Left        | L1 Button                    |
+| Right       | R1 Button                    |
+| D-Pad Up    | D-Pad Up                     |
+| D-Pad Down  | D-Pad Down                   |
+| D-Pad Left  | D-Pad Left                   |
+| D-Pad Right | D-Pad Right                  |
+| Select      | Select Button                |
+| Start       | Start Button                 |
+| Nub Up      | Left Analogue Up             |
+| Nub Down    | Left Analogue Down           |
+| Nub Left    | Left Analogue Left           |
+| Nub Right   | Left Analogue Right          |
+
+***
+
+### Emulator Controls
 * L3 + R3 - PPSSPP Menu
 * L2 - Save State
 * R2 - Load State
 * Start + Select - Quit PPSSPP
-***
 
-`[ControlMapping]
+***
+### control.ini
+```[ControlMapping]
 Up = 10-19
 Down = 10-20
 Left = 10-21
@@ -51,4 +59,4 @@ Pause = 10-107:10-106
 Rewind = 1-67
 Save State = 10-4008
 Load State = 10-4010
-Exit App = 10-197:10-196`
+Exit App = 10-197:10-196
