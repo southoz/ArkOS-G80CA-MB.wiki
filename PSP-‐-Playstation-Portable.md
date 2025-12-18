@@ -55,8 +55,9 @@ The PPSSPP controls service has been disabled when using the default emulator. T
 | Menu Left   | D-Pad Left                   |
 | Menu Right  | D-Pad Right                  |
 
-*** Files and configuration
-## Directories
+*** 
+##Files and configuration
+### Directories
 
 The ppsspp.ini and ppsspp.ini.sdl is installed in /roms/psp/ppsspp/PSP/SYSTEM after the first boot. The source of these files was roms.tar. [AeolusUX](https://github.com/AeolusUX) has moved into /.rm_rom/psp/ppsspp/PSP/SYSTEM, and they remain consistent after the /root/firstboot.sh has finished. There is a backup version of the files stored in /opt/ppsspp/backupofroms folder, but I have not had the time to find the tools script that restores them.
 
