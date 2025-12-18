@@ -1,7 +1,8 @@
-##
+## Emulator Details
 
+Version 1.19.3 [Github](https://github.com/hrydgard/ppsspp)
 ArkOS Details [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp)
-
+The PPSSPP controls services has been disabled when using the default emulator, as the functions that are provided by the service are now included in the emulator.
 
 ***
 ## Controls
@@ -41,6 +42,13 @@ ArkOS Details [Christians GitHub](https://github.com/christianhaitian/arkos/wiki
 | Fast Fwd     | R1 + D-Pad Right             |
 | Rewind       | R1 + D-Pad Left              |
 
+*** Files and configuration
+## Directories
+
+The ppsspp.ini and ppsspp.ini.sdl is installed in /roms/psp/ppsspp/PSP/SYSTEM after the first boot. The source used to be roms.tar, which was deleted after extraction of its files into /rom (EASYROMS). [AeolusUX](https://github.com/AeolusUX) has moved into /.rm_rom/psp/ppsspp/PSP/SYSTEM and they remain consistent after the /root/firstboot.sh has finished. There is a backup version of the files stored in /opt/ppsspp/backupofroms folder, but I have not had the time to find the tools script that restores them.
+
+When emulationstation calls PPSSPPSDL via /use/local/bin/ppsspp.sh to start ppsspp.sh copies /roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini.sdl over /roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini as the ini file is shared with the GO version of PPSSPP. On exit ppsspp.sh copies  roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini back over /roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini.sdl
+
 ### control.ini
 ```[ControlMapping]
 [ControlMapping]
@@ -73,3 +81,4 @@ Rewind = 10-4010:10-21
 Fast-forward = 10-4010:10-22
 Exit App = 10-197:10-196
 Reset = 10-4008:10-4010
+
