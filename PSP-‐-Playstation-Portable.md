@@ -1,7 +1,7 @@
 # PPSSPP Standalone SDL
 ***
 ## Controls
-![](https://github.com/southoz/RetroOZ/blob/main/wiki/images/Buttons_OGS.png)
+![](https://wiki.recalbox.com/tutorials/controllers/controllers/use-psp-as-controller/psp-config.png)
 ### General
 * 0 - B Button (Right)
 * 1 - A Button (Bottom)
