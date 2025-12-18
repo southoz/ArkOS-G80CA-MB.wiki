@@ -1,4 +1,8 @@
-# PPSSPP Standalone SDL
+##
+
+ArkOS Details [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp)
+
+
 ***
 ## Controls
 ![](https://wiki.recalbox.com/tutorials/controllers/controllers/use-psp-as-controller/psp-config.png)
@@ -24,15 +28,12 @@
 | Nub Left    | Left Analogue Left           |
 | Nub Right   | Left Analogue Right          |
 
-***
-
 ### Emulator Controls
 * L3 + R3 - PPSSPP Menu
 * L2 - Save State
 * R2 - Load State
 * Start + Select - Quit PPSSPP
 
-***
 ### control.ini
 ```[ControlMapping]
 Up = 10-19
@@ -60,3 +61,4 @@ Rewind = 1-67
 Save State = 10-4008
 Load State = 10-4010
 Exit App = 10-197:10-196
+***
