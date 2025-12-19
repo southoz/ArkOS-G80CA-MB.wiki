@@ -65,7 +65,9 @@ The ppsspp.ini and ppsspp.ini.sdl is installed in /roms/psp/ppsspp/PSP/SYSTEM af
 When emulationstation calls PPSSPPSDL via /usr/local/bin/ppsspp.sh to start ppsspp.sh copies /roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini.sdl over /roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini as the ini file is shared with the GO version of PPSSPP. On exit ppsspp.sh copies  roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini back over /roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini.sdl
 
 ### control.ini
-```[ControlMapping]
+
+```
+[ControlMapping]
 Up = 10-19
 Down = 10-20
 Left = 10-21
@@ -95,10 +97,12 @@ Rewind = 10-4010:10-21
 Fast-forward = 10-4010:10-22
 Exit App = 10-197:10-196
 Reset = 10-4008:10-4010
+```
 
 
 ### ppsspp.ini.sdl
-```[General]
+```
+[General]
 FirstRun = False
 RunCount = 1
 Enable Logging = False
@@ -848,5 +852,6 @@ AchievementsProgressPos = 3
 AchievementsChallengePos = 3
 AchievementsUnlockedPos = 4
 [PlayTime]
+```
 
 
