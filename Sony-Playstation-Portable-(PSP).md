@@ -1,8 +1,10 @@
 ## Emulator Details
 
-Version 1.19.3 [Github](https://github.com/hrydgard/ppsspp) 
-
-ArkOS Details [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp) 
+| Emulator| [PPSSPP](https://github.com/hrydgard/ppsspp) |
+|-------------|------------------------------|
+| Version | 1.19.3 |
+| Backend | Simple DirectMedia Layer |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp) |
 
 The PPSSPP controls service has been disabled when using the default emulator. The service's functions are now included in the emulator.
 
