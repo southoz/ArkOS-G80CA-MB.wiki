@@ -1,12 +1,16 @@
 ## Emulator Details
 
-| Emulator| [PPSSPP](https://github.com/hrydgard/ppsspp) |
+| Emulator| [Retroarch32](https://github.com/hrydgard/ppsspp) |
 |-------------|------------------------------|
-| Version | 1.19.3 |
-| Backend | Simple DirectMedia Layer |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp) |
+| Core | lr-flycast |
+| Core Version | lr-flycast |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#dreamcast) |
+| EASYROMS Folder | dreamcast |
+| Linux Path | /roms/dreamcast |
+| BIOS File | /bios/dc/dc_boot.bin |
+| BIOS File | /bios/dc/dc_flash.bin |
 
-The PPSSPP controls service has been disabled when using the default emulator. The service's functions are now included in the emulator.
+BIOS Files must be included for full-speed emulation.
 
 ***
 ## Controls
@@ -14,48 +18,29 @@ The PPSSPP controls service has been disabled when using the default emulator. T
 
 ### Emulator Game Controls
 
-| PSP         | G80CA-MB                     |
+| Dreamcast | G80CA-MB |
 |-------------|------------------------------|
-| Circle      | A Button (Right)             |
-| Square      | B Button (Bottom)            |
-| Triangle    | X Button (Top)               |
-| Square      | Y Button (Left)              |
-| Left        | L1 Button                    |
-| Right       | R1 Button                    |
-| D-Pad Up    | D-Pad Up                     |
-| D-Pad Down  | D-Pad Down                   |
-| D-Pad Left  | D-Pad Left                   |
-| D-Pad Right | D-Pad Right                  |
-| Select      | Select Button                |
-| Start       | Start Button                 |
-| Nub Up      | Left Analogue Up             |
-| Nub Down    | Left Analogue Down           |
-| Nub Left    | Left Analogue Left           |
-| Nub Right   | Left Analogue Right          |
+| Circle | A Button (Right) |
+| Square | B Button (Bottom) |
+| Triangle | X Button (Top) |
+| Square | Y Button (Left) |
+| Left Trigger | L1 Button |
+| Right Trigger | R1 Button |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+| Analog Up | Left Analogue Up |
+| Analog Down | Left Analogue Down |
+| Analog Left | Left Analogue Left |
+| Analog Right | Left Analogue Right |
 
 ### Emulator Controls
 | Action       | Combination                  |
 |--------------|------------------------------|
-| PPSSPP Menu  | L3 + R3                      | 
-| Quit PSP     | Start + Select               | 
-| Reset PSP    | L2 + R2                      | 
-| Save State   | L2 + B Button                | 
-| Load State   | L2 + A Button                |
-| Prev State   | L2 + Y Button                | 
-| Next State   | L2 + X Button                | 
-| Fast Fwd     | R1 + D-Pad Right             |
-| Rewind       | R1 + D-Pad Left              |
-
-### PPSSPP Menu Controls
-
-| PSP         | G80CA-MB                     |
-|-------------|------------------------------|
-| Select      | A Button (Right)             |
-| Back        | B Button (Bottom)            |
-| Menu Up     | D-Pad Up                     |
-| Menu Down   | D-Pad Down                   |
-| Menu Left   | D-Pad Left                   |
-| Menu Right  | D-Pad Right                  |
+| Retroarch Menu | L3 + R3                      | 
+| Quit Retroarch | Start + Select               | 
 
 *** 
 
