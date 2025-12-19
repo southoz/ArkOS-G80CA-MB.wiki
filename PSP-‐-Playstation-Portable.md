@@ -56,6 +56,7 @@ The PPSSPP controls service has been disabled when using the default emulator. T
 | Menu Right  | D-Pad Right                  |
 
 *** 
+
 ## Files and configuration
 ### Directories
 
@@ -97,7 +98,7 @@ Reset = 10-4008:10-4010
 
 
 ### ppsspp.ini.sdl
-[General]
+```[General]
 FirstRun = False
 RunCount = 1
 Enable Logging = False
