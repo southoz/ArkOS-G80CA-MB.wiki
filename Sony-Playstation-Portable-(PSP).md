@@ -5,6 +5,8 @@
 | Version | 1.19.3 |
 | Backend | Simple DirectMedia Layer |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp) |
+| EASYROMS Folder | psp |
+| Linux Path | /roms/psp |
 
 The PPSSPP controls service has been disabled when using the default emulator. The service's functions are now included in the emulator.
 
