@@ -15,19 +15,19 @@
 
 ### Emulator Game Controls
 
-| Dreamcast | G80CA-MB |
+| Amiga CD32 | G80CA-MB |
 |-------------|------------------------------|
-| Circle | A Button (Right) |
-| Square | B Button (Bottom) |
-| Triangle | X Button (Top) |
-| Square | Y Button (Left) |
-| Left Trigger | L1 Button |
-| Right Trigger | R1 Button |
+| Blue | A Button (Right) |
+| Red | B Button (Bottom) |
+| Yellow | X Button (Top) |
+| Green | Y Button (Left) |
+| Rewind | L1 Button |
+| Fast Forward | R1 Button |
 | D-Pad Up | D-Pad Up |
 | D-Pad Down | D-Pad Down |
 | D-Pad Left | D-Pad Left |
 | D-Pad Right | D-Pad Right |
-| Start | Start Button |
+| Select | Start Button |
 | Analog Up | Left Analogue Up |
 | Analog Down | Left Analogue Down |
 | Analog Left | Left Analogue Left |
