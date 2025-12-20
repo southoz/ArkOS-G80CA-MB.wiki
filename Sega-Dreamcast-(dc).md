@@ -2,8 +2,8 @@
 
 | Emulator| [Retroarch32](https://github.com/hrydgard/ppsspp) |
 |-------------|------------------------------|
-| Core | lr-flycast |
-| Core Version | lr-flycast |
+| Core | Flycast |
+| Core Name | lr-flycast |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#dreamcast) |
 | EASYROMS Folder | dreamcast |
 | Linux Path | /roms/dreamcast |
