@@ -43,7 +43,7 @@
 
 ## Retroarch configuration
 
-### Flycast Core Overrides /home/ark/.config/retroarch/config/PUAE 2021/amigacd32.opt
+### PUAE Content Directory Core Overrides /home/ark/.config/retroarch/config/PUAE 2021/amigacd32.opt
 
 ```
 puae_analogmouse = "both"
@@ -162,7 +162,7 @@ puae_zoom_mode_crop = "deprecated"
 ```
 
 
-### Flycast Controller Remap /home/ark/.config/retroarch32/config/remaps/PUAE 2021/PUAE 2021.rmp
+### PUAE Controller Remap /home/ark/.config/retroarch32/config/remaps/PUAE 2021/PUAE 2021.rmp
 ```
 input_libretro_device_p1 = "1"
 input_player1_analog_dpad_mode = "1"
