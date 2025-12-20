@@ -1,71 +1,57 @@
 ## Emulator Details
 
-| Emulator| [PPSSPP](https://github.com/hrydgard/ppsspp) |
+| Emulator| [mupen64plus](https://github.com/mupen64plus) |
 |-------------|------------------------------|
-| Version | 1.19.3 |
-| Backend | Simple DirectMedia Layer |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp) |
-| EASYROMS Folder | psp |
-| Linux Path | /roms/psp |
+| Version | 2.0 |
+| Plugin | Rice |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#nintendo-64) |
+| EASYROMS Folder | n64 |
+| Linux Path | /roms/n64 |
 
-The PPSSPP controls service has been disabled when using the default emulator. The service's functions are now included in the emulator.
+When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D-Pad and Left Trigger. For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. This mapping makes it more ergonomic on the G80CA-MB.
+
+The Rice video plugin, while fast, does not support on-screen display of mupen64plus messages, including save state, load state, and increment state.
 
 ***
 ## Controls
-![](https://wiki.recalbox.com/tutorials/controllers/controllers/use-psp-as-controller/psp-config.png)
+![](https://github.com/user-attachments/assets/aab1e152-9c08-498f-898f-d782caf3d44a)
 
 ### Emulator Game Controls
 
-| PSP         | G80CA-MB                     |
-|-------------|------------------------------|
-| Circle      | A Button (Right)             |
-| Square      | B Button (Bottom)            |
-| Triangle    | X Button (Top)               |
-| Square      | Y Button (Left)              |
-| Left        | L1 Button                    |
-| Right       | R1 Button                    |
-| D-Pad Up    | D-Pad Up                     |
-| D-Pad Down  | D-Pad Down                   |
-| D-Pad Left  | D-Pad Left                   |
-| D-Pad Right | D-Pad Right                  |
-| Select      | Select Button                |
-| Start       | Start Button                 |
-| Nub Up      | Left Analogue Up             |
-| Nub Down    | Left Analogue Down           |
-| Nub Left    | Left Analogue Left           |
-| Nub Right   | Left Analogue Right          |
+| N64 | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| Left Sholder | L2 Button |
+| Left Trigger | L1 Button |
+| Right Sholder | R1 Button |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+| C Button Up | Left Analogue Up |
+| C Button Down | Left Analogue Down |
+| C Button Left | Left Analogue Left |
+| C Button Right | Left Analogue Right |
 
 ### Emulator Controls
-| Action       | Combination                  |
+| Action | Combination |
 |--------------|------------------------------|
-| PPSSPP Menu  | L3 + R3                      | 
-| Quit PSP     | Start + Select               | 
-| Reset PSP    | L2 + R2                      | 
-| Save State   | L2 + B Button                | 
-| Load State   | L2 + A Button                |
-| Prev State   | L2 + Y Button                | 
-| Next State   | L2 + X Button                | 
-| Fast Fwd     | R1 + D-Pad Right             |
-| Rewind       | R1 + D-Pad Left              |
-
-### PPSSPP Menu Controls
-
-| PSP         | G80CA-MB                     |
-|-------------|------------------------------|
-| Select      | A Button (Right)             |
-| Back        | B Button (Bottom)            |
-| Menu Up     | D-Pad Up                     |
-| Menu Down   | D-Pad Down                   |
-| Menu Left   | D-Pad Left                   |
-| Menu Right  | D-Pad Right                  |
+| Pause  | L3 + R3 | 
+| Quit | Start + Select | 
+| Save State | Select + B Button | 
+| Load State | Select + A Button |
+| Next State | Select + Y Button | 
+| Gameshark | Select + X Button |
 
 *** 
 
 ## Files and configuration
 ### Directories
 
-To support per-game configurations on first boot, the play_joystick entry is extracted from the file /opt/mupen64plus/InputAutoCfg.ini and copied into /roms/n64/control/Sample.ini. The file /opt/mupen64plus/InputAutoCfg.ini is copied to a separate file, deleted, and a symbolic link is created from /roms/n64/control/Sample.ini to /opt/mupen64plus/InputAutoCfg.ini
-
+To support per-game configurations on first boot, the play_joystick entry is extracted from/opt/mupen64plus/InputAutoCfg.ini and copied to /roms/n64/control/Sample.ini. The file /opt/mupen64plus/InputAutoCfg.ini is copied to a separate file, deleted, and a symbolic link is created from /roms/n64/control/Sample.ini to /opt/mupen64plus/InputAutoCfg.ini
+ 
 ### Sample.ini
 
 ```
@@ -97,759 +83,832 @@ Y Axis = button(14,15)axis(1-,1+)
 
 ```
 
-
 ### /home/ark/.config/mupen64plus/mupen64plus.cfg
 ```
-[General]
-FirstRun = False
-RunCount = 1
-Enable Logging = False
-AutoRun = True
-Browse = False
-IgnoreBadMemAccess = False
-CurrentDirectory = /home/ark
-ShowDebuggerOnLoad = False
-CheckForNewVersion = False
-Language = en_US
-ForceLagSync = False
-DiscordPresence = False
-NumWorkerThreads = 8
-AutoLoadSaveState = 0
-EnableCheats = True
-CwCheatRefreshRate = 60
-ScreenshotsAsPNG = False
-UseFFV1 = False
-DumpFrames = False
-DumpAudio = False
-SaveLoadResetsAVdumping = False
-StateSlot = 0
-EnableStateUndo = True
-RewindFlipFrequency = 0
-GridView1 = True
-GridView2 = True
-GridView3 = False
-ComboMode = 0
-ReportingHost = default
-AutoSaveSymbolMap = False
-CacheFullIsoInRam = False
-RemoteISOPort = 0
-LastRemoteISOServer = 
-LastRemoteISOPort = 0
-RemoteISOManualConfig = False
-RemoteShareOnStartup = False
-RemoteISOSubdir = /
-RemoteDebuggerOnStartup = False
-InternalScreenRotation = 1
-PauseWhenMinimized = False
-DumpDecryptedEboots = False
-MemStickInserted = True
-ForceLagSync2 = False
-UISound = True
-CwCheatScrollPosition = 0.000000
-DumpVideoOutput = False
-ShowRegionOnGameIcon = False
-ShowIDOnGameIcon = False
-GameGridScale = 1.000000
-RightAnalogUp = 0
-RightAnalogDown = 0
-RightAnalogLeft = 0
-RightAnalogRight = 0
-RightAnalogPress = 0
-RightAnalogCustom = False
-LoadPlugins = False
-GameListScrollPosition = 0.000000
-ShowOnScreenMessage = True
-EnablePlugins = True
-FileLogging = False
-DiscordRichPresence = False
-DefaultTab = 0
-DisableHLEFlags = 0
-ForceEnableHLEFlags = 0
-ScreenshotMode = 0
-StateLoadUndoGame = ULUS10001_1.00
-StateUndoLastSaveGame = ULUS10001_1.00
-StateUndoLastSaveSlot = 0
-RewindSnapshotInterval = 0
-RightAnalogDisableDiagonal = False
-SwipeUp = 0
-SwipeDown = 0
-SwipeLeft = 0
-SwipeRight = 0
-SwipeSensitivity = 1.000000
-SwipeSmoothing = 0.300000
-DoubleTapGesture = 0
-GestureControlEnabled = False
-TouchGliding = False
-CompressSymbols = True
-RemoteTab = False
-RemoteISOSharedDir = 
-RemoteISOShareType = 0
-AskForExitConfirmationAfterSeconds = 60
-BackgroundAnimation = 1
-TransparentBackground = True
-UITint = 0.000000
-UISaturation = 1.000000
-WindowX = -1
-WindowY = -1
-WindowWidth = 0
-WindowHeight = 0
-DumpFileTypes = 0
-ShowMenuBar = True
-NotificationPos = 4
-IgnoreCompatSettings = 
-RunBehindPauseMenu = False
-ShowGPOLEDs = False
-UIScaleFactor = 0
-VulkanDisableImplicitLayers = False
-[CPU]
-CPUCore = 1
-SeparateSASThread = True
-SeparateIOThread = True
-IOTimingMethod = 0
-FastMemoryAccess = True
-FuncReplacements = True
-HideSlowWarnings = False
-HideStateWarnings = False
-PreloadFunctions = False
-CPUSpeed = 333
-JitDisableFlags = 0x00000000
-FunctionReplacements = True
-[Graphics]
-EnableCardboard = False
-CardboardScreenSize = 50
-CardboardXShift = 0
-CardboardYShift = 0
-ShowFPSCounter = 2
-GraphicsBackend = 0 (OPENGL)
-FailedGraphicsBackends = 
-VulkanDevice = 
-RenderingMode = 0
-SoftwareRenderer = False
-HardwareTransform = True
-SoftwareSkinning = True
-TextureFiltering = 1
-BufferFiltering = 1
-InternalResolution = 0
-AndroidHwScale = 1
-HighQualityDepth = 1
-FrameSkip = 1
-FrameSkipType = 0
-AutoFrameSkip = False
-FrameRate = 0
-FrameRate2 = 0
-FrameSkipUnthrottle = True
-ForceMaxEmulatedFPS = 30
-AnisotropyLevel = 0
-VertexDecCache = True
-TextureBackoffCache = False
-TextureSecondaryCache = False
-FullScreen = True
-FullScreenMulti = False
-SmallDisplayZoomType = 2
-SmallDisplayOffsetX = 0.500000
-SmallDisplayOffsetY = 0.500000
-SmallDisplayZoomLevel = 1.000000
-ImmersiveMode = False
-SustainedPerformanceMode = False
-TrueColor = True
-ReplaceTextures = True
-SaveNewTextures = False
-IgnoreTextureFilenames = True
-TexScalingLevel = 1
-TexScalingType = 3
-TexDeposterize = False
-VSyncInterval = True
-DisableStencilTest = False
-BloomHack = 3
-TimerHack = False
-SplineBezierQuality = 0
-HardwareTessellation = False
-PostShader = Off
-MemBlockTransferGPU = True
-DisableSlowFramebufEffects = True
-FragmentTestCache = True
-LogFrameDrops = False
-EnableCardboardVR = False
-DisabledGraphicsBackends = 
-CameraDevice = 
-UnthrottleMode = CONTINUOUS
-IgnoreScreenInsets = True
-TexHardwareScaling = False
-TextureShader = Off
-InflightFrames = 2
-RenderDuplicateFrames = True
-ShaderChainRequires60FPS = False
-ClearFramebuffersOnFirstUseHack = False
-UnthrottlingMode = CONTINUOUS
-iShowStatusFlags = 0
-CameraMirrorHorizontal = False
-AndroidFramerateMode = 1
-UseGeometryShader = False
-SkipBufferEffects = True
-DisableRangeCulling = True
-DepthRasterMode = 1
-SoftwareRendererJit = True
-Smart2DTexFiltering = False
-StereoRendering = False
-StereoToMonoShader = RedBlue
-AnalogFrameRate = 240
-MultiSampleLevel = 0
-DisplayOffsetX = 0.500000
-DisplayOffsetY = 0.500000
-DisplayScale = 1.000000
-DisplayIntegerScale = False
-DisplayAspectRatio = 1.000000
-DisplayStretch = False
-DisplayCropTo16x9 = True
-ReplacementTextureLoadSpeed = 0
-VSync = False
-SkipGPUReadbackMode = 0
-MultiThreading = True
-ShaderCache = True
-GpuLogProfiler = False
-UberShaderVertex = True
-UberShaderFragment = True
-DisplayRefreshRate = 60
-[Sound]
-Enable = True
-AudioBackend = 1
-AudioLatency = 0
-ExtraAudioBuffering = True
-SoundSpeedHack = False
-AudioResampler = False
-GlobalVolume = 10
-AltSpeedVolume = 5
-AudioDevice = rockchip,rk817-codec,
-AutoAudioDevice = False
-AudioBufferSize = 512
-GameVolume = 100
-ReverbRelativeVolume = 100
-AltSpeedRelativeVolume = 100
-AchievementVolume = 75
-UIVolume = 75
-AudioMixWithOthers = True
-AudioRespectSilentMode = False
-UseOldAtrac = False
-[Control]
-HapticFeedback = False
-ShowTouchCross = True
-ShowTouchCircle = True
-ShowTouchSquare = True
-ShowTouchTriangle = True
-ComboKey0Mapping = 0
-ComboKey1Mapping = 0
-ComboKey2Mapping = 0
-ComboKey3Mapping = 0
-ComboKey4Mapping = 0
-ShowTouchPause = False
-ShowTouchControls = False
-DisableDpadDiagonals = False
-GamepadOnlyFocused = False
-TouchButtonStyle = 1
-TouchButtonOpacity = 65
-TouchButtonHideSeconds = 20
-AutoCenterTouchAnalog = False
-ActionButtonSpacing2 = 1.000000
-ActionButtonCenterX = 0.937500
-ActionButtonCenterY = 0.900000
-ActionButtonScale = 1.150000
-DPadX = 0.074479
-DPadY = 0.760000
-DPadScale = 1.150000
-ShowTouchDpad = True
-DPadSpacing = 1.000000
-StartKeyX = 0.559896
-StartKeyY = 0.942500
-StartKeyScale = 1.150000
-ShowTouchStart = True
-SelectKeyX = 0.500000
-SelectKeyY = 0.942500
-SelectKeyScale = 1.150000
-ShowTouchSelect = True
-UnthrottleKeyX = 0.440104
-UnthrottleKeyY = 0.942500
-UnthrottleKeyScale = 1.150000
-ShowTouchUnthrottle = True
-LKeyX = 0.035937
-LKeyY = 0.635833
-LKeyScale = 1.150000
-ShowTouchLTrigger = True
-RKeyX = 0.964063
-RKeyY = 0.635833
-RKeyScale = 1.150000
-ShowTouchRTrigger = True
-AnalogStickX = 0.074479
-AnalogStickY = 0.923333
-AnalogStickScale = 1.150000
-ShowAnalogStick = True
-fcombo0X = 0.571875
-fcombo0Y = 0.500000
-comboKeyScale0 = 1.150000
-ShowComboKey0 = False
-fcombo1X = 0.631771
-fcombo1Y = 0.500000
-comboKeyScale1 = 1.150000
-ShowComboKey1 = False
-fcombo2X = 0.691667
-fcombo2Y = 0.500000
-comboKeyScale2 = 1.150000
-ShowComboKey2 = False
-fcombo3X = 0.571875
-fcombo3Y = 0.333333
-comboKeyScale3 = 1.150000
-ShowComboKey3 = False
-fcombo4X = 0.631771
-fcombo4Y = 0.333333
-comboKeyScale4 = 1.150000
-ShowComboKey4 = False
-Speed1KeyX = 0.440104
-Speed1KeyY = 0.885000
-Speed1KeyScale = 1.150000
-ShowSpeed1Key = False
-Speed2KeyX = 0.500000
-Speed2KeyY = 0.885000
-Speed2KeyScale = 1.150000
-ShowSpeed2Key = False
-XInputAnalogSensitivity = 1.000000
-AnalogLimiterDeadzone = 0.600000
-UseMouse = False
-MapMouse = False
-ConfineMap = False
-MouseSensitivity = 0.100000
-MouseSmoothing = 0.900000
-ComboKey0Toggle = False
-ComboKey1Toggle = False
-ComboKey2Toggle = False
-ComboKey3Toggle = False
-ComboKey4Toggle = False
-AnalogAutoRotSpeed = 15.000000
-TouchSnapToGrid = False
-TouchSnapGridSize = 64
-RightAnalogStickX = 0.875000
-RightAnalogStickY = 0.856250
-RightAnalogStickScale = 1.150000
-ShowRightAnalogStick = False
-RapidFireKeyX = 0.619792
-RapidFireKeyY = 0.784375
-RapidFireKeyScale = 1.150000
-ShowRapidFireKey = False
-AnalogRotationCWKeyX = 0.500000
-AnalogRotationKeyCWY = 0.676562
-AnalogRotationKeyCWScale = 1.150000
-ShowAnalogRotationCWKey = False
-AnalogRotationCCWKeyX = 0.380208
-AnalogRotationKeyCCWY = 0.676562
-AnalogRotationKeyCCWScale = 1.150000
-ShowAnalogRotationCCWKey = False
-Custom0Mapping = 0x0000000000000000
-Custom0Image = 0
-Custom0Shape = 0
-Custom0Toggle = False
-Custom0Repeat = False
-Custom1Mapping = 0x0000000000000000
-Custom1Image = 1
-Custom1Shape = 0
-Custom1Toggle = False
-Custom1Repeat = False
-Custom2Mapping = 0x0000000000000000
-Custom2Image = 2
-Custom2Shape = 0
-Custom2Toggle = False
-Custom2Repeat = False
-Custom3Mapping = 0x0000000000000000
-Custom3Image = 3
-Custom3Shape = 0
-Custom3Toggle = False
-Custom3Repeat = False
-Custom4Mapping = 0x0000000000000000
-Custom4Image = 4
-Custom4Shape = 0
-Custom4Toggle = False
-Custom4Repeat = False
-Custom5Mapping = 0x0000000000000000
-Custom5Image = 0
-Custom5Shape = 1
-Custom5Toggle = False
-Custom5Repeat = False
-Custom6Mapping = 0x0000000000000000
-Custom6Image = 1
-Custom6Shape = 1
-Custom6Toggle = False
-Custom6Repeat = False
-Custom7Mapping = 0x0000000000000000
-Custom7Image = 2
-Custom7Shape = 1
-Custom7Toggle = False
-Custom7Repeat = False
-Custom8Mapping = 0x0000000000000000
-Custom8Image = 3
-Custom8Shape = 1
-Custom8Toggle = False
-Custom8Repeat = False
-Custom9Mapping = 0x0000000000000000
-Custom9Image = 4
-Custom9Shape = 1
-Custom9Toggle = False
-Custom9Repeat = False
-Custom10Mapping = 0x0000000000000000
-Custom10Image = 0
-Custom10Shape = 2
-Custom10Toggle = False
-Custom10Repeat = False
-Custom11Mapping = 0x0000000000000000
-Custom11Image = 1
-Custom11Shape = 2
-Custom11Toggle = False
-Custom11Repeat = False
-Custom12Mapping = 0x0000000000000000
-Custom12Image = 2
-Custom12Shape = 2
-Custom12Toggle = False
-Custom12Repeat = False
-Custom13Mapping = 0x0000000000000000
-Custom13Image = 3
-Custom13Shape = 2
-Custom13Toggle = False
-Custom13Repeat = False
-Custom14Mapping = 0x0000000000000000
-Custom14Image = 4
-Custom14Shape = 2
-Custom14Toggle = False
-Custom14Repeat = False
-Custom15Mapping = 0x0000000000000000
-Custom15Image = 0
-Custom15Shape = 9
-Custom15Toggle = False
-Custom15Repeat = False
-Custom16Mapping = 0x0000000000000000
-Custom16Image = 1
-Custom16Shape = 9
-Custom16Toggle = False
-Custom16Repeat = False
-Custom17Mapping = 0x0000000000000000
-Custom17Image = 2
-Custom17Shape = 9
-Custom17Toggle = False
-Custom17Repeat = False
-Custom18Mapping = 0x0000000000000000
-Custom18Image = 3
-Custom18Shape = 9
-Custom18Toggle = False
-Custom18Repeat = False
-Custom19Mapping = 0x0000000000000000
-Custom19Image = 4
-Custom19Shape = 9
-Custom19Toggle = False
-Custom19Repeat = False
-fcombo5X = 0.325509
-fcombo5Y = 0.498956
-comboKeyScale5 = 1.150000
-ShowComboKey5 = False
-fcombo6X = 0.181534
-fcombo6Y = 0.498956
-comboKeyScale6 = 1.150000
-ShowComboKey6 = False
-fcombo7X = 0.037559
-fcombo7Y = 0.498956
-comboKeyScale7 = 1.150000
-ShowComboKey7 = False
-fcombo8X = 0.325509
-fcombo8Y = 0.331942
-comboKeyScale8 = 1.150000
-ShowComboKey8 = False
-fcombo9X = 0.181534
-fcombo9Y = 0.331942
-comboKeyScale9 = 1.150000
-ShowComboKey9 = False
-fcombo10X = 0.671362
-fcombo10Y = 0.582463
-comboKeyScale10 = 1.150000
-ShowComboKey10 = False
-fcombo11X = 0.815336
-fcombo11Y = 0.582463
-comboKeyScale11 = 1.150000
-ShowComboKey11 = False
-fcombo12X = 0.959311
-fcombo12Y = 0.582463
-comboKeyScale12 = 1.150000
-ShowComboKey12 = False
-fcombo13X = 0.671362
-fcombo13Y = 0.415449
-comboKeyScale13 = 1.150000
-ShowComboKey13 = False
-fcombo14X = 0.815336
-fcombo14Y = 0.415449
-comboKeyScale14 = 1.150000
-ShowComboKey14 = False
-fcombo15X = 0.325509
-fcombo15Y = 0.582463
-comboKeyScale15 = 1.150000
-ShowComboKey15 = False
-fcombo16X = 0.181534
-fcombo16Y = 0.582463
-comboKeyScale16 = 1.150000
-ShowComboKey16 = False
-fcombo17X = 0.037559
-fcombo17Y = 0.582463
-comboKeyScale17 = 1.150000
-ShowComboKey17 = False
-fcombo18X = 0.325509
-fcombo18Y = 0.415449
-comboKeyScale18 = 1.150000
-ShowComboKey18 = False
-fcombo19X = 0.181534
-fcombo19Y = 0.415449
-comboKeyScale19 = 1.150000
-ShowComboKey19 = False
-StickyTouchDPad = False
-AnalogDeadzone = 0.150000
-AnalogInverseDeadzone = 0.000000
-AnalogSensitivity = 1.100000
-AnalogIsCircular = False
-AnalogTriggerThreshold = 0.750000
-AllowMappingCombos = False
-StrictComboOrder = False
-LeftStickHeadScale = 1.000000
-RightStickHeadScale = 1.000000
-HideStickBackground = False
-MouseWheelUpDelayMs = 80
-SystemControls = True
-RapidFileInterval = 5
-AnalogGesture = False
-AnalogGestureSensibility = 1.000000
-[Network]
-EnableWlan = False
-EnableAdhocServer = False
-proAdhocServer = myneighborsushicat.com
-PortOffset = 0
-MinTimeout = 1
-TCPNoDelay = False
-EnableUPnP = False
-UPnPUseOriginalPort = True
-EnableNetworkChat = False
-ChatButtonPosition = 0
-ChatScreenPosition = 0
-EnableQuickChat = True
-QuickChat1 = Quick Chat 1
-QuickChat2 = Quick Chat 2
-QuickChat3 = Quick Chat 3
-QuickChat4 = Quick Chat 4
-QuickChat5 = Quick Chat 5
-ForcedFirstConnect = False
-PrimaryDNSServer = 67.222.156.250
-InfrastructureUsername = 
-InfrastructureAutoDNS = True
-AllowSpeedControlWhileConnected = False
-[SystemParam]
-PSPModel = 0
-PSPFirmwareVersion = 660
-NickName = ArkOS-G80CA
-proAdhocServer = black-seraph.com
-MacAddress = 4e:7a:78:d9:49:32
-PortOffset = 0
-Language = 1
-TimeFormat = 1
-DateFormat = 1
-TimeZone = 0
-DayLightSavings = False
-ButtonPreference = 0
-LockParentalLevel = 0
-WlanAdhocChannel = 0
-WlanPowerSave = False
-EncryptSave = True
-SavedataUpgradeVersion = True
-ParamTimeFormat = 0
-ParamDateFormat = 0
-MemStickSize = 16
-GameLanguage = -1
-[Debugger]
-DisasmWindowX = -1
-DisasmWindowY = -1
-DisasmWindowW = -1
-DisasmWindowH = -1
-GEWindowX = -1
-GEWindowY = -1
-GEWindowW = -1
-GEWindowH = -1
-ConsoleWindowX = -1
-ConsoleWindowY = -1
-FontWidth = 8
-FontHeight = 12
-DisplayStatusBar = True
-ShowBottomTabTitles = True
-ShowDeveloperMenu = False
-SkipDeadbeefFilling = False
-FuncHashMap = False
-DrawFrameGraph = False
-GEWindowTabsBL = 0x00000000
-GEWindowTabsBR = 0x00000000
-GEWindowTabsTR = 0x00000000
-SkipFuncHashMap = 
-MemInfoDetailed = False
-[Upgrade]
-UpgradeMessage = 
-UpgradeVersion = 
-DismissedVersion = 
-[Theme]
-ItemStyleFg = 0xffffffff
-ItemStyleBg = 0x55000000
-ItemFocusedStyleFg = 0xffffffff
-ItemFocusedStyleBg = 0xffedc24c
-ItemDownStyleFg = 0xffffffff
-ItemDownStyleBg = 0xffbd9939
-ItemDisabledStyleFg = 0x80eeeeee
-ItemDisabledStyleBg = 0x55e0d4af
-ItemHighlightedStyleFg = 0xffffffff
-ItemHighlightedStyleBg = 0x55bdbb39
-ButtonStyleFg = 0xffffffff
-ButtonStyleBg = 0x55000000
-ButtonFocusedStyleFg = 0xffffffff
-ButtonFocusedStyleBg = 0xffedc24c
-ButtonDownStyleFg = 0xffffffff
-ButtonDownStyleBg = 0xffbd9939
-ButtonDisabledStyleFg = 0x80eeeeee
-ButtonDisabledStyleBg = 0x55e0d4af
-ButtonHighlightedStyleFg = 0xffffffff
-ButtonHighlightedStyleBg = 0x55bdbb39
-HeaderStyleFg = 0xffffffff
-InfoStyleFg = 0xffffffff
-InfoStyleBg = 0x00000000
-PopupTitleStyleFg = 0xffe3be59
-PopupStyleFg = 0xffffffff
-PopupStyleBg = 0xff303030
-ThemeName = Default
-[Recent]
-MaxRecent = 30
-FileName0 = /roms/psp/Ridge Racer (USA).iso
-[Log]
-SYSTEMEnabled = True
-SYSTEMLevel = 4
-BOOTEnabled = True
-BOOTLevel = 4
-COMMONEnabled = True
-COMMONLevel = 4
-CPUEnabled = True
-CPULevel = 4
-FILESYSEnabled = True
-FILESYSLevel = 4
-G3DEnabled = True
-G3DLevel = 4
-HLEEnabled = True
-HLELevel = 4
-JITEnabled = True
-JITLevel = 4
-LOADEREnabled = True
-LOADERLevel = 4
-MEEnabled = True
-MELevel = 4
-MEMMAPEnabled = True
-MEMMAPLevel = 4
-SASMIXEnabled = True
-SASMIXLevel = 4
-SAVESTATEEnabled = True
-SAVESTATELevel = 4
-FRAMEBUFEnabled = True
-FRAMEBUFLevel = 4
-SCEAUDIOEnabled = True
-SCEAUDIOLevel = 4
-SCECTRLEnabled = True
-SCECTRLLevel = 4
-SCEDISPEnabled = True
-SCEDISPLevel = 4
-SCEFONTEnabled = True
-SCEFONTLevel = 4
-SCEGEEnabled = True
-SCEGELevel = 4
-SCEINTCEnabled = True
-SCEINTCLevel = 4
-SCEIOEnabled = True
-SCEIOLevel = 4
-SCEKERNELEnabled = True
-SCEKERNELLevel = 4
-SCEMODULEEnabled = True
-SCEMODULELevel = 4
-SCENETEnabled = True
-SCENETLevel = 4
-SCERTCEnabled = True
-SCERTCLevel = 4
-SCESASEnabled = True
-SCESASLevel = 4
-SCEUTILEnabled = True
-SCEUTILLevel = 4
-SCEMISCEnabled = True
-SCEMISCLevel = 4
-AUDIOEnabled = True
-AUDIOLevel = 2
-IOEnabled = True
-IOLevel = 2
-MPEGEnabled = True
-MPEGLevel = 2
-ATRACEnabled = True
-ATRACLevel = 2
-ACHIEVEMENTSEnabled = True
-ACHIEVEMENTSLevel = 2
-HTTPEnabled = True
-HTTPLevel = 2
-PRINTFEnabled = True
-PRINTFLevel = 2
-TEXREPLACEEnabled = True
-TEXREPLACELevel = 2
-DEBUGGEREnabled = True
-DEBUGGERLevel = 2
-UIEnabled = True
-UILevel = 2
-IAPEnabled = True
-IAPLevel = 2
-SCEREGEnabled = True
-SCEREGLevel = 2
-[PostShaderSetting]
-BloomSettingValue1 = 0.600000
-BloomSettingValue2 = 0.500000
-CartoonSettingValue1 = 0.500000
-ColorCorrectionSettingValue1 = 1.000000
-ColorCorrectionSettingValue2 = 1.000000
-ColorCorrectionSettingValue3 = 1.000000
-ColorCorrectionSettingValue4 = 1.000000
-ScanlinesSettingValue1 = 1.000000
-ScanlinesSettingValue2 = 0.500000
-SharpenSettingValue1 = 1.500000
-[VR]
-VREnable = True
-VREnable6DoF = False
-VREnableStereo = False
-VRForce72Hz = True
-VRForce = False
-VRImmersiveMode = True
-VRManualForceVR = False
-VRPassthrough = False
-VRRescaleHUD = True
-VRCameraDistance = 0.000000
-VRCameraHeight = 0.000000
-VRCameraSide = 0.000000
-VRCameraPitch = 0.000000
-VRCanvasDistance = 12.000000
-VRCanvas3DDistance = 3.000000
-VRFieldOfView = 100.000000
-VRHeadUpDisplayScale = 0.300000
-[Achievements]
-AchievementsEnable = False
-AchievementsEnableRAIntegration = False
-AchievementsChallengeMode = True
-AchievementsEncoreMode = False
-AchievementsUnofficial = False
-AchievementsLogBadMemReads = False
-AchievementsSaveStateInHardcoreMode = False
-AchievementsUserName = 
-AchievementsSoundEffects = True
-AchievementsUnlockAudioFile = 
-AchievementsLeaderboardSubmitAudioFile = 
-AchievementsLeaderboardTrackerPos = 3
-AchievementsLeaderboardStartedOrFailedPos = 3
-AchievementsLeaderboardSubmittedPos = 3
-AchievementsProgressPos = 3
-AchievementsChallengePos = 3
-AchievementsUnlockedPos = 4
-[PlayTime]
+# Mupen64Plus Configuration File
+# This file is automatically read and written by the Mupen64Plus Core library
+
+[64DD]
+
+# Filename of the 64DD IPL ROM
+IPL-ROM = ""
+# Filename of the disk to load into Disk Drive
+Disk = ""
+
+
+[Audio-SDL]
+
+# Mupen64Plus SDL Audio Plugin config parameter version number
+Version = 1.000000
+# Frequency which is used if rom doesn't want to change it
+DEFAULT_FREQUENCY = 33600
+# Swaps left and right channels
+SWAP_CHANNELS = False
+# Size of primary buffer in output samples. This is where audio is loaded after it's extracted from n64's memory.
+PRIMARY_BUFFER_SIZE = 32768
+# Fullness level target for Primary audio buffer, in equivalent output samples. This value must be larger than the SECONDARY_BUFFER_SIZE. Decreasing this value will reduce audio latency but requires a faster PC to avoid choppiness. Increasing this will increase audio latency but reduce the chance of drop-outs.
+PRIMARY_BUFFER_TARGET = 4096
+# Size of secondary buffer in output samples. This is SDL's hardware buffer. The SDL documentation states that this should be a power of two between 512 and 8192.
+SECONDARY_BUFFER_SIZE = 2048
+# Audio resampling algorithm. src-sinc-best-quality, src-sinc-medium-quality, src-sinc-fastest, src-zero-order-hold, src-linear, speex-fixed-{10-0}, trivial
+RESAMPLE = "trivial"
+# Volume control type: 1 = SDL (only affects Mupen64Plus output)  2 = OSS mixer (adjusts master PC volume)
+VOLUME_CONTROL_TYPE = 1
+# Percentage change each time the volume is increased or decreased
+VOLUME_ADJUST = 5
+# Default volume when a game is started.  Only used if VOLUME_CONTROL_TYPE is 1
+VOLUME_DEFAULT = 100
+# Synchronize Video/Audio
+AUDIO_SYNC = False
+
+
+[Core]
+
+# Mupen64Plus Core config parameter set version number.  Please don't change this version number.
+Version = 1.010000
+# Draw on-screen display if True, otherwise don't draw OSD
+OnScreenDisplay = True
+# Use Pure Interpreter if 0, Cached Interpreter if 1, or Dynamic Recompiler if 2 or more
+R4300Emulator = 2
+# Disable compiled jump commands in dynamic recompiler (should be set to False)
+NoCompiledJump = False
+# Disable 4MB expansion RAM pack. May be necessary for some games
+DisableExtraMem = False
+# Increment the save state slot after each save operation
+AutoStateSlotIncrement = False
+# Activate the R4300 debugger when ROM execution begins, if core was built with Debugger support
+EnableDebugger = False
+# Save state slot (0-9) to use when saving/loading the emulator state
+CurrentStateSlot = 0
+# Path to directory where screenshots are saved. If this is blank, the default value of ${UserDataPath}/screenshot will be used
+ScreenshotPath = "/roms/n64"
+# Path to directory where emulator save states (snapshots) are saved. If this is blank, the default value of ${UserDataPath}/save will be used
+SaveStatePath = "/roms/n64"
+# Path to directory where SRAM/EEPROM data (in-game saves) are stored. If this is blank, the default value of ${UserDataPath}/save will be used
+SaveSRAMPath = "/roms/n64"
+# Path to a directory to search when looking for shared data files
+SharedDataPath = "/opt/mupen64plus"
+# Force number of cycles per emulated instruction
+CountPerOp = 0
+# Randomize PI/SI Interrupt Timing
+RandomizeInterrupt = False
+# Duration of SI DMA (-1: use per game settings)
+SiDmaDuration = -1
+# Gameboy Camera Video Capture backend
+GbCameraVideoCaptureBackend1 = ""
+# Disk Save Format (0: Full Disk Copy (*.ndr/*.d6r), 1: RAM Area Only (*.ram))
+SaveDiskFormat = 1
+# Reduce number of cycles per update by power of two when set greater than 0 (overclock)
+CountPerOpDenomPot = 1
+# Save (SRAM/State) Filename Format (0: ROM Header Name, 1: Automatic (including partial MD5 hash))
+SaveFilenameFormat = 1
+
+
+[CoreEvents]
+
+# Mupen64Plus CoreEvents config parameter set version number.  Please don't change this version number.
+Version = 1.000000
+# SDL keysym for stopping the emulator
+Kbd Mapping Stop = 27
+# SDL keysym for switching between fullscreen/windowed modes
+Kbd Mapping Fullscreen = 0
+# SDL keysym for saving the emulator state
+Kbd Mapping Save State = 286
+# SDL keysym for loading the emulator state
+Kbd Mapping Load State = 288
+# SDL keysym for advancing the save state slot
+Kbd Mapping Increment Slot = 0
+# SDL keysym for resetting the emulator
+Kbd Mapping Reset = 290
+# SDL keysym for slowing down the emulator
+Kbd Mapping Speed Down = 291
+# SDL keysym for speeding up the emulator
+Kbd Mapping Speed Up = 292
+# SDL keysym for taking a screenshot
+Kbd Mapping Screenshot = 293
+# SDL keysym for pausing the emulator
+Kbd Mapping Pause = 112
+# SDL keysym for muting/unmuting the sound
+Kbd Mapping Mute = 109
+# SDL keysym for increasing the volume
+Kbd Mapping Increase Volume = 93
+# SDL keysym for decreasing the volume
+Kbd Mapping Decrease Volume = 91
+# SDL keysym for temporarily going really fast
+Kbd Mapping Fast Forward = 102
+# SDL keysym for advancing by one frame when paused
+Kbd Mapping Frame Advance = 47
+# SDL keysym for pressing the game shark button
+Kbd Mapping Gameshark = 103
+# Joystick event string for stopping the emulator
+Joy Mapping Stop = "J0B8/B9"
+# Joystick event string for switching between fullscreen/windowed modes
+Joy Mapping Fullscreen = ""
+# Joystick event string for saving the emulator state
+Joy Mapping Save State = "J0B8/B1"
+# Joystick event string for loading the emulator state
+Joy Mapping Load State = "J0B8/B0"
+# Joystick event string for advancing the save state slot
+Joy Mapping Increment Slot = "JB08/B3"
+# Joystick event string for resetting the emulator
+Joy Mapping Reset = ""
+# Joystick event string for slowing down the emulator
+Joy Mapping Speed Down = ""
+# Joystick event string for speeding up the emulator
+Joy Mapping Speed Up = ""
+# Joystick event string for taking a screenshot
+Joy Mapping Screenshot = ""
+# Joystick event string for pausing the emulator
+Joy Mapping Pause = "J0B11/B12"
+# Joystick event string for muting/unmuting the sound
+Joy Mapping Mute = ""
+# Joystick event string for increasing the volume
+Joy Mapping Increase Volume = ""
+# Joystick event string for decreasing the volume
+Joy Mapping Decrease Volume = ""
+# Joystick event string for fast-forward
+Joy Mapping Fast Forward = ""
+# Joystick event string for advancing by one frame when paused
+Joy Mapping Frame Advance = ""
+# Joystick event string for pressing the game shark button
+Joy Mapping Gameshark = "JB08/B2"
+# SDL keysym for save slot 0
+Kbd Mapping Slot 0 = 48
+# SDL keysym for save slot 1
+Kbd Mapping Slot 1 = 49
+# SDL keysym for save slot 2
+Kbd Mapping Slot 2 = 50
+# SDL keysym for save slot 3
+Kbd Mapping Slot 3 = 51
+# SDL keysym for save slot 4
+Kbd Mapping Slot 4 = 52
+# SDL keysym for save slot 5
+Kbd Mapping Slot 5 = 53
+# SDL keysym for save slot 6
+Kbd Mapping Slot 6 = 54
+# SDL keysym for save slot 7
+Kbd Mapping Slot 7 = 55
+# SDL keysym for save slot 8
+Kbd Mapping Slot 8 = 56
+# SDL keysym for save slot 9
+Kbd Mapping Slot 9 = 57
+# SDL keysym for toggling the framerate limiter
+Kbd Mapping Speed Limiter Toggle = 121
+
+
+[Input-SDL-Control1]
+
+# Mupen64Plus SDL Input Plugin config parameter version number.  Please don't change this version number.
+version = 2.000000
+# Controller configuration mode: 0=Fully Manual, 1=Auto with named SDL Device, 2=Fully automatic
+mode = 2
+# Specifies which joystick is bound to this controller: -1=No joystick, 0 or more= SDL Joystick number
+device = 0
+# SDL joystick name (or Keyboard)
+name = "play_joystick"
+# Specifies whether this controller is 'plugged in' to the simulated N64
+plugged = True
+# Specifies which type of expansion pak is in the controller: 1=None, 2=Mem pak, 4=Transfer pak, 5=Rumble pak
+plugin = 2
+# If True, then mouse buttons may be used with this controller
+mouse = False
+# Scaling factor for mouse movements.  For X, Y axes.
+MouseSensitivity = "2.00,2.00"
+# The minimum absolute value of the SDL analog joystick axis to move the N64 controller axis value from 0.  For X, Y axes.
+AnalogDeadzone = "0,0"
+# An absolute value of the SDL joystick axis >= AnalogPeak will saturate the N64 controller axis value (at 80).  For X, Y axes. For each axis, this must be greater than the corresponding AnalogDeadzone value
+AnalogPeak = "32768,32768"
+# Digital button configuration mappings
+DPad R = ""button(17)""
+DPad L = ""button(16)""
+DPad D = ""button(15)""
+DPad U = ""button(14)""
+Start = ""button(9)""
+Z Trig = ""button(6)""
+B Button = ""button(3)""
+A Button = ""button(1)""
+C Button R = ""axis(2+)""
+C Button L = ""axis(2-)""
+C Button D = ""axis(3-)""
+C Button U = ""axis(3+)""
+R Trig = "button(5)"
+L Trig = "button(4)"
+Mempak switch = "button(2)"
+Rumblepak switch = ""
+# Analog axis configuration mappings
+X Axis = "button(16,17)axis(0-,0+)"
+Y Axis = "button(14,15)axis(1-,1+)"
+
+
+[Input-SDL-Control2]
+
+# Mupen64Plus SDL Input Plugin config parameter version number.  Please don't change this version number.
+version = 2.000000
+# Controller configuration mode: 0=Fully Manual, 1=Auto with named SDL Device, 2=Fully automatic
+mode = 2
+# Specifies which joystick is bound to this controller: -1=No joystick, 0 or more= SDL Joystick number
+device = -1
+# SDL joystick name (or Keyboard)
+name = ""
+# Specifies whether this controller is 'plugged in' to the simulated N64
+plugged = False
+# Specifies which type of expansion pak is in the controller: 1=None, 2=Mem pak, 4=Transfer pak, 5=Rumble pak
+plugin = 2
+# If True, then mouse buttons may be used with this controller
+mouse = False
+# Scaling factor for mouse movements.  For X, Y axes.
+MouseSensitivity = "2.00,2.00"
+# The minimum absolute value of the SDL analog joystick axis to move the N64 controller axis value from 0.  For X, Y axes.
+AnalogDeadzone = "4096,4096"
+# An absolute value of the SDL joystick axis >= AnalogPeak will saturate the N64 controller axis value (at 80).  For X, Y axes. For each axis, this must be greater than the corresponding AnalogDeadzone value
+AnalogPeak = "32768,32768"
+# Digital button configuration mappings
+DPad R = ""
+DPad L = ""
+DPad D = ""
+DPad U = ""
+Start = ""
+Z Trig = ""
+B Button = ""
+A Button = ""
+C Button R = ""
+C Button L = ""
+C Button D = ""
+C Button U = ""
+R Trig = ""
+L Trig = ""
+Mempak switch = ""
+Rumblepak switch = ""
+# Analog axis configuration mappings
+X Axis = ""
+Y Axis = ""
+
+
+[Input-SDL-Control3]
+
+# Mupen64Plus SDL Input Plugin config parameter version number.  Please don't change this version number.
+version = 2.000000
+# Controller configuration mode: 0=Fully Manual, 1=Auto with named SDL Device, 2=Fully automatic
+mode = 2
+# Specifies which joystick is bound to this controller: -1=No joystick, 0 or more= SDL Joystick number
+device = -1
+# SDL joystick name (or Keyboard)
+name = ""
+# Specifies whether this controller is 'plugged in' to the simulated N64
+plugged = False
+# Specifies which type of expansion pak is in the controller: 1=None, 2=Mem pak, 4=Transfer pak, 5=Rumble pak
+plugin = 2
+# If True, then mouse buttons may be used with this controller
+mouse = False
+# Scaling factor for mouse movements.  For X, Y axes.
+MouseSensitivity = "2.00,2.00"
+# The minimum absolute value of the SDL analog joystick axis to move the N64 controller axis value from 0.  For X, Y axes.
+AnalogDeadzone = "4096,4096"
+# An absolute value of the SDL joystick axis >= AnalogPeak will saturate the N64 controller axis value (at 80).  For X, Y axes. For each axis, this must be greater than the corresponding AnalogDeadzone value
+AnalogPeak = "32768,32768"
+# Digital button configuration mappings
+DPad R = ""
+DPad L = ""
+DPad D = ""
+DPad U = ""
+Start = ""
+Z Trig = ""
+B Button = ""
+A Button = ""
+C Button R = ""
+C Button L = ""
+C Button D = ""
+C Button U = ""
+R Trig = ""
+L Trig = ""
+Mempak switch = ""
+Rumblepak switch = ""
+# Analog axis configuration mappings
+X Axis = ""
+Y Axis = ""
+
+
+[Input-SDL-Control4]
+
+# Mupen64Plus SDL Input Plugin config parameter version number.  Please don't change this version number.
+version = 2.000000
+# Controller configuration mode: 0=Fully Manual, 1=Auto with named SDL Device, 2=Fully automatic
+mode = 2
+# Specifies which joystick is bound to this controller: -1=No joystick, 0 or more= SDL Joystick number
+device = -1
+# SDL joystick name (or Keyboard)
+name = ""
+# Specifies whether this controller is 'plugged in' to the simulated N64
+plugged = False
+# Specifies which type of expansion pak is in the controller: 1=None, 2=Mem pak, 4=Transfer pak, 5=Rumble pak
+plugin = 2
+# If True, then mouse buttons may be used with this controller
+mouse = False
+# Scaling factor for mouse movements.  For X, Y axes.
+MouseSensitivity = "2.00,2.00"
+# The minimum absolute value of the SDL analog joystick axis to move the N64 controller axis value from 0.  For X, Y axes.
+AnalogDeadzone = "4096,4096"
+# An absolute value of the SDL joystick axis >= AnalogPeak will saturate the N64 controller axis value (at 80).  For X, Y axes. For each axis, this must be greater than the corresponding AnalogDeadzone value
+AnalogPeak = "32768,32768"
+# Digital button configuration mappings
+DPad R = ""
+DPad L = ""
+DPad D = ""
+DPad U = ""
+Start = ""
+Z Trig = ""
+B Button = ""
+A Button = ""
+C Button R = ""
+C Button L = ""
+C Button D = ""
+C Button U = ""
+R Trig = ""
+L Trig = ""
+Mempak switch = ""
+Rumblepak switch = ""
+# Analog axis configuration mappings
+X Axis = ""
+Y Axis = ""
+
+
+[Rsp-HLE]
+
+# Mupen64Plus RSP HLE Plugin config parameter version number
+Version = 1.000000
+# Path to a RSP plugin which will be used when encountering an unknown ucode.You can disable this by letting an empty string.
+RspFallback = ""
+# Send display lists to the graphics plugin
+DisplayListToGraphicsPlugin = True
+# Send audio lists to the audio plugin
+AudioListToAudioPlugin = False
+
+
+[Transferpak]
+
+GB-rom-1 = ""
+# Filename of the GB RAM to load into transferpak 1
+GB-ram-1 = ""
+# Filename of the GB ROM to load into transferpak 2
+GB-rom-2 = ""
+# Filename of the GB RAM to load into transferpak 2
+GB-ram-2 = ""
+# Filename of the GB ROM to load into transferpak 3
+GB-rom-3 = ""
+# Filename of the GB RAM to load into transferpak 3
+GB-ram-3 = ""
+# Filename of the GB ROM to load into transferpak 4
+GB-rom-4 = ""
+# Filename of the GB RAM to load into transferpak 4
+GB-ram-4 = ""
+
+
+[UI-Console]
+
+# Mupen64Plus UI-Console config parameter set version number.  Please don't change this version number.
+Version = 1.000000
+# Directory in which to search for plugins
+PluginDir = "/opt/mupen64plus"
+# Filename of video plugin
+VideoPlugin = "mupen64plus-video-glide64mk2.so"
+# Filename of audio plugin
+AudioPlugin = "mupen64plus-audio-sdl.so"
+# Filename of input plugin
+InputPlugin = "mupen64plus-input-sdl.so"
+# Filename of RSP plugin
+RspPlugin = "mupen64plus-rsp-hle.so"
+
+
+[Video-General]
+
+# Width of output window or fullscreen width
+ScreenWidth = 640
+# Height of output window or fullscreen height
+ScreenHeight = 480
+# Use fullscreen mode if True, or windowed mode if False
+Fullscreen = True
+# If true, activate the SDL_GL_SWAP_CONTROL attribute
+VerticalSync = False
+# Rotate screen contents: 0=0 degree, 1=90 degree, 2 = 180 degree, 3=270 degree
+Rotate = 0
+
+
+[Video-Glide64mk2]
+
+# Enable full-scene anti-aliasing by setting this to a value greater than 1
+wrpAntiAliasing = 0
+# Card ID
+card_id = 0
+# If true, use polygon offset values specified below
+force_polygon_offset = False
+# Specifies a scale factor that is used to create a variable depth offset for each polygon
+polygon_offset_factor = 0.000000
+# Is multiplied by an implementation-specific value to create a constant depth offset
+polygon_offset_units = 0.000000
+# Vertical sync
+vsync = True
+# TODO:ssformat
+ssformat = False
+# Display performance stats (add together desired flags): 1=FPS counter, 2=VI/s counter, 4=% speed, 8=FPS transparent
+show_fps = 0
+# Clock enabled
+clock = False
+# Clock is 24-hour
+clock_24_hr = True
+# Wrapper resolution
+wrpResolution = 0
+# Wrapper VRAM
+wrpVRAM = 0
+# Wrapper FBO
+wrpFBO = True
+# Wrapper Anisotropic Filtering
+wrpAnisotropic = True
+# Texture Enhancement: Smooth/Sharpen Filters
+ghq_fltr = 0
+# Texture Compression: 0 for S3TC, 1 for FXT1
+ghq_cmpr = 0
+# Texture Enhancement: More filters
+ghq_enht = 0
+# Hi-res texture pack format (0 for none, 1 for Rice)
+ghq_hirs = 1
+# Compress texture cache with S3TC or FXT1
+ghq_enht_cmpr = False
+# Tile textures (saves memory but could cause issues)
+ghq_enht_tile = 0
+# Force 16bpp textures (saves ram but lower quality)
+ghq_enht_f16bpp = False
+# Compress texture cache
+ghq_enht_gz = True
+# Don't enhance textures for backgrounds
+ghq_enht_nobg = False
+# Enable S3TC and FXT1 compression
+ghq_hirs_cmpr = False
+# Tile hi-res textures (saves memory but could cause issues)
+ghq_hirs_tile = False
+# Force 16bpp hi-res textures (saves ram but lower quality)
+ghq_hirs_f16bpp = False
+# Compress hi-res texture cache
+ghq_hirs_gz = True
+# Alternative CRC calculation -- emulates Rice bug
+ghq_hirs_altcrc = True
+# Save tex cache to disk
+ghq_cache_save = True
+# Texture Cache Size (MB)
+ghq_cache_size = 128
+# Use full alpha channel -- could cause issues for some tex packs
+ghq_hirs_let_texartists_fly = False
+# Dump textures
+ghq_hirs_dump = False
+# Alternate texture size method: -1=Game default, 0=disable. 1=enable
+alt_tex_size = -1
+# Use first SETTILESIZE only: -1=Game default, 0=disable. 1=enable
+use_sts1_only = -1
+# Use spheric mapping only: -1=Game default, 0=disable. 1=enable
+force_calc_sphere = -1
+# Force positive viewport: -1=Game default, 0=disable. 1=enable
+correct_viewport = -1
+# Force texrect size to integral value: -1=Game default, 0=disable. 1=enable
+increase_texrect_edge = -1
+# Reduce fillrect size by 1: -1=Game default, 0=disable. 1=enable
+decrease_fillrect_edge = -1
+# Enable perspective texture correction emulation: -1=Game default, 0=disable. 1=enable
+texture_correction = -1
+# Set special scale for PAL games: -1=Game default, 0=disable. 1=enable
+pal230 = -1
+# 3DFX Dithered alpha emulation mode: -1=Game default, >=0=dithered alpha emulation mode
+stipple_mode = -1
+# 3DFX Dithered alpha pattern: -1=Game default, >=0=pattern used for dithered alpha emulation
+stipple_pattern = -1
+# Check microcode each frame: -1=Game default, 0=disable. 1=enable
+force_microcheck = -1
+# Force 0xb5 command to be quad, not line 3D: -1=Game default, 0=disable. 1=enable
+force_quad3d = -1
+# Enable near z clipping: -1=Game default, 0=disable. 1=enable
+clip_zmin = -1
+# Enable far plane clipping: -1=Game default, 0=disable. 1=enable
+clip_zmax = -1
+# Use fast CRC algorithm: -1=Game default, 0=disable. 1=enable
+fast_crc = -1
+# Adjust screen aspect for wide screen mode: -1=Game default, 0=disable. 1=enable
+adjust_aspect = -1
+# Force strict check in Depth buffer test: -1=Game default, 0=disable. 1=enable
+zmode_compare_less = -1
+# Apply alpha dither regardless of alpha_dither_mode: -1=Game default, 0=disable. 1=enable
+old_style_adither = -1
+# Scale vertex z value before writing to depth buffer: -1=Game default, 0=disable. 1=enable
+n64_z_scale = -1
+# Fast texrect rendering with hwfbe: -1=Game default, 0=disable. 1=enable
+optimize_texrect = -1
+# Do not copy auxiliary frame buffers: -1=Game default, 0=disable. 1=enable
+ignore_aux_copy = -1
+# Clear auxiliary texture frame buffers: -1=Game default, 0=disable. 1=enable
+hires_buf_clear = -1
+# Read alpha from framebuffer: -1=Game default, 0=disable. 1=enable
+fb_read_alpha = -1
+# Handle unchanged fb: -1=Game default, 0=disable. 1=enable
+useless_is_useless = -1
+# Set frambuffer CRC mode: -1=Game default, 0=disable CRC, 1=fast CRC, 2=safe CRC
+fb_crc_mode = -1
+# Filtering mode: -1=Game default, 0=automatic, 1=force bilinear, 2=force point sampled
+filtering = -1
+# Fog: -1=Game default, 0=disable. 1=enable
+fog = -1
+# Buffer clear on every frame: -1=Game default, 0=disable. 1=enable
+buff_clear = -1
+# Buffer swapping method: -1=Game default, 0=swap buffers when vertical interrupt has occurred, 1=swap buffers when set of conditions is satisfied. Prevents flicker on some games, 2=mix of first two methods
+swapmode = -1
+# Aspect ratio: -1=Game default, 0=Force 4:3, 1=Force 16:9, 2=Stretch, 3=Original
+aspect = -1
+# LOD calculation: -1=Game default, 0=disable. 1=fast, 2=precise
+lodmode = -1
+# Smart framebuffer: -1=Game default, 0=disable. 1=enable
+fb_smart = -1
+# Hardware frame buffer emulation: -1=Game default, 0=disable. 1=enable
+fb_hires = -1
+# Read framebuffer every frame (may be slow use only for effects that need it e.g. Banjo Kazooie, DK64 transitions): -1=Game default, 0=disable. 1=enable
+fb_read_always = -1
+# Render N64 frame buffer as texture: -1=Game default, 0=disable, 1=mode1, 2=mode2
+read_back_to_screen = -1
+# Show images written directly by CPU: -1=Game default, 0=disable. 1=enable
+detect_cpu_write = -1
+# Get frame buffer info: -1=Game default, 0=disable. 1=enable
+fb_get_info = -1
+# Enable software depth render: -1=Game default, 0=disable. 1=enable
+fb_render = -1
+# If true, skip up to maxframeskip frames to maintain clock schedule; if false, skip exactly maxframeskip frames
+autoframeskip = False
+# If autoframeskip is true, skip up to this many frames to maintain clock schedule; if autoframeskip is false, skip exactly this many frames
+maxframeskip = 0
+
+
+[Video-GLideN64]
+
+# Settings version. Don't touch it.
+configVersion = 29
+# Enable threaded video backend.
+ThreadedVideo = True
+# Set MultiSampling (MSAA) value. (0=off, 2,4,8,16=quality)
+MultiSampling = 0
+# Toggle Fast Approximate Anti-Aliasing (FXAA).
+FXAA = False
+# Screen aspect ratio. (0=stretch, 1=force 4:3, 2=force 16:9, 3=adjust)
+AspectRatio = 1
+# Swap frame buffers. (0=On VI update call, 1=On VI origin change, 2=On buffer update)
+BufferSwapMode = 0
+# Frame buffer size is the factor of N64 native resolution.
+UseNativeResolutionFactor = 1
+# Bilinear filtering mode. (0=N64 3point, 1=standard)
+bilinearMode = True
+# Remove halos around filtered textures.
+enableHalosRemoval = False
+# Max level of Anisotropic Filtering, 0 for off.
+anisotropy = 0
+# Enable dithering pattern on output image.
+EnableDitheringPattern = False
+# Enable hi-res noise dithering.
+EnableHiresNoiseDithering = False
+# Dither with color quantization.
+DitheringQuantization = True
+# Dithering mode for image in RDRAM. (0=disable, 1=bayer, 2=magic square, 3=blue noise)
+RDRAMImageDitheringMode = 3
+# Enable LOD emulation.
+EnableLOD = True
+# Enable hardware per-pixel lighting.
+EnableHWLighting = False
+# Enable pixel coverage calculation. Used for better blending emulation and wire-frame mode. Needs fast GPU.
+EnableCoverage = False
+# Enable software vertices clipping. Brings various benefits.
+EnableClipping = True
+# Use persistent storage for compiled shaders.
+EnableShadersStorage = True
+# Do not use shaders to emulate N64 blending modes. Works faster on slow GPU. Can cause glitches.
+EnableLegacyBlending = False
+# Enable hybrid integer scaling filter. Can be slow with low-end GPUs.
+EnableHybridFilter = True
+# Use fast but less accurate shaders. Can help with low-end GPUs.
+EnableInaccurateTextureCoordinates = False
+# Enable writing of fragment depth. Some mobile GPUs do not support it, thus made optional. Leave enabled.
+EnableFragmentDepthWrite = True
+# Use GLideN64 per-game settings.
+EnableCustomSettings = True
+# Make texrect coordinates continuous to avoid black lines between them. (0=Off, 1=Auto, 2=Force)
+CorrectTexrectCoords = 0
+# Render 2D texrects in native resolution to fix misalignment between parts of 2D image. (0=Off, 1=Optimized, 2=Unoptimized)
+EnableNativeResTexrects = 0
+# Render backgrounds mode. (HLE only). (0=One piece (fast), 1=Stripped (precise))
+BackgroundsMode = 1
+# Bound texture rectangle texture coordinates to the values they take in native resolutions. It prevents garbage due to fetching out of texture bounds, but can result in hard edges. (0=Off, 1=On)
+EnableTexCoordBounds = 0
+# Enable frame and/or depth buffer emulation.
+EnableFBEmulation = True
+# Copy auxiliary buffers to RDRAM.
+EnableCopyAuxiliaryToRDRAM = False
+# Enable N64 depth compare instead of OpenGL standard one. Experimental. (0=Off, 1=Fast, 2=Compatible)
+EnableN64DepthCompare = 0
+# Force depth buffer clear. Hack. Needed for Eikou no Saint Andrews.
+ForceDepthBufferClear = False
+# Disable buffers read/write with FBInfo. Use for games which do not work with FBInfo.
+DisableFBInfo = True
+# Read color buffer by 4kb chunks (strictly follow FBRead specification).
+FBInfoReadColorChunk = False
+# Read depth buffer by 4kb chunks (strictly follow FBRead specification).
+FBInfoReadDepthChunk = True
+# Enable color buffer copy to RDRAM. (0=do not copy, 1=copy in sync mode, 2=Double Buffer, 3=Triple Buffer)
+EnableCopyColorToRDRAM = 2
+# Enable depth buffer copy to RDRAM. (0=do not copy, 1=copy from video memory, 2=use software render)
+EnableCopyDepthToRDRAM = 2
+# Enable color buffer copy from RDRAM.
+EnableCopyColorFromRDRAM = False
+# Enable resulted image crop by Overscan.
+EnableOverscan = False
+# PAL mode. Left bound of Overscan.
+OverscanPalLeft = 0
+# PAL mode. Right bound of Overscan.
+OverscanPalRight = 0
+# PAL mode. Top bound of Overscan.
+OverscanPalTop = 0
+# PAL mode. Bottom bound of Overscan.
+OverscanPalBottom = 0
+# NTSC mode. Left bound of Overscan.
+OverscanNtscLeft = 0
+# NTSC mode. Right bound of Overscan.
+OverscanNtscRight = 0
+# NTSC mode. Top bound of Overscan.
+OverscanNtscTop = 0
+# NTSC mode. Bottom bound of Overscan.
+OverscanNtscBottom = 0
+# Texture filter. (0=none, 1=Smooth filtering 1, 2=Smooth filtering 2, 3=Smooth filtering 3, 4=Smooth filtering 4, 5=Sharp filtering 1, 6=Sharp filtering 2)
+txFilterMode = 0
+# Texture enhancement. (0=none, 1=store as is, 2=X2, 3=X2SAI, 4=HQ2X, 5=HQ2XS, 6=LQ2X, 7=LQ2XS, 8=HQ4X, 9=2xBRZ, 10=3xBRZ, 11=4xBRZ, 12=5xBRZ, 13=6xBRZ)
+txEnhancementMode = 0
+# Deposterize texture before enhancement.
+txDeposterize = False
+# Don't filter background textures.
+txFilterIgnoreBG = False
+# Size of memory cache for enhanced textures in megabytes.
+txCacheSize = 100
+# Use high resolution texture packs if available.
+txHiresEnable = False
+# Allow to fully use the alpha channel for high resolution textures.
+txHiresFullAlphaChannel = True
+# Use alternative method for paletted textures CRC calculation.
+txHresAltCRC = False
+# Zip texture cache.
+txCacheCompression = True
+# Force the use of 16-bit texture formats for HD textures.
+txForce16bpp = False
+# Save texture cache to hard disk.
+txSaveCache = True
+# Dump textures
+txDump = False
+# Use file storage instead of memory cache for enhanced textures.
+txEnhancedTextureFileStorage = False
+# Use file storage instead of memory cache for HD textures.
+txHiresTextureFileStorage = False
+# Use no file storage or cache for HD textures.
+txNoTextureFileStorage = False
+# Limit hi-res textures size in VRAM (in MB, 0 = no limit)
+txHiresVramLimit = 0
+# Path to folder with hi-res texture packs.
+txPath = "/home/ark/.local/share/mupen64plus//hires_texture"
+# Path to folder where plugin saves texture cache files.
+txCachePath = "/home/ark/.cache/mupen64plus//cache"
+# Path to folder where plugin saves dumped textures.
+txDumpPath = "/home/ark/.cache/mupen64plus//texture_dump"
+# File name of True Type Font for text messages.
+fontName = "FreeSans.ttf"
+# Font size.
+fontSize = 18
+# Font color in RGB format.
+fontColor = "B5E61D"
+# Force gamma correction.
+ForceGammaCorrection = False
+# Gamma correction level.
+GammaCorrectionLevel = 2.000000
+# Show FPS counter.
+ShowFPS = False
+# Show VI/s counter.
+ShowVIS = False
+# Show percent counter.
+ShowPercent = False
+# Show internal resolution.
+ShowInternalResolution = False
+# Show rendering resolution.
+ShowRenderingResolution = False
+# Show statistics for drawn elements.
+ShowStatistics = False
+# Counters position. (1=top left, 2=top center, 4=top right, 8=bottom left, 16=bottom center, 32=bottom right)
+CountersPos = 8
+# Hotkey: toggle textures dump
+hkTexDump = ""
+# Hotkey: reload HD textures
+hkHdTexReload = ""
+# Hotkey: toggle HD textures
+hkHdTexToggle = ""
+# Hotkey: toggle texcoords bounds
+hkTexCoordBounds = ""
+# Hotkey: toggle 2D texrects in native resolution
+hkNativeResTexrects = ""
+# Hotkey: toggle VSync
+hkVsync = ""
+# Hotkey: toggle frame buffer emulation
+hkFBEmulation = ""
+# Hotkey: toggle N64 depth compare
+hkN64DepthCompare = ""
+# Hotkey: toggle OSD VI/S
+hkOsdVis = ""
+# Hotkey: toggle OSD FPS
+hkOsdFps = ""
+# Hotkey: toggle OSD percent
+hkOsdPercent = ""
+# Hotkey: toggle OSD internal resolution
+hkOsdInternalResolution = ""
+# Hotkey: toggle OSD rendering resolution
+hkOsdRenderingResolution = ""
+# Hotkey: toggle force gamma correction
+hkForceGammaCorrection = ""
+# Hotkey: toggle inaccurate texture coordinates
+hkInaccurateTexCords = ""
+
+
+[Video-Rice]
+
+# Mupen64Plus Rice Video Plugin config parameter version number
+Version = 1
+# Frame Buffer Emulation (0=ROM default, 1=disable)
+FrameBufferSetting = 1
+# Frequency to write back the frame buffer (0=every frame, 1=every other frame, etc)
+FrameBufferWriteBackControl = 0
+# Render-to-texture emulation (0=none, 1=ignore, 2=normal, 3=write back, 4=write back and reload)
+RenderToTexture = 1
+# Control when the screen will be updated (0=ROM default, 1=VI origin update, 2=VI origin change, 3=CI change, 4=first CI change, 5=first primitive draw, 6=before screen clear, 7=after screen drawn)
+ScreenUpdateSetting = 4
+# Force to use normal alpha blender
+NormalAlphaBlender = False
+# Use a faster algorithm to speed up texture loading and CRC computation
+FastTextureLoading = True
+# Use different texture coordinate clamping code
+AccurateTextureMapping = False
+# Force emulated frame buffers to be in N64 native resolution
+InN64Resolution = True
+# Try to reduce Video RAM usage (should never be used)
+SaveVRAM = False
+# Enable this option to have better render-to-texture quality
+DoubleSizeForSmallTxtrBuf = False
+# Force to use normal color combiner
+DefaultCombinerDisable = False
+# Enable game-specific settings from INI file
+EnableHacks = True
+# If enabled, graphics will be drawn in WinFrame mode instead of solid and texture mode
+WinFrameMode = False
+# N64 Texture Memory Full Emulation (may fix some games, may break others)
+FullTMEMEmulation = False
+# Enable vertex clipper for fog operations
+OpenGLVertexClipper = False
+# Enable/Disable SSE optimizations for capable CPUs
+EnableSSE = True
+# If this option is enabled, the plugin will skip every other frame
+SkipFrame = False
+# If enabled, texture enhancement will be done only for TxtRect ucode
+TexRectOnly = False
+# If enabled, texture enhancement will be done only for textures width+height<=128
+SmallTextureOnly = False
+# Select hi-resolution textures based only on the CRC and ignore format+size information (Glide64 compatibility)
+LoadHiResCRCOnly = True
+# Enable hi-resolution texture file loading
+LoadHiResTextures = False
+# Enable texture dumping
+DumpTexturesToFiles = False
+# Display On-screen FPS
+ShowFPS = False
+# Use Mipmapping? 0=no, 1=nearest, 2=bilinear, 3=trilinear
+Mipmapping = 0
+# Enable, Disable fog generation (0=Disable, 1=Enable)
+FogMethod = 0
+# Force to use texture filtering or not (0=auto: n64 choose, 1=force no filtering, 2=force filtering)
+ForceTextureFilter = 0
+# Primary texture enhancement filter (0=None, 1=2X, 2=2XSAI, 3=HQ2X, 4=LQ2X, 5=HQ4X, 6=Sharpen, 7=Sharpen More, 8=External, 9=Mirrored)
+TextureEnhancement = 0
+# Secondary texture enhancement filter (0 = none, 1-4 = filtered)
+TextureEnhancementControl = 0
+# Color bit depth to use for textures (0=default, 1=32 bits, 2=16 bits)
+TextureQuality = 0
+# Z-buffer depth (only 16 or 32)
+OpenGLDepthBufferSetting = 16
+# Enable/Disable MultiSampling (0=off, 2,4,8,16=quality)
+MultiSampling = 0
+# Color bit depth for rendering window (0=32 bits, 1=16 bits)
+ColorQuality = 1
+# OpenGL level to support (0=auto, 1=OGL_FRAGMENT_PROGRAM)
+OpenGLRenderSetting = 0
+# Enable/Disable Anisotropic Filtering for Mipmapping (0=no filtering, 2-16=quality). This is uneffective if Mipmapping is 0. If the given value is to high to be supported by your graphic card, the value will be the highest value your graphic card can support. Better result with Trilinear filtering
+AnisotropicFiltering = 0
+# If true, use polygon offset values specified below
+ForcePolygonOffset = False
+# Specifies a scale factor that is used to create a variable depth offset for each polygon
+PolygonOffsetFactor = 0.000000
+# Is multiplied by an implementation-specific value to create a constant depth offset
+PolygonOffsetUnits = 0.000000
 ```
 
 
