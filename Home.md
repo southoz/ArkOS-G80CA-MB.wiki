@@ -1,4 +1,4 @@
-#Welcome to the ArkOS-G80CA-MB wiki!
+# Welcome to the ArkOS-G80CA-MB wiki!
 
 ## G80CA-MB Limitations
 * The Function Button does not work. Should be mapped in the DTB from play_joystick to zed_keyboard, but when adding a 19th button and trying all the spare gpio pins, it never responds, crashes the system, or stops the control pad from working.
