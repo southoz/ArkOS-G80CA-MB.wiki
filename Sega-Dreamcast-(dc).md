@@ -37,10 +37,10 @@ BIOS Files must be included for full-speed emulation.
 | Analog Right | Left Analogue Right |
 
 ### Emulator Controls
-| Action       | Combination                  |
+| Action | Key/Combination |
 |--------------|------------------------------|
-| Retroarch Menu | L3 + R3                      | 
-| Quit Retroarch | Start + Select               | 
+| Retroarch Menu | Function | 
+| Quit Retroarch | Start + Select | 
 
 *** 
 
