@@ -34,9 +34,9 @@
 | Analog Right | Left Analogue Right |
 
 ### Emulator Controls
-| Action       | Combination                  |
+| Action       | Key/Combination |
 |--------------|------------------------------|
-| Retroarch Menu | L3 + R3                      | 
+| Retroarch Menu | Funtion                      | 
 | Quit Retroarch | Start + Select               | 
 
 *** 
