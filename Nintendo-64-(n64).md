@@ -36,9 +36,9 @@ The Rice video plugin, while fast, does not support on-screen display of mupen64
 | C Button Right | Left Analogue Right |
 
 ### Emulator Controls
-| Action | Combination |
+| Action | Key/Combination |
 |--------------|------------------------------|
-| Pause  | L3 + R3 | 
+| Pause  |Function | 
 | Quit | Start + Select | 
 | Save State | Select + B Button | 
 | Load State | Select + A Button |
@@ -106,7 +106,7 @@ DEFAULT_FREQUENCY = 33600
 SWAP_CHANNELS = False
 # Size of primary buffer in output samples. This is where audio is loaded after it's extracted from n64's memory.
 PRIMARY_BUFFER_SIZE = 32768
-# Fullness level target for Primary audio buffer, in equivalent output samples. This value must be larger than the SECONDARY_BUFFER_SIZE. Decreasing this value will reduce audio latency but requires a faster PC to avoid choppiness. Increasing this will increase audio latency but reduce the chance of drop-outs.
+# Fullness level target for Primary audio buffer, in equivalent output samples. This value must be larger than the SECONDARY_BUFFER_SIZE. Decreasing this value will reduce audio latency, but requires a faster PC to avoid choppiness. Increasing this will increase audio latency but reduce the chance of drop-outs.
 PRIMARY_BUFFER_TARGET = 4096
 # Size of secondary buffer in output samples. This is SDL's hardware buffer. The SDL documentation states that this should be a power of two between 512 and 8192.
 SECONDARY_BUFFER_SIZE = 2048
@@ -118,7 +118,7 @@ VOLUME_CONTROL_TYPE = 1
 VOLUME_ADJUST = 5
 # Default volume when a game is started.  Only used if VOLUME_CONTROL_TYPE is 1
 VOLUME_DEFAULT = 100
-# Synchronize Video/Audio
+# Synchronise Video/Audio
 AUDIO_SYNC = False
 
 
