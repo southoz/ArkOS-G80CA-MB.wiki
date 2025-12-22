@@ -36,9 +36,9 @@ The PPSSPP controls service has been disabled when using the default emulator. T
 | Nub Right   | Left Analogue Right          |
 
 ### Emulator Controls
-| Action       | Combination                  |
+| Action       | Key/Combination                  |
 |--------------|------------------------------|
-| PPSSPP Menu  | L3 + R3                      | 
+| PPSSPP Menu  | Function                     | 
 | Quit PSP     | Start + Select               | 
 | Reset PSP    | L2 + R2                      | 
 | Save State   | L2 + B Button                | 
