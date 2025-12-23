@@ -46,7 +46,8 @@ BIOS Files must be included for full-speed emulation.
 
 ## Retroarch Core options
 
-### Flycast Core Options /home/ark/.config/retroarch32/retroarch-core-options.cfg
+### Flycast Core Options 
+/home/ark/.config/retroarch32/retroarch-core-options.cfg
 
 ```
 reicast_allow_service_buttons = "disabled"
@@ -121,7 +122,8 @@ reicast_widescreen_cheats = "disabled"
 reicast_widescreen_hack = "disabled"
 ```
 
-### Flycast Core Configuration Overrides /home/ark/.config/retroarch32/config/Flycast/dreamcast.cfg
+### Flycast Core Configuration Overrides 
+/home/ark/.config/retroarch32/config/Flycast/dreamcast.cfg
 
 ```
 audio_max_timing_skew = "0.050000"
@@ -136,7 +138,8 @@ video_scale_integer = "true"
 video_scale_integer_scaling = "2"
 ```
 
-### Flycast Controller Remap /home/ark/.config/retroarch32/config/remaps/Flycast/dreamcast.rmp
+### Flycast Controller Remap 
+/home/ark/.config/retroarch32/config/remaps/Flycast/dreamcast.rmp
 
 ```
 input_libretro_device_p1 = "1"
