@@ -8,6 +8,9 @@
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#nintendo-ds) |
 | EASYROMS Folder | nds |
 | Linux Path | /roms/nds |
+| BIOS File | /bios/nds_bios_arm7.bin |
+| BIOS File | /bios/nds_bios_arm9.bin |
+| BIOS File | /bios/nds_firmware.bin |
 
 I have defaulted to frameskip of 2 due to the limitations of the RK3326; this can be adjusted in the emulator menu.
 
