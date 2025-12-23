@@ -14,7 +14,7 @@ The emulator creates a binary on your SD Card for the current game, which can ta
 
 ***
 ## Controls
-![](TBA)
+![](https://docs.libretro.com/image/controller/saturn.png)
 
 ### Emulator Game Controls
 
@@ -23,8 +23,8 @@ The emulator creates a binary on your SD Card for the current game, which can ta
 | A Button | Y Button (Left) |
 | B Button | B Button (Bottom) |
 | C Button | A Button (Right) |
-| X Button | L1 Button |
-| Y Button | X Button (Top) |
+| X Button | X Button (Top)  |
+| Y Button | L1 Button |
 | Z Button | R1 Button) |
 | Left Sholder | L2 Button |
 | Right Sholder | R2 Button |
