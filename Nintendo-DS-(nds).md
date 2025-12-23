@@ -1,10 +1,9 @@
 ## Emulator Details
 
-| Emulator| [Advanced Drastic](https://github.com/lcdyk0517) |
-|-------------|------------------------------|
-| Version | 1.19.3 |
-| Backend | Simple DirectMedia Layer |
-| Drastic Library Files | [Advanced Drastic](https://github.com/lcdyk0517) |
+| Emulator| [Advanced Drastic - ArkOS4Clone Build ](https://github.com/lcdyk0517) |
+|-|-|
+| Version | 2.5.2.0 |
+| Backend | [Drastic Library Files](https://github.com/trngaje/advanced_drastic/releases) |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#nintendo-ds) |
 | EASYROMS Folder | nds |
 | Linux Path | /roms/nds |
