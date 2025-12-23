@@ -1,14 +1,16 @@
 ## Emulator Details
 
-| Emulator| yabasanshiro](https://github.com/mupen64plus) |
+| Emulator| yabasanshiro |
 |-------------|------------------------------|
-| Version | 2.0 |
+| Version | 1.9.0 |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#sega-saturn) |
 | EASYROMS Folder | saturn |
 | Linux Path | /roms/saturn|
-| BIOS File | /bios/saturn.bin |
+| BIOS File | /bios/saturn_bios.bin |
 
-You really have to be honest about the RK3326's ability to emulate Saturn; some 2D games run fine, but in general, it is very hit-or-miss.
+You really have to be honest about the RK3326's ability to emulate Saturn: some 2D games run fine, but overall it is very hit-or-miss. I found that using bin/cue images over chd yielded about 5% performance increase and was able to complete an arcade mode run on Sega Rally.
+
+The emulator creates a binary on your SD Card for the current game, which can take about 10 seconds during boot.
 
 ***
 ## Controls
@@ -21,9 +23,9 @@ You really have to be honest about the RK3326's ability to emulate Saturn; some 
 | A Button | Y Button (Left) |
 | B Button | B Button (Bottom) |
 | C Button | A Button (Right) |
-| X Button | Y Button (Left) |
-| Y Button | B Button (Bottom) |
-| Z Button | A Button (Right) |
+| X Button | L1 Button |
+| Y Button | X Button (Top) |
+| Z Button | R1 Button) |
 | Left Sholder | L2 Button |
 | Right Sholder | R2 Button |
 | D-Pad Up | D-Pad Up |
