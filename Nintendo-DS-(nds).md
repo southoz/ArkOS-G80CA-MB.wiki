@@ -39,15 +39,18 @@ I have defaulted to frameskip of 2 due to the limitations of the RK3326; this ca
 | Stylus Right  | Left Analogue Right |
 
 ### Emulator Controls
+
+Swap Layout will change between screens when a single screen is focused.
+
 | Action  | Key |
 |-|-|
 | Drastic Menu | Function  | 
-| Swap Screen Layout | R2 | 
-| Focus Screen | L2 | 
+| Focus Screen | R2 | 
+| Swap Layout | L2 | 
 
 ### Drastic Menu Controls
 
-The back button serves as a delete key in some submenus. For example, in the control menu, it clears a control binding, and to go back to the main menu, you need to 
+The back button serves as a delete key in some submenus and is not to be confused with the exit or previous menu function.
 
 | Drastic | G80CA-MB |
 |-|-|
