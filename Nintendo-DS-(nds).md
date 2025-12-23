@@ -16,7 +16,7 @@ I have defaulted to frameskip of 2 due to the limitations of the RK3326; this ca
 
 ***
 ## Controls
-![](https://wiki.recalbox.com/tutorials/controllers/controllers/use-psp-as-controller/psp-config.png)
+![](https://docs.libretro.com/image/controller/nds.png)
 
 ### Emulator Game Controls
 
