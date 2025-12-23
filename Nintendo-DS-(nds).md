@@ -52,12 +52,12 @@ The back button serves as a delete key in some submenus. For example, in the con
 | Drastic | G80CA-MB |
 |-|-|
 | Select | A Button (Right) |
-| Back | B Button (Bottom) |
+| Exit | B Button (Bottom) |
+| Back/Delete | Y Button (Left) |
 | Menu Up | D-Pad Up |
 | Menu Down | D-Pad Down |
 | Menu Left | D-Pad Left |
 | Menu Right | D-Pad Right |
-| Exit Menu | Function |
 
 *** 
 
@@ -66,23 +66,152 @@ The back button serves as a delete key in some submenus. For example, in the con
 | Directory | Purpose |
 |-----------|-------- |
 | /opt/drastic | Drastic install folder with binary, libs, assets and configs |
-|
-
-
-
 
 ### Drastic Configuration
-drastic.cfg
+/opt/drastic/config/drastic.cfg
 
 ```
-TBA
+frameskip_type = 2
+frameskip_value = 2
+safe_frameskip = 0
+show_frame_counter = 0
+screen_orientation = 1
+screen_scaling = 2
+screen_swap = 0
+savestate_number = 0
+fast_forward = 0
+enable_sound = 1
+clock_speed = 0
+threaded_3d = 0
+mirror_touch = 0
+compress_savestates = 1
+savestate_snapshot = 1
+unzip_roms = 0
+backup_in_savestates = 1
+ignore_gamecard_limit = 0
+frame_interval = 0
+trim_roms = 0
+fix_main_2d_screen = 0
+disable_edge_marking = 0
+hires_3d = 0
+use_rtc_custom_time = 0
+rtc_custom_time = 0
+rtc_system_time = 0
+slot2_device_type = 0
+rumble_frames = 3
+firmware.username = Dr Drastic
+firmware.language = 1
+firmware.favorite_color = 0
+firmware.birthday_month = 1
+firmware.birthday_day = 1
+enable_cheats = 1
+controls_a[CONTROL_INDEX_UP] = 1038
+controls_a[CONTROL_INDEX_DOWN] = 1039
+controls_a[CONTROL_INDEX_LEFT] = 1040
+controls_a[CONTROL_INDEX_RIGHT] = 1041
+controls_a[CONTROL_INDEX_A] = 1024
+controls_a[CONTROL_INDEX_B] = 1025
+controls_a[CONTROL_INDEX_X] = 1026
+controls_a[CONTROL_INDEX_Y] = 1027
+controls_a[CONTROL_INDEX_L] = 1028
+controls_a[CONTROL_INDEX_R] = 1029
+controls_a[CONTROL_INDEX_START] = 1033
+controls_a[CONTROL_INDEX_SELECT] = 1032
+controls_a[CONTROL_INDEX_HINGE] = 65535
+controls_a[CONTROL_INDEX_TOUCH_CURSOR_UP] = 1217
+controls_a[CONTROL_INDEX_TOUCH_CURSOR_DOWN] = 1153
+controls_a[CONTROL_INDEX_TOUCH_CURSOR_LEFT] = 1216
+controls_a[CONTROL_INDEX_TOUCH_CURSOR_RIGHT] = 1152
+controls_a[CONTROL_INDEX_TOUCH_CURSOR_PRESS] = 1036
+controls_a[CONTROL_INDEX_MENU] = 1037
+controls_a[CONTROL_INDEX_SAVE_STATE] = 65535
+controls_a[CONTROL_INDEX_LOAD_STATE] = 65535
+controls_a[CONTROL_INDEX_FAST_FORWARD] = 65336
+controls_a[CONTROL_INDEX_SWAP_SCREENS] = 65535
+controls_a[CONTROL_INDEX_SWAP_ORIENTATION_A] = 1030
+controls_a[CONTROL_INDEX_SWAP_ORIENTATION_B] = 1031
+controls_a[CONTROL_INDEX_LOAD_GAME] = 65535
+controls_a[CONTROL_INDEX_QUIT] = 65535
+controls_a[CONTROL_INDEX_FAKE_MICROPHONE] = 65535
+controls_a[CONTROL_INDEX_UI_UP] = 1038
+controls_a[CONTROL_INDEX_UI_DOWN] = 1039
+controls_a[CONTROL_INDEX_UI_LEFT] = 1040
+controls_a[CONTROL_INDEX_UI_RIGHT] = 1041
+controls_a[CONTROL_INDEX_UI_SELECT] = 1024
+controls_a[CONTROL_INDEX_UI_BACK] = 1027
+controls_a[CONTROL_INDEX_UI_EXIT] = 1025
+controls_a[CONTROL_INDEX_UI_PAGE_UP] = 331
+controls_a[CONTROL_INDEX_UI_PAGE_DOWN] = 334
+controls_a[CONTROL_INDEX_UI_SWITCH] = 0
+controls_b[CONTROL_INDEX_UP] = 65535
+controls_b[CONTROL_INDEX_DOWN] = 65535
+controls_b[CONTROL_INDEX_LEFT] = 65535
+controls_b[CONTROL_INDEX_RIGHT] = 65535
+controls_b[CONTROL_INDEX_A] = 65535
+controls_b[CONTROL_INDEX_B] = 65535
+controls_b[CONTROL_INDEX_X] = 65535
+controls_b[CONTROL_INDEX_Y] = 65535
+controls_b[CONTROL_INDEX_L] = 65535
+controls_b[CONTROL_INDEX_R] = 65535
+controls_b[CONTROL_INDEX_START] = 65535
+controls_b[CONTROL_INDEX_SELECT] = 65535
+controls_b[CONTROL_INDEX_HINGE] = 65535
+controls_b[CONTROL_INDEX_TOUCH_CURSOR_UP] = 65535
+controls_b[CONTROL_INDEX_TOUCH_CURSOR_DOWN] = 65535
+controls_b[CONTROL_INDEX_TOUCH_CURSOR_LEFT] = 65535
+controls_b[CONTROL_INDEX_TOUCH_CURSOR_RIGHT] = 65535
+controls_b[CONTROL_INDEX_TOUCH_CURSOR_PRESS] = 65535
+controls_b[CONTROL_INDEX_MENU] = 65535
+controls_b[CONTROL_INDEX_SAVE_STATE] = 65535
+controls_b[CONTROL_INDEX_LOAD_STATE] = 65535
+controls_b[CONTROL_INDEX_FAST_FORWARD] = 65535
+controls_b[CONTROL_INDEX_SWAP_SCREENS] = 65535
+controls_b[CONTROL_INDEX_SWAP_ORIENTATION_A] = 65535
+controls_b[CONTROL_INDEX_SWAP_ORIENTATION_B] = 65535
+controls_b[CONTROL_INDEX_LOAD_GAME] = 65535
+controls_b[CONTROL_INDEX_QUIT] = 65535
+controls_b[CONTROL_INDEX_FAKE_MICROPHONE] = 65535
+controls_b[CONTROL_INDEX_UI_UP] = 65535
+controls_b[CONTROL_INDEX_UI_DOWN] = 65535
+controls_b[CONTROL_INDEX_UI_LEFT] = 65535
+controls_b[CONTROL_INDEX_UI_RIGHT] = 65535
+controls_b[CONTROL_INDEX_UI_SELECT] = 65535
+controls_b[CONTROL_INDEX_UI_BACK] = 65535
+controls_b[CONTROL_INDEX_UI_EXIT] = 65535
+controls_b[CONTROL_INDEX_UI_PAGE_UP] = 65535
+controls_b[CONTROL_INDEX_UI_PAGE_DOWN] = 65535
+controls_b[CONTROL_INDEX_UI_SWITCH] = 65535
 ```
 
 
 ### Drastic Configuration 2
-drastic.cfg2
+/opt/drastic/config/drastic.cfg2
 ```
 TBA
 ```
+### Drastic Emulation Station Start Script
+/usr/local/bin/drastic.sh
+```
+#!/bin/bash
 
+directory="$(dirname "$1" | cut -d "/" -f2)"
 
+if  [[ ! -d "/${directory}/nds/backup" ]]; then
+  mkdir /${directory}/nds/backup
+fi
+if  [[ ! -d "/${directory}/nds/cheats" ]]; then
+  mkdir /${directory}/nds/cheats
+fi
+if  [[ ! -d "/${directory}/nds/savestates" ]]; then
+  mkdir /${directory}/nds/savestates
+fi
+if  [[ ! -d "/${directory}/nds/slot2" ]]; then
+  mkdir /${directory}/nds/slot2
+fi
+
+cd /opt/drastic
+
+LD_PRELOAD=./libs/libSDL2-2.0.so.0.3200.10 ./drastic "$1"
+
+sudo systemctl restart oga_events &
+```
