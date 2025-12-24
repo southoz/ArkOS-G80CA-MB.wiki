@@ -9,9 +9,8 @@
 | Linux Path | /roms/nds |
 | BIOS File | /bios/nds_bios_arm7.bin |
 | BIOS File | /bios/nds_bios_arm9.bin |
-|
-* I have defaulted to frameskip of 2 due to the limitations of the RK3326; this can be adjusted in the emulator menu.
-* Exit Emulator through the lovely Drastic Menu that lcdyk has updated from the default eye strain version.
+
+* Exit Emulator through the Drastic Menu via the function key.
 
 ***
 ## Controls
