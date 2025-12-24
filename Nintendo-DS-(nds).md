@@ -3,7 +3,7 @@
 | Emulator| [Advanced Drastic - ArkOS4Clone Build ](https://github.com/lcdyk0517) |
 |-|-|
 | Version | 2.5.2.0 |
-| Backend | [Drastic Library Files](https://github.com/trngaje/advanced_drastic/releases) |
+| Backend | Custom SDL2 libSDL2-2.0.so.0.3200.10 |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#nintendo-ds) |
 | EASYROMS Folder | nds |
 | Linux Path | /roms/nds |
