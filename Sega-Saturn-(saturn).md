@@ -8,9 +8,9 @@
 | Linux Path | /roms/saturn|
 | BIOS File | /bios/saturn_bios.bin |
 
-You really have to be honest about the RK3326's ability to emulate Saturn: some 2D games run fine, but overall it is very hit-or-miss. I found that using bin/cue images over chd yielded about 5% performance increase and was able to complete an arcade mode run on Sega Rally.
-
-The emulator creates a binary on your SD Card for the current game, which can take about 10 seconds during boot.
+* You really have to be honest about the RK3326's ability to emulate Saturn: some 2D games run fine, but overall it is very hit-or-miss. I found that using bin/cue images over chd yielded about 5% performance increase and was able to complete an arcade mode run on Sega Rally.
+* The emulator creates a binary on your SD Card for the current game, which can take about 10 seconds during boot.
+* Exit Emulator through the Yabasanshiro Menu via the function key.
 
 ***
 ## Controls
