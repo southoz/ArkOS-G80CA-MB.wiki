@@ -11,7 +11,8 @@
 | BIOS File | /bios/nds_bios_arm9.bin |
 | BIOS File | /bios/nds_firmware.bin |
 
-I have defaulted to frameskip of 2 due to the limitations of the RK3326; this can be adjusted in the emulator menu.
+* I have defaulted to frameskip of 2 due to the limitations of the RK3326; this can be adjusted in the emulator menu.
+* Exit Emulator through the lovely Drastic Menu that lcdyk has updated.
 
 ***
 ## Controls
@@ -50,7 +51,7 @@ Swap Layout will change between screens when a single screen is focused.
 
 ### Drastic Menu Controls
 
-The back button serves as a delete key in some submenus and is not to be confused with the exit or previous menu function.
+The back button serves as a delete key in some submenus and should not be confused with the exit or previous menu functions.
 
 | Drastic | G80CA-MB |
 |-|-|
