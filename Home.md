@@ -14,7 +14,6 @@
 * RTL8188EU drivers are included within the kernel
 * Volume is low, needs to be above 50%.
 * Battery Values shown in emulationstation are hit and miss.
-* Charging values are restricted by the current DTB values, which needs investigation (remove the SD card to charge fully).
 
 ## Helpful hints
 * Black Screen - Hold the power button for 10 seconds, release, then push for 2 seconds.
