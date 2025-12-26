@@ -8,7 +8,7 @@
 | EASYROMS Folder | gba |
 | Linux Path | /roms/gba |
 | BIOS File | /bios/gba_bios.bin|
-| Shader | TBA |
+| Shader | lcd3x |
 | Overlay| gba.cfg |
 
 ***
