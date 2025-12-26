@@ -6,7 +6,7 @@
 | Core Name | Gambatte |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#game-boy-color) |
 | EASYROMS Folder | gbc |
-| Linux Path | /roms/gba |
+| Linux Path | /roms/gbc |
 | BIOS File | /bios/gbc_bios.bin|
 | Shader | lcd3x |
 | Overlay| gba-4k.cfg |
