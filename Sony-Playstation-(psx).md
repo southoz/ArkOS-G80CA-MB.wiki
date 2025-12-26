@@ -46,9 +46,15 @@
 
 ### Emulator Controls
 | Action | Key/Combination |
-|--------------|------------------------------|
+|-|-|
 | Retroarch Menu | Function | 
 | Quit Retroarch | Start + Select | 
+| Save State | Select+ B Button | 
+| Load State | Select + A Button |
+| Prev State | Select + Y Button | 
+| Next State | Select + X Button | 
+| Fast Fwd | Select + D-Pad Right |
+| Rewind | Select + D-Pad Left | 
 
 *** 
 
