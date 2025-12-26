@@ -48,7 +48,7 @@
 
 ## Retroarch Core options
 
-### Gameboy Core Options 
+## mGBA Core Options 
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
