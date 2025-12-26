@@ -16,6 +16,8 @@ BIOS Files must be included for full-speed emulation.
 
 ## Controls
 
+![](https://docs.libretro.com/image/controller/dc.png)
+
 ### Emulator Game Controls
 
 | Dreamcast | G80CA-MB |
