@@ -4,7 +4,7 @@
 |-------------|------------------------------|
 | Core | Gambatte |
 | Core Name | Gambatte |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-1-psx) |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#game-boy) |
 | EASYROMS Folder | gb |
 | Linux Path | /roms/gb |
 | Shader | /bios/psxonpsp660.bin |
