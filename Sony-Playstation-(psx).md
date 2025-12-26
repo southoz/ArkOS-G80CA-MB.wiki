@@ -3,7 +3,7 @@
 | Emulator| [Retroarch32](https://github.com/hrydgard/ppsspp) |
 |-------------|------------------------------|
 | Core | PSX Rearmed Rumble |
-| Core Name | lr-flycast |
+| Core Name | PCSX-Rearmed |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-1-psx) |
 | EASYROMS Folder | psx |
 | Linux Path | /roms/psx |
