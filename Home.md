@@ -17,4 +17,4 @@
 
 ## Helpful hints
 * Black Screen - Hold the power button for 10 seconds, release, then push for 2 seconds.
-* I used the wrong DTB, and now my screen has fuzzy lines around the border. Power off, remove the battery, wait 10 minutes, then try with the correct DTB.
+* I used the wrong DTB, and now my screen has fuzzy lines around the border - Power off, remove the battery, wait 10 minutes, then try with the correct DTB.
