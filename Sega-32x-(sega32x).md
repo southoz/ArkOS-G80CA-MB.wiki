@@ -4,8 +4,8 @@
 |-------------|------------------------------|
 | Core | Picodrive |
 | Core Name | lr-picodrive |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#game-gear) |
-| EASYROMS Folder | Sega32x |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#sega-32x) |
+| EASYROMS Folder | sega32x |
 | Linux Path | /roms/sega32x |
 
 ***
