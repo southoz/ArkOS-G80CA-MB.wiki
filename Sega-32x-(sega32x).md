@@ -16,7 +16,7 @@
 
 ### Emulator Game Controls
 
-| Game Gear| G80CA-MB |
+| Sega 32x | G80CA-MB |
 |-|-|
 | A Button | Y Button (Left) |
 | B Button | B Button (Bottom) |
