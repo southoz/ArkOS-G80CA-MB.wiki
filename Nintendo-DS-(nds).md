@@ -74,7 +74,7 @@ The back button serves as a delete key in some submenus and should not be confus
 
 ```
 frameskip_type = 2
-frameskip_value = 2
+frameskip_value = 1
 safe_frameskip = 0
 show_frame_counter = 0
 screen_orientation = 1
