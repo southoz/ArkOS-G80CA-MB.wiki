@@ -3,7 +3,7 @@
 | Emulator| [Retroarch](https://github.com/hrydgard/ppsspp) |
 |-------------|------------------------------|
 | Core | Snes 9x |
-| Core Name | lr-genesis_plus_gx |
+| Core Name | lr-snes9x |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#super-nintendo-entertainment-system-snessuper-famicom-sfc) |
 | EASYROMS Folder | snes|
 | Linux Path | /roms/snes |
