@@ -4,7 +4,7 @@
 |-------------|------------------------------|
 | Core | Genesis GX Plus |
 | Core Name | lr-genesis_plus_gx |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#genesismegadrive) |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#sega-cd) |
 | EASYROMS Folder | segacd |
 | Linux Path | /roms/segacd |
 | BIOS Files | /bios/bios_CD_U.bin |
