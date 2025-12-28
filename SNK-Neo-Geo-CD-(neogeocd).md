@@ -31,7 +31,7 @@
 | Start | Start Button |
 | Select | Select Button |
 | Pad CD | L1 |
-| Pad AB | L1 |
+| Pad AB | R1 |
 | Pad BCD | L2 |
 | Pad ABC | R2 |
 
