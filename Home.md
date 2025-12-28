@@ -40,7 +40,7 @@
 | button 16           | dpleft                                         | D-pad Left                                                 | Yes                 |
 | button 17           | dpright                                        | D-pad Right                                                | Yes                 |
 
-### Complete Analog Axes Reference Table
+### Analog Axes Reference Table
 
 | Stick Part       | Standard GameController Name | Raw Joystick Axis | Axis Index | Values (positive/negative) | Typical Behavior / Notes |
 |-------------------|--------------------------------|-------------------|------------|--------------------------------------------|--------------------------|
