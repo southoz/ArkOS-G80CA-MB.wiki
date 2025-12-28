@@ -95,3 +95,24 @@ fbneo-sample-interpolation = "4-point 3rd order"
 fbneo-samplerate = "48000"
 fbneo-vertical-mode = "disabled"
 ```
+
+### Neo Geo CD Controller Remap 
+/home/ark/.config/retroarch32/config/remaps/NeoCD/neogeocd.rmp
+
+```
+input_libretro_device_p1 = "1"
+input_player1_analog_dpad_mode = "1"
+input_player1_btn_l = "14"
+input_player1_btn_l2 = "15"
+input_player1_btn_l3 = "-1"
+input_player1_btn_r = "12"
+input_player1_btn_r3 = "-1"
+input_remap_port_p1 = "0"
+input_turbo_allow_dpad = "false"
+input_turbo_bind = "-1"
+input_turbo_button = "0"
+input_turbo_duty_cycle = "0"
+input_turbo_enable = "true"
+input_turbo_mode = "1"
+input_turbo_period = "6"
+```
