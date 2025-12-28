@@ -1,9 +1,8 @@
 ## Emulator Details
 
-| Emulator| [lzdoom](https://github.com/mupen64plus) |
+| Emulator| [lzdoom](https://github.com/drfrag666/lzdoom) |
 |-------------|------------------------------|
-| Version | 2.0 |
-| Plugin | Rice |
+| Version | Dec  5 2020|
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#doom) |
 | EASYROMS Folder | doom |
 | Linux Path | /roms/doom |
@@ -14,7 +13,7 @@
 
 ### Emulator Game Controls
 
-| N64 | G80CA-MB |
+| Doom| G80CA-MB |
 |-----------|------------------------------|
 | A Button | B Button (Bottom) |
 | B Button | Y Button (Left) |
