@@ -20,7 +20,7 @@
 * I used the wrong DTB, and now my screen has fuzzy lines around the border - Power off, remove the battery, wait 10 minutes, then try with the correct DTB.
 
 ## SDL Joystick Details
-| Raw Joystick Button | Standard GameController Name (what games see) | Typical Physical Location on "play_joystick" cheap gamepad | Notes / Seen in log? |
+| Raw Joystick Button | Standard GameController Name (what games see) | Typical Physical Location on "play_joystick" | Notes / Seen in log? |
 |----------------------|------------------------------------------------|-------------------------------------------------------------|----------------------|
 | button 00           | a                                              | A (bottom, green/cross)                                    | Yes                 |
 | button 01           | b                                              | B (right, red/circle)                                      | Yes                 |
