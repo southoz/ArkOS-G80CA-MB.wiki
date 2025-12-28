@@ -4,9 +4,12 @@
 |-------------|------------------------------|
 | Core | Genesis GX Plus |
 | Core Name | lr-genesis_plus_gx |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#sega-cd) |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#master-system) |
 | EASYROMS Folder | mastersystem |
 | Linux Path | /roms/mastersystem |
+| BIOS File | /bios/bios_E.sms |
+| BIOS File | /bios/bios_U.sms |
+| BIOS File | /bios/bios_J.sms |
 
 ***
 
