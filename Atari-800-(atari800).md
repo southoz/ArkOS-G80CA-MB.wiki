@@ -15,20 +15,29 @@
 
 ## Controls
 
-![](https://docs.libretro.com/image/controller/gg.png)
+![](https://www.generationamiga.com/wp-content/uploads/2023/08/The-Atari-800XL-is-making-a-modern-return-atari-news-retro-computing-news.jpg)
 
 ### Emulator Game Controls
 
 | Atari 800 | G80CA-MB |
-|-|-|
-| A Button | A Button (Right) |
-| B Button | B Button (Bottom) |
-| D-Pad Up | D-Pad Up |
-| D-Pad Down | D-Pad Down |
-| D-Pad Left | D-Pad Left |
-| D-Pad Right | D-Pad Right |
-| Start | Start Button |
+|-------------|------------------------------|
+| Fire 2 | A Button (Right) |
+| Fire 1 | B Button (Bottom) |
+| Space / Fire 3 | Y Button (Left) |
+| Return | X Button (Top) |
+| Option | L1 Button |
+| Atari800 Menu | R1 Button |
+| Esc | L2 Button |
+| Help | R2 Button |
+| Virtual Keyboard | L3 Button |
+| R3 | R3 Button |
+| Joystick Up | D-Pad Up |
+| Joystick Down | D-Pad Down |
+| Joystick  Left | D-Pad Left |
+| Joystick  Right | D-Pad Right |
 | Select | Select Button |
+| Start | Start Button |
+
 
 ### Emulator Controls
 | Action | Key/Combination |
