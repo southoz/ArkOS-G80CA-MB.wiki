@@ -54,19 +54,16 @@
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
-atari800_artifacting = "disabled"
-atari800_artifacting_mode = "none"
-atari800_cassboot = "disabled"
-atari800_cfg = "disabled"
-atari800_f10 = "F1"
-atari800_internalbasic = "disabled"
-atari800_keyboard = "poll"
-atari800_ntscpal = "NTSC"
-atari800_opt1 = "disabled"
-atari800_opt2 = "none"
-atari800_resolution = "336x240"
-atari800_sioaccel = "disabled"
-atari800_system = "400/800 (OS B)"
+stella2014_color_depth = "16bit"
+stella2014_low_pass_filter = "disabled"
+stella2014_low_pass_range = "60"
+stella2014_mix_frames = "disabled"
+stella2014_paddle_analog_deadzone = "15"
+stella2014_paddle_analog_response = "linear"
+stella2014_paddle_analog_sensitivity = "50"
+stella2014_paddle_digital_sensitivity = "50"
+stella2014_stelladaptor_analog_center = "0"
+stella2014_stelladaptor_analog_sensitivity = "20"
 ```
 
 
