@@ -14,7 +14,7 @@
 
 ## Controls
 
-![](https://www.generationamiga.com/wp-content/uploads/2023/08/The-Atari-800XL-is-making-a-modern-return-atari-news-retro-computing-news.jpg)
+![](https://img0.etsystatic.com/016/0/6654392/il_fullxfull.450467534_583u.jpg)
 
 ### Emulator Game Controls
 
