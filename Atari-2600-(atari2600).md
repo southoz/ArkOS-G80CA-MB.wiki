@@ -3,7 +3,7 @@
 | Emulator| [Retroarch](https://github.com/hrydgard/ppsspp) |
 |-------------|------------------------------|
 | Core | Stella 2014 |
-| Core Name | [lr-atari800](https://docs.libretro.com/library/atari800/) |
+| Core Name | [lr-stella2014](https://github.com/libretro/stella2014-libretro) |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#atari-2600) |
 | EASYROMS Folder | atari2600 |
 | Linux Path | /roms/atari2600 |
