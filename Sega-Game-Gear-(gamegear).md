@@ -96,7 +96,7 @@ genesis_plus_gx_psg_preamp = "150"
 genesis_plus_gx_region_detect = "auto"
 ```
 
-### Gambatte Directory Shader
+### Genesis GX Plus Directory Shader
 /home/ark/.config/retroarch/config/Genesis GX Plus/gamegear.glslp
 
 ```
