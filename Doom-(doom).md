@@ -9,76 +9,86 @@
 
 ***
 ## Controls
-![](https://github.com/user-attachments/assets/aab1e152-9c08-498f-898f-d782caf3d44a)
 
 ### Emulator Game Controls
 
 | Doom| G80CA-MB |
 |-----------|------------------------------|
-| A Button | B Button (Bottom) |
-| B Button | Y Button (Left) |
-| Left Sholder | L2 Button |
-| Left Trigger | L1 Button |
-| Right Sholder | R1 Button |
-| D-Pad Up | D-Pad Up |
-| D-Pad Down | D-Pad Down |
-| D-Pad Left | D-Pad Left |
-| D-Pad Right | D-Pad Right |
-| Start | Start Button |
-| C Button Up | Left Analogue Up |
-| C Button Down | Left Analogue Down |
-| C Button Left | Left Analogue Left |
-| C Button Right | Left Analogue Right |
+| Crouch | A Button (Right) |
+| Jump | B Button (Bottom) |
+| Inventory Use | X Button (Top) |
+| Use/Open | L1 Button |
+| Fire | R1 Button |
+| Alt Fire | L2 Button |
+| Reload | R2 Button |
+| Inventory Use | D-Pad Up |
+| Inventory Next | D-Pad Down |
+| Previous Weapon | D-Pad Left |
+| Next Weapon | D-Pad Right |
+| Centre View | Select Button |
+| Map | Start Button |
+| Foward | Left Analogue Up |
+| Back | Left Analogue Down |
+| Straife Left | Left Analogue Left |
+| Straife Right | Left Analogue Right |
+| Look Up | Right Analogue Up |
+| Look Down | Right Analogue Down |
+| Left | Right Analogue Left |
+| Right | Right Analogue Right |
 
 ### Emulator Controls
 | Action | Key/Combination |
-|--------------|------------------------------|
-| Pause  |Function | 
+|-|-|
+| Menu  | Function | 
 | Quit | Start + Select | 
-| Save State | Select + B Button | 
-| Load State | Select + A Button |
-| Next State | Select + Y Button | 
-| Gameshark | Select + X Button |
+| Select | B Button (Bottom) |
+| Back | A Button (Right) |
+| Menu Up | Left Analogue Up |
+| Menu Down | Left Analogue Down |
+| Menu Left | Left Analogue Left |
+| Menu Right | Left Analogue Right |
 
 *** 
 
 ## Files and configuration
 ### Directories
 
-### Sample.ini
+### Doom Controls
+Subset of /home/ark/.config/lzdoom/lzdoom.ini
 
 ```
-; G80AC-MB R36S Clone
-[play_joystick]
-plugged = True
-mouse = False
-AnalogDeadzone = 4096,4096
-AnalogPeak = 32768,32768
-DPad U = "button(14)"
-DPad D = "button(15)"
-DPad R = "button(17)"
-DPad L = "button(16)"
-Start = "button(9)"
-Z Trig = "button(4)"
-B Button = "button(3)"
-A Button = "button(1)"
-C Button U = "axis(3+)"
-C Button D = "axis(3-)"
-C Button R = "axis(2+)"
-C Button L = "axis(2-)"
-R Trig = button(5)
-L Trig = button(6)
-Mempak switch = button(2)
-Rumblepak switch =
-# Analog axis configuration mappings
-X Axis = button(16,17)axis(0-,0+)
-Y Axis = button(14,15)axis(1-,1+)
-
-```
-
-### /home/ark/.config/mupen64plus/mupen64plus.cfg
-```
-TBA
+[Doom.Bindings]
+1=slot 1
+2=slot 2
+3=slot 3
+4=slot 4
+5=slot 5
+6=slot 6
+7=slot 7
+8=slot 8
+9=slot 9
+0=slot 0
+`=toggleconsole
+Joy1=+crouch
+Joy2=+jump
+Joy3=invuse
+Joy5=+use
+Joy6=+attack
+Joy7=+altattack
+joy8=+reload
+Joy9=centerview
+Joy10=togglemap
+Joy12=+speed
+Joy13=turn180
+Joy14=menu_main
+Joy15=invuse
+Joy16=invnext
+Joy17=weapprev
+Joy18=weapnext
+POV1Up=+forward
+POV1Right=+right
+POV1Down=+back
+POV1Left=+left
 ```
 
 ### Start Script
