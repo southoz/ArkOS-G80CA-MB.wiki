@@ -8,6 +8,37 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 
 ***
 
+# Render96EX (render96ex)
+
+## Super Mario 64
+
+**Game Controls**
+
+| N64 | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| Left Sholder | L2 Button |
+| Left Trigger | L1 Button |
+| Right Sholder | R1 Button |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+| C Button Up | Left Analogue Up |
+| C Button Down | Left Analogue Down |
+| C Button Left | Left Analogue Left |
+| C Button Right | Left Analogue Right |
+
+**Menu Controls**
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Quit | Start + Select | 
+
+*** 
+
 # Ship of Harkinan (soh)
 
 ## The Legend of Zelda: Ocarina of Time
