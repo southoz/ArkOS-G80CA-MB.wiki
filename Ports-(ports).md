@@ -14,10 +14,10 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 
 - There is a bug in the binary that prevents it from working with save states, as exFat doesn't support symbolic links; the Saves folder is mounted to ~/.local during gameplay.
 
-### Controls
+**Controls**
 ![](https://github.com/user-attachments/assets/aab1e152-9c08-498f-898f-d782caf3d44a)
 
-##### Emulator Game Controls
+**Emulator Game Controls**
 
 | N64 | G80CA-MB |
 |-----------|------------------------------|
@@ -36,7 +36,7 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 | C Button Left | Left Analogue Left |
 | C Button Right | Left Analogue Right |
 
-#### Emulator Controls
+**Emulator Controls**
 
 - The menu navigation with the controller is complex. Think of it as levels, and to move between the areas, you need to go back up a level and then go back down a level.
 
