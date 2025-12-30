@@ -8,7 +8,7 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 
 ***
 
-# Ship of Hanrkinan (soh)
+# Ship of Harkinan (soh)
 
 ## The Legend of Zelda: Ocarina of Time
 
@@ -46,7 +46,41 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 
 *** 
 
+# SpaghettiKart (spaghettikart)
 
+## Mario Kart 64
+
+**Game Controls**
+
+| N64 | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| Left Sholder | L2 Button |
+| Left Trigger | L1 Button |
+| Right Sholder | R1 Button |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+| C Button Up | Left Analogue Up |
+| C Button Down | Left Analogue Down |
+| C Button Left | Left Analogue Left |
+| C Button Right | Left Analogue Right |
+
+**Menu Controls**
+
+- The menu navigation with the controller is complex. Think of it as levels, and to move between the areas, you need to go back up a level and then go back down a level.
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Menu  | Start | 
+| Menu Select | Y Button (Left) | 
+| Menu Back | Y Button (Left) | 
+| Quit | Start + Select | 
+
+*** 
 
 
 
