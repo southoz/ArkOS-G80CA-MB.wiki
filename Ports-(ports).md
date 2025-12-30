@@ -1,10 +1,16 @@
-Due to the controller setup of the G80CA, using PortMaster presents challenges with the default configurations not working and the ports not being tuned for use on an RK3326 device. 
+Due to the G80CA controller's setup, using PortMaster presents challenges: the default configurations don't work, and the ports aren't tuned for use on an RK3326 device. 
+
+The Ports pack has been released to enable access to some of the gems available to the G80CA. There is an intent to add more over time. As some games require customised firmware, the firmware version must be equal to or greater than the Port Pack version.
+
+To install, copy the contents of the Port Pack to the ports folder on the EASYROMS partition.
+
+[Port Pack 30122005](http://drive.google.com)
 
 ***
 
 # Ship of Hanrkinan (Ocarina of Time)
 
-- There is a bug in the binary that prevents it from working with save states. As exFat doesn't support symbolic links, the Saves folder is mounted to ~/.local during gameplay.
+- There is a bug in the binary that prevents it from working with save states, as exFat doesn't support symbolic links; the Saves folder is mounted to ~/.local during gameplay.
 
 ***
 ## Controls
