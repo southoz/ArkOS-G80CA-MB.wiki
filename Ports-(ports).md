@@ -41,7 +41,7 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 |--------------|------------------------------|
 | Menu  | Start | 
 | Menu Select | Y Button (Left) | 
-| Menu Back | Y Button (Left) | 
+| Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
 
 *** 
@@ -77,7 +77,7 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 |--------------|------------------------------|
 | Menu  | Start | 
 | Menu Select | Y Button (Left) | 
-| Menu Back | Y Button (Left) | 
+| Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
 
 *** 
