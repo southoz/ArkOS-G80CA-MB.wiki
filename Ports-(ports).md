@@ -113,5 +113,90 @@ To install, copy the contents of the Port Pack to the ports folder on the EASYRO
 
 *** 
 
+# Sonic 1 (sonic1)
+
+## Sonic the Hedgehog
+
+**Game Controls**
+
+| Sonic | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+
+
+**Menu Controls**
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Menu  | Start | 
+| Menu Select | Start Button | 
+| Menu Back | Select Button | 
+| Quit | Start + Select | 
+
+*** 
+
+# Sonic 2 (sonic2)
+
+## Sonic the Hedgehog 2
+
+**Game Controls**
+
+| Sonic | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+
+
+**Menu Controls**
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Menu  | Start | 
+| Menu Select | Start Button | 
+| Menu Back | Select Button | 
+| Quit | Start + Select | 
+
+*** 
+
+# Sonic CD (soniccd)
+
+## Sonic the Hedgehog CD
+
+**Game Controls**
+
+| Sonic | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+
+
+**Menu Controls**
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Menu  | Start | 
+| Menu Select | Start Button | 
+| Menu Back | Select Button | 
+| Quit | Start + Select | 
+
+***  
+
+
 
 
