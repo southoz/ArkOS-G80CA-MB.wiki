@@ -4,7 +4,7 @@
 |-------------|------------------------------|
 | Core | Final Burn Neo |
 | Core Name | [lr-fbneo](https://docs.libretro.com/library/fbneo/) |
-| ArkOS Details | [[Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#cps-1) |
+| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#cps-1) |
 | EASYROMS Folder | cps1 |
 | Linux Path | /roms/cps1 |
 
