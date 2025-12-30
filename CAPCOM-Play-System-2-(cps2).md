@@ -42,7 +42,7 @@ Controls are set up automatically per game. If you don't like them and want to c
 ## Retroarch Core options
 
 ### Content Directory Options Overide 
-/home/ark/.config/retroarch32/config/remaps/FinalBurn Neo/cps1.rmp
+/home/ark/.config/retroarch32/config/remaps/FinalBurn Neo/cps3.rmp
 
 ```
 aspect_ratio_index = "21"
