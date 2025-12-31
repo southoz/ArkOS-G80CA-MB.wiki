@@ -28,10 +28,10 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 | D-Pad Left | D-Pad Left |
 | D-Pad Right | D-Pad Right |
 | Start | Start Button |
-| C Button Up | Left Analogue Up |
-| C Button Down | Left Analogue Down |
-| C Button Left | Left Analogue Left |
-| C Button Right | Left Analogue Right |
+| C Button Up | Right Analogue Up |
+| C Button Down | Right Analogue Down |
+| C Button Left | Right Analogue Left |
+| C Button Right | Right Analogue Right |
 
 **Menu Controls**
 
@@ -61,10 +61,10 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 | D-Pad Left | D-Pad Left |
 | D-Pad Right | D-Pad Right |
 | Start | Start Button |
-| C Button Up | Left Analogue Up |
-| C Button Down | Left Analogue Down |
-| C Button Left | Left Analogue Left |
-| C Button Right | Left Analogue Right |
+| C Button Up | Right Analogue Up |
+| C Button Down | Right Analogue Down |
+| C Button Left | Right Analogue Left |
+| C Button Right | Right Analogue Right |
 
 **Menu Controls**
 
@@ -97,10 +97,10 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 | D-Pad Left | D-Pad Left |
 | D-Pad Right | D-Pad Right |
 | Start | Start Button |
-| C Button Up | Left Analogue Up |
-| C Button Down | Left Analogue Down |
-| C Button Left | Left Analogue Left |
-| C Button Right | Left Analogue Right |
+| C Button Up | Right Analogue Up |
+| C Button Down | Right Analogue Down |
+| C Button Left | Right Analogue Left |
+| C Button Right | Right Analogue Right |
 
 **Menu Controls**
 
