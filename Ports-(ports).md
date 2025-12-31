@@ -12,7 +12,7 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 
 # Perfect Dark (perfectdark)
 
-I went with PC-like controls for the flexibility.
+I went with modern console-like controls because of the port's flexibility.
 
 **Game Controls**
 
