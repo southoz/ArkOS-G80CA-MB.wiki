@@ -2,11 +2,11 @@ Due to the G80CA controller's setup, using PortMaster presents challenges:
 - The default controller configurations don't work
 - The ports aren't tuned for use on a low-power RK3326 device. 
 
-The Ports pack has been released to enable access to some of the gems available to the G80CA. There is an intent to add more over time. As some games require customised firmware, the firmware version must be equal to or greater than the Port Pack version due to the customisations to allow some of the ports to work.
+The Ports pack has been released to enable access to some of the gems available to the G80CA. There is an intent to add more over time. As some games require customised firmware, the firmware version is important.
 
-To install, copy the contents of the Port Pack Zip to the ports folder on the EASYROMS partition.
+To install, copy the contents / required ports and launch script of the Port Pack Zip to the ports folder on the EASYROMS partition.
 
-[Ports Pack 30122005 Download](https://drive.google.com/file/d/1CA0JrSSwp3ujmbizyG1otzh0MsrQmIhr/view?usp=sharing)
+[Ports Pack 31122005 Download](https://drive.google.com/file/d/1_RJQNBR_MVWNhaUDOuVX-csVzuvG4Dyi/view?usp=sharing) - Requires Firmware 30122025 for Ships of Harkinan
 
 ***
 
