@@ -4,7 +4,7 @@ The Ports pack has been released to enable access to some of the gems available 
 
 To install, copy the contents of the Port Pack to the ports folder on the EASYROMS partition.
 
-[Port Pack 30122005](http://drive.google.com)
+[Port Pack 30122005 Download](https://drive.google.com/file/d/1lxf9iaElSSEqVEkO3kRJFB9VnQkadMZk/view?usp=sharing)
 
 ***
 
