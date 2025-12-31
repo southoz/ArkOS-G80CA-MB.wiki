@@ -10,6 +10,44 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 
 ***
 
+# Perfect Dark (perfectdark)
+
+I went with PC like controls due to the flexibility
+
+**Game Controls**
+
+| Perfect Dark | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| Fire | L1 Button |
+| Right Sholder | R1 Button |
+| Left Sholder | L2 Button |
+| Right Sholder | R2 Button |
+| Crouch | L3 Button |
+| Aim | R3 Button |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+| Forward | Left Analogue Up |
+| Back | Left Analogue Down |
+| Straife Left | Left Analogue Left |
+| Straife Right | Left Analogue Right |
+| Look Up | Right Analogue Up |
+| Look Down Down | Right Analogue Down |
+| Left | Right Analogue Left |
+| Right | Right Analogue Right |
+
+**Menu Controls**
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Quit | Start + Select | 
+
+***
+
 # Render96EX (render96ex)
 
 ## Super Mario 64
@@ -84,6 +122,8 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 | Menu Select | Y Button (Left) | 
 | Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
+
+***
 
 # Ship of Harkinan 2 (soh2)
 
