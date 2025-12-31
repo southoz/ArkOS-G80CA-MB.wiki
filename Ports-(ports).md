@@ -85,6 +85,44 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 | Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
 
+# Ship of Harkinan 2 (soh)
+
+## The Legend of Zelda: Majora's Mask
+
+**Game Controls**
+
+| N64 | G80CA-MB |
+|-----------|------------------------------|
+| A Button | B Button (Bottom) |
+| B Button | Y Button (Left) |
+| Left Sholder | L2 Button |
+| Left Trigger | L1 Button |
+| Right Sholder | R1 Button |
+| D-Pad Up | D-Pad Up |
+| D-Pad Down | D-Pad Down |
+| D-Pad Left | D-Pad Left |
+| D-Pad Right | D-Pad Right |
+| Start | Start Button |
+| Analogue Up | Left Analogue Up |
+| Analogue Down | Left Analogue Down |
+| Analogue Left | Left Analogue Left |
+| Analogue Right | Left Analogue Right |
+| C Button Up | Right Analogue Up |
+| C Button Down | Right Analogue Down |
+| C Button Left | Right Analogue Left |
+| C Button Right | Right Analogue Right |
+
+**Menu Controls**
+
+- The menu navigation with the controller is complex. Think of it as levels, and to move between the areas, you need to go back up a level and then go back down a level.
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Menu  | Start | 
+| Menu Select | Y Button (Left) | 
+| Menu Back | B Button (Bottom) | 
+| Quit | Start + Select | 
+
 *** 
 
 # SpaghettiKart (spaghettikart)
