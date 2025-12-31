@@ -85,7 +85,7 @@ To install, copy the contents of the Port Pack Zip to the ports folder on the EA
 | Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
 
-# Ship of Harkinan 2 (soh)
+# Ship of Harkinan 2 (soh2)
 
 ## The Legend of Zelda: Majora's Mask
 
