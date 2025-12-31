@@ -30,10 +30,14 @@ The Rice video plugin, while fast, does not support on-screen display of mupen64
 | D-Pad Left | D-Pad Left |
 | D-Pad Right | D-Pad Right |
 | Start | Start Button |
-| C Button Up | Left Analogue Up |
-| C Button Down | Left Analogue Down |
-| C Button Left | Left Analogue Left |
-| C Button Right | Left Analogue Right |
+| Analogue Up | Left Analogue Up |
+| Analogue Down | Left Analogue Down |
+| Analogue Left | Left Analogue Left |
+| Analogue Right | Left Analogue Right |
+| C Button Up | Right Analogue Up |
+| C Button Down | Right Analogue Down |
+| C Button Left | Right Analogue Left |
+| C Button Right | Right Analogue Right |
 
 ### Emulator Controls
 | Action | Key/Combination |
