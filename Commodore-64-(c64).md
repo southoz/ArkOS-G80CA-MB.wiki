@@ -19,27 +19,26 @@
 | C64 | G80CA-MB |
 |-------------|------------------------------|
 | Keyboard Space | A Button (Right) |
-| Fire | B Button (Bottom) |
+| Joystick Fire | B Button (Bottom) |
 | Keyboard Return | X Button (Top) |
 | Keyboard Escape | Y Button (Left) |
-| NA | L1 Button |
-| NA | R1 Button |
-| NA | L2 Button |
-| NA | R2 Button |
-| D-Pad Up | D-Pad Up |
-| D-Pad Down | D-Pad Down |
-| D-Pad Left | D-Pad Left |
-| D-Pad Right | D-Pad Right |
+| Keyboard F1 | L1 Button |
+| Switch Joyport | R1 Button |
+| Turbo Button | L2 Button |
+| Joystick Up | D-Pad Up |
+| Joystick Down | D-Pad Down |
+| Joystick Left | D-Pad Left |
+| Joystick Right | D-Pad Right |
 | Virtual Keyboard | Start Button |
 | Virtual Statusbar | Select Button |
-| Left Analog Up | Left Analogue Up |
-| Left Analog Down | Left Analogue Down |
-| Left Analog Left | Left Analogue Left |
-| Left Analog Right | Left Analogue Right |
-| NA | Right Analogue Up |
-| NA | Right Analogue Down |
-| NA | Right Analogue Left |
-| NA | Right Analogue Right |
+| Joystick Up | Left Analogue Up |
+| Joystick Down | Left Analogue Down |
+| Joystick Left | Left Analogue Left |
+| Joystick Right | Left Analogue Right |
+| Mouse Up | Right Analogue Up |
+| Mouse Down | Right Analogue Down |
+| Mouse Left | Right Analogue Left |
+| Mouse Right | Right Analogue Right |
 
 ### Emulator Controls
 | Action | Key/Combination |
