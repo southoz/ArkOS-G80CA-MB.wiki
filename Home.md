@@ -6,6 +6,10 @@
 ## Firmware Installation
 * Download the image from the releases and decompress it with 7-Zip
 * Recommend [Balena Etcher](https://etcher.balena.io/) to flash the extracted image to an SD Card 16GB or Greater.
+* If on a Panel 9 device:
+** Copy the dtb file [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz) to the BOOT Partition, 
+** Delete the Panel 8 dtb called rf3536k4ka.dtb
+** Rename the Panel 9 dtb from rf3536k4ka.dtb.panel9fnfix.1512Mhz to rf3536k4ka.dtb
 * Install the SD-Card into the right-hand TF Slot and power on.
 * Installation will take around 1 to 2 minutes to set up the SD card and expand the Roms Partition
 * Recommend storing your ROMs on a second SD card in the left-hand SD card slot so you don't have to copy them during a firmware update. This card will be automatically recognised and mounted during firmware installation.
@@ -20,7 +24,7 @@
 * Wireless is restricted by the limitations of output current on the OTG port. I have tried multiple adapters, but they keep disconnecting in the dmesg outputs
 * RTL8188EU drivers are included within the kernel
 * Volume is low, needs to be above 50%.
-* Battery Values shown in emulationstation are hit and miss.
+* Battery charge indicators on the LED are hit and miss; the device will charge to 100% when running off the kernel
 
 ## Helpful hints
 * Black Screen - Hold the power button for 10 seconds, release, then push for 2 seconds.
