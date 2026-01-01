@@ -4,8 +4,15 @@
 * Based on the ArkOS K36 Firmware with a modified Panel 8 and Panel 9 DTB file for the function button and 1512Mhz max speed.
 
 ## Firmware Installation
-* Download the image from the releases and decompress it with [7-Zip](https://7-zip.org/download.html)
-* Recommend [Balena Etcher](https://etcher.balena.io/) to flash the extracted image to an SD Card 16GB or Greater.
+* Download the image from the [releases](https://github.com/southoz/ArkOS-G80CA-MB/releases) 
+<img width="401" height="103" alt="image" src="https://github.com/user-attachments/assets/ebef4832-3180-47e1-93b8-95a1f58cb18e" />
+
+* Decompress it with [7-Zip](https://7-zip.org/download.html)
+<img width="527" height="136" alt="image" src="https://github.com/user-attachments/assets/d3c17020-1d15-4445-b15e-b3a410140bae" />
+
+* Recommend using [Balena Etcher](https://etcher.balena.io/) to flash the extracted image to an SD Card 16GB or Greater.
+<img width="498" height="316" alt="image" src="https://github.com/user-attachments/assets/954dc679-7d41-41eb-8627-d8dfe4f08583" />
+
 * If on a Panel 9 device:
   * Copy the dtb file [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz) to the BOOT Partition, 
   * Delete the Panel 8 dtb file called rf3536k4ka.dtb
