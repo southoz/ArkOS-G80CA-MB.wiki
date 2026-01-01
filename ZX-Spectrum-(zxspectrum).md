@@ -8,11 +8,13 @@
 | EASYROMS Folder | zxspectrum |
 | Linux Path | /roms/zxspectrum |
 
+* Emulator has been configured as Spectrum 128K 
+
 ***
 
 ## Controls
 
-![](https://pbs.twimg.com/media/FZdXL9LWIAEpmAw.jpg)
+![](https://8bittea.party/assets/images/vector-synthesis-pixels-12.png)
 
 ### Emulator Game Controls
 
