@@ -58,7 +58,14 @@ The MSX BIOS require the installation of the Machines and Databases folders into
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
-TBA
+bluemsx_auto_rewind_cas = "ON"
+bluemsx_cartmapper = "Auto"
+bluemsx_msxtype = "Auto"
+bluemsx_nospritelimits = "OFF"
+bluemsx_overscan = "disabled"
+bluemsx_sound_io_enable = "disabled"
+bluemsx_vdp_synctype = "Auto"
+bluemsx_ym2413_enable = "enabled"
 ```
 
 ### Directory Contents Core Options Overide
