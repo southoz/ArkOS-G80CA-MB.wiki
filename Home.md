@@ -3,6 +3,13 @@
 ## Firmware
 * Based on the ArkOS K36 Firmware with a modified Panel 8 and Panel 9 DTB file for the function button and 1512Mhz max speed.
 
+## Firmware Installation
+* Download the image from the releases and decompress it with 7-Zip
+* Recommend [Balena Etcher](https://etcher.balena.io/) to flash the extracted image to an SD Card 16GB or Greater.
+* Install the SD-Card into the right-hand TF Slot and power on.
+* Installation will take around 1 to 2 minutes to set up the SD card and expand the Roms Partition
+* Recommend storing your ROMs on a second SD card in the left-hand SD card slot so you don't have to copy them during a firmware update. This card will be automatically recognised and mounted during firmware installation.
+
 ## Firmware Enhancements
 * Focus on speed.
 * Cleanup of unused emulators, cores, scripts, logs, etc
