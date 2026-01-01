@@ -14,7 +14,7 @@
 
 ## Controls
 
-![](https://8bittea.party/assets/images/vector-synthesis-pixels-12.png)
+![](https://sinclair.comboios.info/sinclair/sinclair_zx-spectrum3.jpg)
 
 ### Emulator Game Controls
 
