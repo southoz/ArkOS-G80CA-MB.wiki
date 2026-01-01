@@ -56,7 +56,7 @@
 
 ## Retroarch Core options
 
-### Vice x64 Core Configuration 
+### Core Configuration 
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
@@ -178,14 +178,14 @@ vice_zoom_mode = "deprecated"
 vice_zoom_mode_crop = "deprecated"
 ```
 
-### Vice x64 Core Configuration Directory Overides
+### Core Configuration Directory Overides
 /home/ark/.config/retroarch/config/VICE x64/c64.cfg
 
 ```
 aspect_ratio_index = "22"
 ```
 
-### Directory Core Options Overide
+### Core Options Directory Overide
 /home/ark/.config/retroarch32/config/VICE x64/c64.opt
 
 ```
