@@ -17,18 +17,18 @@
 <img width="498" height="316" alt="image" src="https://github.com/user-attachments/assets/954dc679-7d41-41eb-8627-d8dfe4f08583" />
 
 5. If on a Panel 9 device:
-  * Copy the dtb file [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz) to the BOOT Partition, 
-  * Delete the Panel 8 dtb file called rf3536k4ka.dtb
-  * Rename the Panel 9 dtb from rf3536k4ka.dtb.panel9fnfix.1512Mhz to rf3536k4ka.dtb
+* Copy the dtb file [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz) to the BOOT Partition, 
+* Delete the Panel 8 dtb file called rf3536k4ka.dtb
+* Rename the Panel 9 dtb from rf3536k4ka.dtb.panel9fnfix.1512Mhz to rf3536k4ka.dtb
 <img width="632" height="113" alt="image" src="https://github.com/user-attachments/assets/6325790e-de05-4db5-b921-e4501caca27c" />
 
 6. Install the SD-Card into the right-hand TF Slot and power on.
 7. Installation will take around 1 to 2 minutes to set up the SD card and expand the Roms Partition
 8. Recommend storing your ROMs on a second SD card in the left-hand SD card slot so you don't have to copy them during a firmware update. This card will be automatically recognised and mounted during firmware installation:
-  * Format the second card as exFAT
-  * Name the new SD-Card EASYROMS
-  * Extract the contents of [EASYROMS.zip](https://drive.google.com/file/d/1Tkn4rv_trnzZfxxZE23sAd3qW1402fxI/view?usp=sharing) to the new card.
-  * If needed, force the device to use the second card from Emulationstation, Options -> Advanced -> Switch to SD2 for ROMs
+* Format the second card as exFAT
+* Name the new SD-Card EASYROMS
+* Extract the contents of [EASYROMS.zip](https://drive.google.com/file/d/1Tkn4rv_trnzZfxxZE23sAd3qW1402fxI/view?usp=sharing) to the new card.
+* If needed, force the device to use the second card from Emulationstation, Options -> Advanced -> Switch to SD2 for ROMs
 
 ## Firmware Enhancements
 * Focus on speed.
