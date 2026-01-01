@@ -5,7 +5,7 @@
 
 ## Firmware Installation
 1. Download the image from the [releases](https://github.com/southoz/ArkOS-G80CA-MB/releases) 
-<img width="401" height="103" alt="image" src="https://github.com/user-attachments/assets/ebef4832-3180-47e1-93b8-95a1f58cb18e" />
+<center><img width="401" height="103" alt="image" src="https://github.com/user-attachments/assets/ebef4832-3180-47e1-93b8-95a1f58cb18e" /></centre>
 
 
 2. Decompress it with [7-Zip](https://7-zip.org/download.html)
