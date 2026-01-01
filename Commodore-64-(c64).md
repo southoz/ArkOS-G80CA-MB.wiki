@@ -12,7 +12,7 @@
 
 ## Controls
 
-![](https://docs.libretro.com/image/controller/psx.png)
+![](https://pbs.twimg.com/media/FZdXL9LWIAEpmAw.jpg)
 
 ### Emulator Game Controls
 
