@@ -18,7 +18,7 @@
 
 ### Emulator Game Controls
 
-| Gameboy | G80CA-MB |
+| Neo Geo Pocket Color | G80CA-MB |
 |-|-|
 | B Button | A Button (Right) |
 | A Button | B Button (Bottom) |
