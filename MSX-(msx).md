@@ -52,9 +52,9 @@ The MSX BIOS require the installation of the Machines and Databases folders into
 
 *** 
 
-## blueMSX Core options
+## Retroarch Core options
 
-### blueMSX Core Options 
+### Core Configuration 
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
@@ -68,18 +68,11 @@ bluemsx_vdp_synctype = "Auto"
 bluemsx_ym2413_enable = "enabled"
 ```
 
-### Directory Contents Core Options Overide
-/home/ark/.config/retroarch32/config/remaps/TBA
+### Core Configuration Directory Overides
+/home/ark/.config/retroarch/config/blueMSX/msx.cfg
 
 ```
-TBA
-```
-
-### Directory Contents Controller Remap 
-/home/ark/.config/retroarch32/config/remaps/TBA
-
-```
-TBA
+aspect_ratio_index = "22"
 ```
 
 
