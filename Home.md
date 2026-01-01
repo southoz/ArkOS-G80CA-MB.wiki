@@ -10,6 +10,9 @@
 * Decompress it with [7-Zip](https://7-zip.org/download.html)
 <img width="527" height="136" alt="image" src="https://github.com/user-attachments/assets/d3c17020-1d15-4445-b15e-b3a410140bae" />
 
+* Optionally check the extracted image SHA 1 hash
+<img width="725" height="124" alt="image" src="https://github.com/user-attachments/assets/54401f6e-497a-4df7-8c97-816a76eeedf8" />
+
 * Recommend using [Balena Etcher](https://etcher.balena.io/) to flash the extracted image to an SD Card 16GB or Greater.
 <img width="498" height="316" alt="image" src="https://github.com/user-attachments/assets/954dc679-7d41-41eb-8627-d8dfe4f08583" />
 
@@ -17,6 +20,8 @@
   * Copy the dtb file [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz) to the BOOT Partition, 
   * Delete the Panel 8 dtb file called rf3536k4ka.dtb
   * Rename the Panel 9 dtb from rf3536k4ka.dtb.panel9fnfix.1512Mhz to rf3536k4ka.dtb
+<img width="632" height="113" alt="image" src="https://github.com/user-attachments/assets/6325790e-de05-4db5-b921-e4501caca27c" />
+
 * Install the SD-Card into the right-hand TF Slot and power on.
 * Installation will take around 1 to 2 minutes to set up the SD card and expand the Roms Partition
 * Recommend storing your ROMs on a second SD card in the left-hand SD card slot so you don't have to copy them during a firmware update. This card will be automatically recognised and mounted during firmware installation:
