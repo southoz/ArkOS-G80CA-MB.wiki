@@ -1,5 +1,3 @@
-# Firmware Installation
-
 ## Prerequisites
 - A microSD card (16GB or larger, good quality recommended — SanDisk or Kingston work well).
 - A computer with an SD card reader.
