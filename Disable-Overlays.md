@@ -4,6 +4,10 @@
 
 Overlays in RetroArch are visual elements like bezels, frames, or on-screen controls that enhance the aesthetic for retro games, but can sometimes be distracting or unnecessary on handhelds. Disabling them is straightforward and can be done temporarily or persistently via overrides.
 
+<p align="center">
+<img width="700" height="539" alt="image" src="https://github.com/user-attachments/assets/edc3c201-2fa9-4111-a42f-e87f6c061db7" />
+</p>
+
 ### Steps to Disable the Overlay
 
 1. **Launch a Game**: Start any game through EmulationStation or directly in RetroArch to enter the emulation environment where the overlay is active.
@@ -20,6 +24,10 @@ Overlays in RetroArch are visual elements like bezels, frames, or on-screen cont
    - For touch-based overlays (less common on handhelds), ensure **Hide Overlay When Controller is Connected** is enabled if applicable.
 
 5. **Exit and Test**: Press the Function button or back out of the menu and resume the game. The overlay should now be disabled. If it reappears on reload, proceed to saving an override (see below) to make the change persistent.
+
+<p align="centre">
+<img width="700" height="552" alt="image" src="https://github.com/user-attachments/assets/fb8be04c-1145-467f-972b-2ee2a4ec77f4" />
+</p>
 
 ### Making the Disable Persistent (Optional)
 To prevent the overlay from re-enabling in future sessions, save the setting as an override:
