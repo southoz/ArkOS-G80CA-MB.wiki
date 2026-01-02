@@ -1,7 +1,11 @@
 [Home](https://github.com/southoz/ArkOS-G80CA-MB/wiki)
+
 [Amiga (amiga)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-(amiga))
+
 [Amiga CD32 (amigacd32)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-CD32-(amigacd32))
+
 [Amstrad CPC (amstradcpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amstrad-CPC-(amstradcpc))
+
 [Arcade (arcade)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Arcade-(arcade))
 [Atari 2600 (atari2600)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-2600-(atari2600))
 [Atari 5200 (atari5200)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-5200-(atari5200))
