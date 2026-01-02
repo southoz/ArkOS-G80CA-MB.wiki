@@ -8,6 +8,17 @@ To install, copy the contents / required ports and launch script of the Port Pac
 
 [Ports Pack 31122005 Download](https://drive.google.com/file/d/1_RJQNBR_MVWNhaUDOuVX-csVzuvG4Dyi/view?usp=sharing) - Requires Firmware 30122025 for Ships of Harkinan
 
+## Ports
+
+* [Perfect Dark (perfectdark)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#perfect-dark-perfectdark)
+* [Render96EX (render96ex)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#render96ex-render96ex)
+* [Ship of Harkinan (soh)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#ship-of-harkinan-soh)
+* [Ship of Harkinan 2 (soh2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#ship-of-harkinan-2-soh2)
+* [SpaghettiKart (spaghettikart)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#spaghettikart-spaghettikart)
+* [Sonic 1 (sonic1)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#sonic-1-sonic1)
+* [Sonic 2 (sonic2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#sonic-2-sonic2)
+* [Sonic CD (soniccd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports)#sonic-cd-soniccd)
+
 ***
 
 # Perfect Dark (perfectdark)
