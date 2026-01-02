@@ -52,7 +52,7 @@
 <img width="500" height="315" alt="image" src="https://github.com/user-attachments/assets/49c35b43-7e2f-4bfb-8cfe-e6aeaf670a7e" />
 </p>
 
-4. **Panel 9 Devices Only – Important DTB Fix** Skip this step entirely if you have a Panel 8 device.
+4. **Panel 9 Devices Only – Important DTB Fix**  (Skip this step entirely if you have a Panel 8 device.)
 - After flashing, re-insert the SD card (or safely eject + re-insert) — your computer will show a **BOOT** partition.
 - Download the special Panel 9 DTB file: [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz)
 - Copy it to the **BOOT** partition root.
