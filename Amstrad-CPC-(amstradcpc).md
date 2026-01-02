@@ -23,7 +23,6 @@
 | Keyboard Return | X Button (Top) |
 | Keyboard Space | Y Button (Left) |
 | On Secreen Keyboard | Start Button |
-| Crocods Menu | Select Button |
 | Keyboard 1 | L1 Button |
 | Keyboard 2 | R2 Button |
 | Keyboard 3 | L3 Button |
@@ -36,6 +35,17 @@
 | Joystick Down | Left Analogue Down |
 | Joystick Left | Left Analogue Left |
 | Joystick Right | Left Analogue Right |
+
+### Crocodc Internal Menu Controls
+| Action | Key/Combination |
+|-|-|
+| Crocods Menu | Select Button |
+| Select | A Button (Right) |
+| Back | B Button (Bottom) |
+| Up | D-Pad Up |
+| Down | D-Pad Down |
+| Left | D-Pad Left |
+| Right | D-Pad Right |
 
 ### Emulator Controls
 | Action | Key/Combination |
