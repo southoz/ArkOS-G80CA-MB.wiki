@@ -9,6 +9,8 @@
 | Linux Path | /roms/atarist |
 | BIOS File | /bios/tos.img |
 
+* Emulator does not support ZIP files, so unzip all the disk images into the atarist folder.
+
 ***
 
 ## Controls
