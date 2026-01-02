@@ -24,5 +24,5 @@
 ## Helpful hints
 * Black Screen! - Hold the power button for 10 seconds, release, then push for 2 seconds.
 * I used the wrong DTB, and now my screen has fuzzy lines around the border! - Power off, remove the battery, wait 10 minutes, then try with the correct DTB.
-* I don't like the grey overlay or shaders used on handhelds! - See the guide [here](TBA)
+* I don't like the grey overlay or shaders used on handhelds! - See the guide [here](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Disable-Overlays)
 
