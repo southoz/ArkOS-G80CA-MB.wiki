@@ -3,13 +3,16 @@
 ## Firmware
 * Based on the ArkOS K36 Firmware with a modified Panel 8 and Panel 9 DTB file for the function button and 1512Mhz max speed.
 
-## Firmware Installation
+### Firmware Installation
 * Follow the guide [here](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Installation)
 
-## Firmware Enhancements
+### Firmware Enhancements
 * Focus on speed.
 * Cleanup of unused emulators, cores, scripts, logs, etc
 * Added the function button to enable emulator menu access and emulationstation brightness control. 
+
+## Ports
+* Selection of ports configured for the G80CA [here](https://github.com/southoz/ArkOS-G80CA-MB/wiki/G80CA-Joystick)
 
 ## G80CA-MB Limitations
 
