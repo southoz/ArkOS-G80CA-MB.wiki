@@ -20,7 +20,7 @@
 | Atari ST | G80CA-MB |
 |-|-|
 | Joystick Turbo Fire | A Button (Right) |
-| Joystick Fire Up | B Button (Bottom) |
+| Joystick Fire / Mouse Button | B Button (Bottom) |
 | Keyboard Return | X Button (Top) |
 | Keyboard Space | Y Button (Left) |
 | On Secreen Keyboard | Start Button |
@@ -43,8 +43,7 @@
 | Action | Key/Combination |
 |-|-|
 | Hatari Menu | Select Button |
-| Select | A Button (Right) |
-| Back | B Button (Bottom) |
+| Select | B Button (Bottom) |
 | Up | D-Pad Up |
 | Down | D-Pad Down |
 | Left | D-Pad Left |
