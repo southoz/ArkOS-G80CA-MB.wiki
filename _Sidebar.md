@@ -35,7 +35,7 @@
 * [Nintendo DS (nds)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-DS-(nds))
 * [Nintendo Entertainment System (nes)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Entertainment-System-(nes))
 * [Nintendo Famicom (famicom)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Famicom-(famicom))
-* [Nintendo Famicom Disk System (fds)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Famicom-Disk-System(fds))
+* [Nintendo Famicom Disk System (fds)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Famicom-Disk-System-(fds))
 * [Nintendo GameBoy (gb)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-GameBoy-(gb))
 * [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Advanced-(gba))
 * [Nintendo Gameboy Color (gbc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Color-(gbc))
