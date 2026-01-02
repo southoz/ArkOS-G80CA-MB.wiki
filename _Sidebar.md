@@ -1,5 +1,9 @@
 [Home](https://github.com/southoz/ArkOS-G80CA-MB/wiki)
 
+### Guides
+
+* [Firmware Installation](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Installation)
+
 ### Supported Systems
 
 * [Amiga (amiga)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-(amiga))
