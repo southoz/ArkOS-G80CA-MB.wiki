@@ -4,7 +4,7 @@
 
 * [Firmware Installation](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Installation)
 
-### Supported Systems
+### Configured Systems
 
 * [Amiga (amiga)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-(amiga))
 * [Amiga CD32 (amigacd32)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-CD32-(amigacd32))
