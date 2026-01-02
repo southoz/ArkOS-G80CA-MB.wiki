@@ -4,38 +4,80 @@
 * Based on the ArkOS K36 Firmware with a modified Panel 8 and Panel 9 DTB file for the function button and 1512Mhz max speed.
 
 ## Firmware Installation
-1. Download the image from the [releases](https://github.com/southoz/ArkOS-G80CA-MB/releases) 
-<img width="401" height="103" alt="image" src="https://github.com/user-attachments/assets/ebef4832-3180-47e1-93b8-95a1f58cb18e" />
 
+### Prerequisites
+- A microSD card (16GB or larger, good quality recommended — SanDisk or Kingston work well).
+- A computer with an SD card reader.
+- Download tools:
+  - Firmware image → from [GitHub Releases](https://github.com/southoz/ArkOS-G80CA-MB/releases)
+  - 7-Zip (for decompressing) → https://7-zip.org/download.html
+  - Balena Etcher (for flashing) → https://etcher.balena.io/
 
-2. Decompress it with [7-Zip](https://7-zip.org/download.html)
+**Important**: This is for **G80CA-MB** boards (often Panel 8 or Panel 9 variants). Panel 9 devices need an extra DTB tweak after flashing.
+
+### Step-by-Step Installation
+
+1. **Download and Decompress the Firmware**
+
+- Go to https://github.com/southoz/ArkOS-G80CA-MB/releases
+- Download the latest .img.xz (or similar compressed) file.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ebef4832-3180-47e1-93b8-95a1f58cb18e" 
+       width="401" height="103" alt="Firmware download button">
+</p>
+
+- Use 7-Zip to extract it → right-click → 7-Zip → Extract Here from Windows Explorer or open the file in the 7-Zip client.
+
+<p align="center">
 <img width="527" height="136" alt="image" src="https://github.com/user-attachments/assets/d3c17020-1d15-4445-b15e-b3a410140bae" />
+</p>
 
+- You should now have a .img file (e.g., ArkOS_...img).
 
-3. Optionally check the extracted image SHA 1 hash
-<img width="725" height="124" alt="image" src="https://github.com/user-attachments/assets/54401f6e-497a-4df7-8c97-816a76eeedf8" />
+2. **(Optional but recommended) Verify the File**
+- Check the SHA1 hash (listed on the release page) matches your extracted file to ensure no corruption.
 
-
-4. Recommend using [Balena Etcher](https://etcher.balena.io/) to flash the extracted image to an SD Card 16GB or Greater.
+<p align="center">
 <img width="498" height="316" alt="image" src="https://github.com/user-attachments/assets/954dc679-7d41-41eb-8627-d8dfe4f08583" />
+</p>
 
+3. **Flash the Image to the SD Card**
+- Open Balena Etcher.
+- Click **Flash from file** → select your extracted .img.
+- Click **Select target** → choose your SD card (double-check — it will be erased!).
+ - Click **Flash!** and wait (5–15 minutes).
 
-5. If on a Panel 9 device:
-* Copy the dtb file [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz) to the BOOT Partition, 
-* Delete the Panel 8 dtb file called rf3536k4ka.dtb
-* Rename the Panel 9 dtb from rf3536k4ka.dtb.panel9fnfix.1512Mhz to rf3536k4ka.dtb
+<p align="center">
+<img width="527" height="136" alt="image" src="https://github.com/user-attachments/assets/d3c17020-1d15-4445-b15e-b3a410140bae" />
+</p>
+
+4. **Panel 9 Devices Only – Important DTB Fix**
+- After flashing, re-insert the SD card (or safely eject + re-insert) — your computer will show a **BOOT** partition.
+- Download the special Panel 9 DTB file: [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz)
+- Copy it to the **BOOT** partition root.
+- **Delete** the original file named `rf3536k4ka.dtb` (this is the Panel 8 version).
+- **Rename** your new file → from `rf3536k4ka.dtb.panel9fnfix.1512MHz` → to `rf3536k4ka.dtb`.
+
+<p align="center">
 <img width="632" height="113" alt="image" src="https://github.com/user-attachments/assets/6325790e-de05-4db5-b921-e4501caca27c" />
+</p>
 
+   Skip this step entirely if you have a Panel 8 device.
 
-6. Install the SD-Card into the right-hand TF Slot and power on.
+5. **Insert and Boot**
+   - Safely eject the SD card.
+   - Insert it into the **right-hand TF slot** (usually the OS slot on these dual-slot devices — see visuals below).
+   - Power on the device.
+   - First boot will take **1–2 minutes** — it expands partitions and sets up. Be patient!
 
-7. Installation will take around 1 to 2 minutes to set up the SD card and expand the Roms Partition
+### Recommended: Dual SD Card Setup for ROMs (Highly Suggested!)
+Use a second SD card in the **left slot** so ROMs aren't on the OS card (makes updates much easier).
 
-8. Recommend storing your ROMs on a second SD card in the left-hand SD card slot so you don't have to copy them during a firmware update. This card will be automatically recognised and mounted during firmware installation:
-* Format the second card as exFAT
-* Name the new SD-Card EASYROMS
-* Extract the contents of [EASYROMS.zip](https://drive.google.com/file/d/1Tkn4rv_trnzZfxxZE23sAd3qW1402fxI/view?usp=sharing) to the new card.
-* If needed, force the device to use the second card from Emulationstation, Options -> Advanced -> Switch to SD2 for ROMs
+- Format the second card as **exFAT**.
+- Name/volume label it exactly **EASYROMS**.
+- Download and extract [EASYROMS.zip](https://drive.google.com/file/d/1Tkn4rv_trnzZfxxZE23sAd3qW1402fxI/view?usp=sharing) to the root of this card.
+- Insert into **left slot**.
 
 ## Firmware Enhancements
 * Focus on speed.
