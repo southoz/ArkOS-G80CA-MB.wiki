@@ -3,6 +3,7 @@
 ### Guides
 
 * [Firmware Installation](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Installation)
+* [Disable Overlays](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Disable-Overlays)
 
 ### Configured Systems
 
