@@ -2,7 +2,7 @@
 
 | Emulator| [Retroarch](https://github.com/hrydgard/ppsspp) |
 |-------------|------------------------------|
-| Core | Fuse |
+| Core | Crocods |
 | Core Name | [lr-crocods](https://docs.libretro.com/library/crocods/)|
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#amstrad-cpc) |
 | EASYROMS Folder | amstradcpc|
