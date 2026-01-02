@@ -25,7 +25,7 @@ Overlays in RetroArch are visual elements like bezels, frames, or on-screen cont
 
 5. **Exit and Test**: Press the Function button or back out of the menu and resume the game. The overlay should now be disabled. If it reappears on reload, proceed to saving an override (see below) to make the change persistent.
 
-<p align="centre">
+<p align="center">
 <img width="700" height="552" alt="image" src="https://github.com/user-attachments/assets/fb8be04c-1145-467f-972b-2ee2a4ec77f4" />
 </p>
 
