@@ -8,7 +8,7 @@
 | EASYROMS Folder | amstradcpc|
 | Linux Path | /roms/amstradcpc |
 
-* Emulator does not support ZIP files, so unzip all the disk images into the atarist folder.
+* Emulator does not support ZIP files, so unzip all the disk images into the amstradcpc folder.
 
 ***
 
