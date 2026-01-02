@@ -16,6 +16,7 @@
 * [Atari 800 (atari800)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-800-(atari800))
 * [Atari Lynx (atarilynx}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-Lynx-(atarilynx))
 * [Bandai WonderSwan (wonderswan)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-(wonderswan))
+* [Bandai WonderSwan Color (wonderswancolor)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-Color-(wonderswancolor))
 * [CAPCOM Play System 1 (cps1)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-1-(cps1))
 * [CAPCOM Play System 2 (cps2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-2-(cps2))
 * [CAPCOM Play System 3 (cps3)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-3-(cps3))
