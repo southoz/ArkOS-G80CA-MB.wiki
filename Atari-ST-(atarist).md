@@ -67,58 +67,71 @@
 
 ## Retroarch Core options
 
-* Crocods uses a separate configuration file 
-
 ### Core Configuration 
-/home/ark/.crocdos/crocdos.ini
+/home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
-[display]
-color                          = 1
-resize                         = 2
-scanline                       = 0
+TBA
+```
 
+### Core Configuration Directory Overides
+/home/ark/.config/retroarch/config/Hatari/atarist.cfg
 
-[sound]
-enabled                        = 1
+```
+aspect_ratio_index = "22"
+custom_viewport_height = "800"
+video_ctx_scaling = "true"
+video_vsync = "false"
 
+```
 
-[joy]
-up                             = 72
-down                           = 73
-left                           = 74
-right                          = 75
-start                          = 80
-a                              = 76
-b                              = 77
-x                              = 18
-y                              = 47
-l                              = 64
-r                              = 65
-l2                             = 57
-r2                             = 56
+### Core Options Directory Override
+/home/ark/.config/retroarch32/config/Hatari/atarist.opt
 
-
-[menu]
-up                             = empty
-down                           = empty
-left                           = empty
-right                          = empty
-start                          = virtualkeyboard
-a                              = empty
-b                              = empty
-x                              = empty
-y                              = empty
-l                              = empty
-r                              = empty
-l2                             = empty
-r2                             = empty
-
-
-[key]
-emulation                      = 3
-
-[path]
-file                           = /roms/amstradcpc
-
+```
+hatari_autoload_config = "false"
+hatari_autoloadb = "false"
+hatari_emulated_mouse_speed = "2"
+hatari_fastboot = "true"
+hatari_fastfdc = "true"
+hatari_forcerefresh = "2"
+hatari_frameskips = "0"
+hatari_joymousestatus_display = "1"
+hatari_led_status_display = "true"
+hatari_machinetype = "st"
+hatari_mapper_a = "JOYSTICK_TURBOFIRE"
+hatari_mapper_b = "JOYSTICK_FIRE"
+hatari_mapper_down = "JOYSTICK_DOWN"
+hatari_mapper_l = "TOGGLE_VKBS"
+hatari_mapper_l2 = "MOUSE_SLOWER"
+hatari_mapper_l3 = "TOGGLE_JOYMOUSE"
+hatari_mapper_ld = "JOYSTICK_DOWN"
+hatari_mapper_left = "JOYSTICK_LEFT"
+hatari_mapper_ll = "JOYSTICK_LEFT"
+hatari_mapper_lr = "JOYSTICK_RIGHT"
+hatari_mapper_lu = "JOYSTICK_UP"
+hatari_mapper_r = "TOGGLE_VKBP"
+hatari_mapper_r2 = "MOUSE_FASTER"
+hatari_mapper_r3 = "TOGGLE_STATUSBAR"
+hatari_mapper_rd = "---"
+hatari_mapper_right = "JOYSTICK_RIGHT"
+hatari_mapper_rl = "---"
+hatari_mapper_rr = "---"
+hatari_mapper_ru = "---"
+hatari_mapper_select = "TOGGLE_SETTINGS"
+hatari_mapper_start = "TOGGLE_VKBD"
+hatari_mapper_up = "JOYSTICK_UP"
+hatari_mapper_x = "RETROK_RETURN"
+hatari_mapper_y = "RETROK_SPACE"
+hatari_mouse_control_stick = "0"
+hatari_nokeys = "false"
+hatari_nomouse = "false"
+hatari_polarized_filter = "false"
+hatari_ramsize = "1"
+hatari_reset_type = "1"
+hatari_start_in_mouse_mode = "false"
+hatari_tosimage = "default"
+hatari_twojoy = "true"
+hatari_video_crop_overscan = "true"
+hatari_writeprotect_floppy = "off"
 ```
