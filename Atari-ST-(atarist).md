@@ -43,11 +43,11 @@
 | Joystick Left | Left Analogue Left |
 | Joystick Right | Left Analogue Right |
 
-### Crocodc Internal Menu Controls
+### Hatari Internal Menu Controls
 | Action | Key/Combination |
 |-|-|
 | Hatari Menu | Select Button |
-| Select | B Button (Bottom) |
+| Mouse Button | B Button (Bottom) |
 | Up | D-Pad Up |
 | Down | D-Pad Down |
 | Left | D-Pad Left |
