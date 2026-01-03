@@ -62,5 +62,5 @@
 
 ### Advanced
 
-[G80CA Joystick Mapping](https://github.com/southoz/ArkOS-G80CA-MB/wiki/G80CA-Joystick)
-[Working with DTB Files](https://github.com/southoz/ArkOS-G80CA-MB/wiki/z-Working-with-DTB-Files)
+* [G80CA Joystick Mapping](https://github.com/southoz/ArkOS-G80CA-MB/wiki/G80CA-Joystick)
+* [Working with DTB Files](https://github.com/southoz/ArkOS-G80CA-MB/wiki/z-Working-with-DTB-Files)
