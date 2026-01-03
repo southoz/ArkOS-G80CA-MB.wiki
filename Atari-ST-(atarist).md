@@ -17,6 +17,8 @@
 
 ![](https://www.neoteo.com/wp-content/uploads/2011/09/1200px-Atari_1040STf.jpg)
 
+* Most Atari ST games do not boot directly; instead, TOS will boot. Use L3 to go into mouse mode and open the floppy drive with B (mouse click). Double-click the .PRG File to commence.
+
 ### Emulator Game Controls
 
 | Atari ST | G80CA-MB |
