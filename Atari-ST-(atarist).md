@@ -71,7 +71,7 @@
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
-TBA
+NA
 ```
 
 ### Core Configuration Directory Overides
