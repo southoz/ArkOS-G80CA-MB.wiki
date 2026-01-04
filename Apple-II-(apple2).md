@@ -12,7 +12,7 @@
 
 ## Controls
 
-![](https://nationalmaglab.org/media/lhkaewik/apple-ii-plus-switched-on.png)
+![](https://photos5.appleinsider.com/gallery/35247-93685-000-lead-Apple-II-xl.jpg)
 
 ### Emulator Game Controls
 
