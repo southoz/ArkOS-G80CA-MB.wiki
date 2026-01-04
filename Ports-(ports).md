@@ -125,7 +125,7 @@ I went with modern console-like controls because of the port's flexibility.
 | Action | Key/Combination |
 |--------------|------------------------------|
 | Menu  | Start | 
-| Menu Select | Y Button (Left) | 
+| Menu Select | A Button (Right) | 
 | Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
 
@@ -165,9 +165,10 @@ I went with modern console-like controls because of the port's flexibility.
 | Action | Key/Combination |
 |--------------|------------------------------|
 | Menu  | Start | 
-| Menu Select | Y Button (Left) | 
+| Menu Select | A Button (Right) | 
 | Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
+
 
 *** 
 
@@ -205,7 +206,7 @@ I went with modern console-like controls because of the port's flexibility.
 | Action | Key/Combination |
 |--------------|------------------------------|
 | Menu  | Start | 
-| Menu Select | Y Button (Left) | 
+| Menu Select | A Button (Right) | 
 | Menu Back | B Button (Bottom) | 
 | Quit | Start + Select | 
 
