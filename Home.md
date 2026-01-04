@@ -13,7 +13,7 @@
 
 ### Firmware Led Behaviour
 
-The LED on this device is **very basic** and is mainly controlled by hardware and the RK817 power management chip — not by a percentage like on some phones. The Battery Led script from ArkOS has now been disabled as it was operating on pin 77 instead of the GPIO pins in the G80CA-MB. 
+The LED on this device is **very basic** and is mainly controlled by hardware and the RK817 power management chip — not by a percentage like on some phones. The Battery Service, batt_led.servic,  from ArkOS has now been disabled as it was calling battery_warning.py that was operating on GPIO 77 instead of the GPIO pins in the G80CA-MB. 
 
 How the LED works:
 
@@ -24,9 +24,6 @@ How the LED works:
 There is **no smooth colour change** (no yellow/orange), no percentage-based warning before ~10%, and no blinking in everyday use.  
 The LED **only turns red quite late** — when the battery is already very low.  
 Most users rely on the **on-screen percentage** (Settings → Show Battery → Icon + Text) and charge the device when it shows ~20–30% to have a safe margin.
-
-## Ports
-* Selection of ports configured for the G80CA [here](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports))
 
 ## G80CA-MB Limitations
 
