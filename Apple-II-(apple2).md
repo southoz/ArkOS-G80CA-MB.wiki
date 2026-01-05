@@ -18,8 +18,8 @@
 
 | Apple II | G80CA-MB |
 |-------------|------------------------------|
-| Keyboard Space | A Button (Right) |
-| Joystick Fire | B Button (Bottom) |
+| Joystick Fire 2 | A Button (Right) |
+| Joystick Fire 1 | B Button (Bottom) |
 | Keyboard Return | X Button (Top) |
 | Keyboard Space | Y Button (Left) |
 | Keyboard 1 | L1 Button |
