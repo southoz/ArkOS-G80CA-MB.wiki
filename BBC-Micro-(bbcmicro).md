@@ -9,6 +9,7 @@
 | Linux Path | bbcmicro |
 
 - Emulator configured as a BBC Micro Model B+ 128K
+- The emulator will start a game by extracting the text in the last bracket by executing CHAIN"(Text)" when R1 is pushed.
 
 ***
 
