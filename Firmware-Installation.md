@@ -75,6 +75,6 @@ Use a second SD card in the **left slot** so ROMs aren't on the OS card (makes u
 - Bad FLash:
    - Check the hash of the extracted image and ensure it matches the release page.
    - Reflash with Balana Ethcher as described above. Ensure you let the verify stage run and make sure the flash is successful. Users who have used Rufus have reported this issue.
-- Bad SD Card. Users that used
+- Bad SD Card.
    - Users have reported that the issue was resolved by using a different SD card.
 
