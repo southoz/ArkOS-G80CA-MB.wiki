@@ -20,32 +20,29 @@
 
 ### Emulator Game Controls
 
-| Playstation | G80CA-MB |
+| Intellivision | G80CA-MB |
 |-------------|------------------------------|
-| Circle | A Button (Right) |
-| Square | B Button (Bottom) |
-| Triangle | X Button (Top) |
-| Square | Y Button (Left) |
-| Left Sholder | L1 Button |
-| Right Sholder | R1 Button |
-| Left Trigger | L2 Button |
-| Right Trigger | R2 Button |
-| Left Thumb | L3 Button |
-| Right Thumb | R3 Button |
+| Right Action Button | A Button (Right) |
+| Left Action Button | B Button (Bottom) |
+| Top Action Button | Y Button (Left) |
+| Last Keypad Button | X Button (Top) |
+| Mini-Keypad | L1 Button |
+| Mini-Keypad | R1 Button |
+| Keypad Clear | L2 Button |
+| Keypad Enter | R2 Button |
+| Keypad 0 | L3 Button |
+| Keypad 5 | R3 Button |
 | D-Pad Up | D-Pad Up |
 | D-Pad Down | D-Pad Down |
 | D-Pad Left | D-Pad Left |
 | D-Pad Right | D-Pad Right |
-| Start | Start Button |
-| Select | Select Button |
+| Pause Game | Start Button |
+| Controller Swap | Select Button |
 | Left Analog Up | Left Analogue Up |
 | Left Analog Down | Left Analogue Down |
 | Left Analog Left | Left Analogue Left |
 | Left Analog Right | Left Analogue Right |
-| Right Analog Up | Right Analogue Up |
-| Right Analog Down | Right Analogue Down |
-| Right Analog Left | Right Analogue Left |
-| Right Analog Right | Right Analogue Right |
+| Keypad 1-9 | Right Analogue |
 
 ### Emulator Controls
 | Action | Key/Combination |
