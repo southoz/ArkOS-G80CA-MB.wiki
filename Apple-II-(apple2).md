@@ -948,10 +948,239 @@ right_analog_right = numpad6
 
 # If you want to enter Screen Width and Height directly, comment option
 # "Screen factor" above (add # in front of it), and uncomment "Screen
-# Width" and "Screen Height" bellow. For best results, use a height
-# divisible by 192 to avoid more artifacts when using scanline video
+# Width" and "Screen Height" below. For best results, use a height
+# divisible by 192 to avoid more artefacts when using scanline video
 # effects.
 
 #       Screen Width  = 560
 
+```
+
+### Startup Script 
+/usr/local/bin/apple2.sh
+
+```
+#!/bin/bash
+
+##################################################################
+# Apple II script by Slayer366.  Much of this script takes from  #
+# the great work from other launch scripts by Christian Haitian  #
+# and EnsignRutherford.  It has then been revised for Apple II.  #
+##################################################################
+
+sudo chmod 666 /dev/tty0 2>/dev/null
+sudo chmod 666 /dev/tty1 2>/dev/null
+sudo chmod 666 /dev/uinput 2>/dev/null
+
+EMULATOR=$1
+if [ "$#" -gt 2 ]; then
+  GAME="$3"
+else
+  GAME="$2"
+fi
+
+if [[ $EMULATOR == "linapple" ]]; then
+  directory=$(dirname "$GAME" | cut -d "/" -f2)
+  GPTOKEYB="/opt/inttools/gptokeyb -1"
+  export SDL_GAMECONTROLLERCONFIG_FILE="/opt/linapple/gamecontrollerdb.txt"
+  export SDL_GAMECONTROLLERCONFIG="$(cat /opt/linapple/gamecontrollerdb.txt 2>/dev/null)"
+
+  # Safe game name for custom files
+  GAMENAME=$(basename "${GAME%.*}")
+  GAMENAME_SAFE=$(printf '%q' "$GAMENAME")
+
+  custom_gamecontrols_nocase=$(find "/$directory/apple2/controls/" -maxdepth 1 -iname "${GAMENAME_SAFE}.gptk" 2>/dev/null | head -n1)
+
+  custom_linappleconfig_nocase=$(find "/$directory/apple2/conf/" -maxdepth 1 -iname "${GAMENAME_SAFE}.conf" 2>/dev/null | head -n1)
+
+  # Hotkey for Chi/GameForce
+  if grep -q "190000004b4800000010000001010000" /etc/emulationstation/es_input.cfg 2>/dev/null || [[ -e "/dev/input/by-path/platform-gameforce-gamepad-event-joystick" ]]; then
+    export HOTKEY="l3"
+  fi
+
+  # Load controls
+  if [ -f "$custom_gamecontrols_nocase" ]; then
+    echo "Loading custom .gptk: $custom_gamecontrols_nocase" >> /dev/tty1
+    $GPTOKEYB "linapple" -c "$custom_gamecontrols_nocase" &
+  else
+    $GPTOKEYB "linapple" -c "/opt/linapple/controls/linapple.gptk" &
+  fi
+
+  if [[ "${GAME##*.}" =~ ^[sS][hH]$ ]]; then
+    bash "$GAME"
+  elif [[ "${GAME##*.}" =~ ^[aA][pP][pP][lL][eE]2$ ]]; then
+    DISK1=""; DISK2=""; CONF=""; PARAMS=""; APPLE2_BASE_DIR="/$directory/apple2/"
+    dos2unix "$GAME" 2>/dev/null
+    while IFS='=' read -r key value; do
+      key=$(echo "$key" | xargs); value=$(echo "$value" | xargs)
+      case "$key" in
+        DISK1) DISK1="${APPLE2_BASE_DIR}${value}" ;;
+        DISK2) DISK2="${APPLE2_BASE_DIR}${value}" ;;
+        CONF) CONF="${APPLE2_BASE_DIR}conf/${value}" ;;
+      esac
+    done < "$GAME"
+
+    [ -n "$DISK1" ] && PARAMS+=" --d1 \"$DISK1\""
+    [ -n "$DISK2" ] && PARAMS+=" --d2 \"$DISK2\""
+    [ -n "$CONF" ] && PARAMS+=" --conf \"$CONF\""
+
+    if [ -z "$CONF" ] && [ -f "/boot/rk3326-rg351v-linux.dtb" ]; then
+      PARAMS+=" --conf /opt/linapple/conf/invertedjoy.conf"
+    fi
+
+    LD_LIBRARY_PATH=/opt/linapple/libs /opt/linapple/linapple ${PARAMS} --autoboot
+  else
+    BASE_CONF="/opt/linapple/conf/normaljoy.conf"
+    HDD_TEMPLATE="/opt/linapple/conf/hddtemplate.conf"
+
+    if [[ "${GAME,,}" == *.hdv ]]; then
+      TMP_CONF="/tmp/linapple_hdd_$(basename "${GAME%.*}" | tr ' ' '_').conf"
+
+      cp -f "${HDD_TEMPLATE:-$BASE_CONF}" "$TMP_CONF" 2>/dev/null || cp -f "$BASE_CONF" "$TMP_CONF"
+
+      # Replace placeholders
+      ESCAPED_GAME=$(echo "$GAME" | sed 's/[\/&]/\\&/g')
+      sed -i "s/{{HDD1}}/$ESCAPED_GAME/g" "$TMP_CONF"
+      sed -i "s/{{HDD2}}//g" "$TMP_CONF"
+
+      # Ensure enable
+      grep -q "^[[:space:]]*Harddisk Enable[[:space:]]*=[[:space:]]*1" "$TMP_CONF" || echo "        Harddisk Enable = 1" >> "$TMP_CONF"
+
+      echo "→ HDD config: $TMP_CONF" >> /dev/tty1
+      grep "Harddisk Image 1" "$TMP_CONF" >> /dev/tty1
+
+      LD_LIBRARY_PATH=/opt/linapple/libs /opt/linapple/linapple --conf "$TMP_CONF" --autoboot
+
+      rm -f "$TMP_CONF" 2>/dev/null
+    elif [ -f "$custom_linappleconfig_nocase" ]; then
+      LD_LIBRARY_PATH=/opt/linapple/libs /opt/linapple/linapple --conf "$custom_linappleconfig_nocase" --d1 "$GAME" --autoboot
+    elif [ -f "/boot/rk3326-rg351v-linux.dtb" ]; then
+      LD_LIBRARY_PATH=/opt/linapple/libs /opt/linapple/linapple --conf "/opt/linapple/conf/invertedjoy.conf" --d1 "$GAME" --autoboot
+    elif [ -f "/boot/rk3326-gameforce-linux.dtb" ]; then
+      LD_LIBRARY_PATH=/opt/linapple/libs /opt/linapple/linapple --conf "/opt/linapple/conf/chijoy.conf" --d1 "$GAME" --autoboot
+    else
+      LD_LIBRARY_PATH=/opt/linapple/libs /opt/linapple/linapple --conf "/opt/linapple/conf/normaljoy.conf" --d1 "$GAME" --autoboot
+    fi
+  fi
+
+  unset SDL_GAMECONTROLLERCONFIG_FILE SDL_GAMECONTROLLERCONFIG
+  pkill -9 -x gptokeyb 2>/dev/null
+  printf "\033c" > /dev/tty0 2>/dev/null
+  printf "\033c" > /dev/tty1 2>/dev/null
+  sudo systemctl restart oga_events 2>/dev/null &
+
+elif [[ $EMULATOR == "applewin" ]]; then
+  sudo chown ark:ark /home/ark/.applewin/applewin.conf
+  sed -i 's/Last Harddisk Image 1=.*/Last Harddisk Image 1=/' ~/.applewin/applewin.conf
+  if [[ "$2" == *"no-"* ]]; then
+    sudo sed -i 's/Video Style\=.*/Video Style\=0/g' /home/ark/.applewin/applewin.conf
+  else
+    sudo sed -i 's/Video Style\=.*/Video Style\=1/g' /home/ark/.applewin/applewin.conf
+  fi
+  sudo chown ark:ark /home/ark/.applewin/applewin.conf
+  directory=$(dirname "$GAME" | cut -d "/" -f2)
+  GPTOKEYB="/opt/inttools/gptokeyb -1"
+  export SDL_GAMECONTROLLERCONFIG_FILE="/opt/linapple/gamecontrollerdb.txt"
+  export SDL_GAMECONTROLLERCONFIG="$(cat /opt/linapple/gamecontrollerdb.txt)"
+
+  gamecontrols=$(basename "${GAME%.*}")
+  custom_gamecontrols_nocase=$(find "/$directory/apple2/controls" -maxdepth 1 -iname "${gamecontrols}.gptk" | head -n1)
+
+  if grep -q "190000004b4800000010000001010000" /etc/emulationstation/es_input.cfg 2>/dev/null || \
+     [ -e "/dev/input/by-path/platform-gameforce-gamepad-event-joystick" ]; then
+    export HOTKEY="l3"
+  fi
+
+  if [ -f "$custom_gamecontrols_nocase" ]; then
+    $GPTOKEYB "sa2" -c "$custom_gamecontrols_nocase" &
+  else
+    $GPTOKEYB "sa2" -c "/opt/linapple/controls/linapple.gptk" &
+  fi
+
+  if [ ".${GAME##*.}" = ".sh" ] || [ ".${GAME##*.}" = ".SH" ]; then
+    "$GAME"
+  elif [ ".${GAME##*.}" = ".apple2" ] || [ ".${GAME##*.}" = ".APPLE2" ]; then
+    DISK1=""; DISK2=""; PARAMS=""; APPLE2_BASE_DIR="/$directory/apple2/"
+    dos2unix "${GAME}" 2>/dev/null
+    while IFS='=' read -r key value; do
+      key=$(echo "$key" | xargs)
+      value=$(echo "$value" | xargs)
+      case "$key" in
+        DISK1) DISK1="${APPLE2_BASE_DIR}${value}" ;;
+        DISK2) DISK2="${APPLE2_BASE_DIR}${value}" ;;
+        CONF)  CONF="${APPLE2_BASE_DIR}conf/${value}" ;;
+      esac
+    done < "${GAME}"
+    [ -n "$DISK1" ] && PARAMS+=" -1 ${DISK1}"
+    [ -n "$DISK2" ] && PARAMS+=" -2 ${DISK2}"
+    [ -n "$CONF" ]  && PARAMS+=" --conf ${CONF}"
+    LD_LIBRARY_PATH=/opt/applewin/libs /opt/applewin/applewin/sa2 --game-mapping-file /opt/linapple/gamecontrollerdb.txt --fixed-speed --no-imgui ${PARAMS}
+  elif [ ".${GAME##*.}" = ".hdv" ] || [ ".${GAME##*.}" = ".HDV" ]; then
+    LD_LIBRARY_PATH=/opt/applewin/libs /opt/applewin/applewin/sa2 --game-mapping-file /opt/linapple/gamecontrollerdb.txt --fixed-speed --no-imgui --h1 "$GAME"
+    sed -i 's/Last Harddisk Image 1=.*/Last Harddisk Image 1=/' ~/.applewin/applewin.conf
+  else
+    LD_LIBRARY_PATH=/opt/applewin/libs /opt/applewin/applewin/sa2 --game-mapping-file /opt/linapple/gamecontrollerdb.txt --fixed-speed --no-imgui -1 "$GAME"
+  fi
+  unset SDL_GAMECONTROLLERCONFIG_FILE
+  unset SDL_GAMECONTROLLERCONFIG
+  if [[ ! -z $(pidof gptokeyb) ]]; then
+    sudo kill -9 $(pidof gptokeyb) 2>/dev/null
+  fi
+  printf "\033c" >> /dev/tty0
+  printf "\033c" >> /dev/tty1
+  sudo systemctl restart oga_events & 2>/dev/null
+
+elif [[ $EMULATOR == "shamusworld" ]]; then
+  directory=$(dirname "$GAME" | cut -d "/" -f2)
+  GPTOKEYB="/opt/shamusworld/gptokeyb -1"
+  export SDL_GAMECONTROLLERCONFIG_FILE="/opt/shamusworld/gamecontrollerdb.txt"
+  export SDL_GAMECONTROLLERCONFIG="$(cat /opt/shamusworld/gamecontrollerdb.txt)"
+
+  gamecontrols=$(basename "${GAME%.*}")
+  custom_gamecontrols_nocase=$(find "/$directory/apple2/controls" -maxdepth 1 -iname "${gamecontrols}.gptk" | head -n1)
+
+  if [ -f "$custom_gamecontrols_nocase" ]; then
+    $GPTOKEYB "apple2" -c "$custom_gamecontrols_nocase" &
+  else
+    $GPTOKEYB "apple2" -c "/opt/shamusworld/controls/apple2.gptk" &
+  fi
+
+  if [ ".${2##*.}" = ".sh" ] || [ ".${2##*.}" = ".SH" ]; then
+    "$2"
+  elif [ ".${2##*.}" = ".apple2" ] || [ ".${2##*.}" = ".APPLE2" ]; then
+    DISK1=""; PARAMS=""; APPLE2_BASE_DIR="/$directory/apple2/"
+    dos2unix "${2}" 2>/dev/null
+    while IFS='=' read -r key value; do
+      if [ "$key" == "DISK1" ]; then DISK1+=" ${APPLE2_BASE_DIR}${value}"; fi
+    done < "${2}"
+    [ -n "$DISK1" ] && PARAMS+=" ${DISK1}"
+    cd /opt/shamusworld
+    /opt/shamusworld/apple2 ${PARAMS}
+  else
+    cd /opt/shamusworld
+    /opt/shamusworld/apple2 "$2"
+  fi
+  unset SDL_GAMECONTROLLERCONFIG_FILE
+  unset SDL_GAMECONTROLLERCONFIG
+  if [[ ! -z $(pidof gptokeyb) ]]; then
+    sudo kill -9 $(pidof gptokeyb) 2>/dev/null
+  fi
+  printf "\033c" >> /dev/tty0
+  printf "\033c" >> /dev/tty1
+  sudo systemctl restart oga_events & 2>/dev/null
+
+elif [[ $EMULATOR == "retroarch" ]] && [[ $2 == "mess" ]]; then
+  if [ ".${GAME##*.}" = ".hdv" ] || [ ".${GAME##*.}" = ".HDV" ]; then
+    msgbox "This hard drive image will not work with the $EMULATOR mess emulator.  Please change the emulator for this game to applewin then try it again."
+    exit 0
+  fi
+  directory=$(dirname "$GAME" | cut -d "/" -f2)
+  /usr/local/bin/"$EMULATOR" -v -L /home/ark/.config/"$EMULATOR"/cores/"$2"_libretro.so "apple2e -rp /$directory/bios -gameio joy -flop1 \"$3\""
+else
+  if [ ".${GAME##*.}" = ".hdv" ] || [ ".${GAME##*.}" = ".HDV" ]; then
+    msgbox "This hard drive image will not work with the $EMULATOR emulator.  Please change the emulator for this game to applewin then try it again."
+    exit 0
+  fi
+  LD_LIBRARY_PATH=/opt/applewin/libs/ /usr/local/bin/"$EMULATOR" -L /home/ark/.config/"$EMULATOR"/cores/"$2"_libretro.so "$3"
+fi
 ```
