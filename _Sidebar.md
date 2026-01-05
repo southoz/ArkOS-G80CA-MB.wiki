@@ -55,6 +55,7 @@
 * [Apple II (apple2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Apple-II-(apple2))
 * [Atari 800 (atari800)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-800-(atari800))
 * [Atari ST (atarist}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-ST-(atarist))
+* [BBC Micro (bbcmicro}]https://github.com/southoz/ArkOS-G80CA-MB/wiki/BBC-Micro-(bbcmicro))
 * [Commodore 64 (c64)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Commodore-64-(c64))
 * [MSX (msx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX-(msx))
 * [MSX2 (msx2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX2-(msx2))
