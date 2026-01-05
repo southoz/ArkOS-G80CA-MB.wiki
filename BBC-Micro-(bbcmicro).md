@@ -23,8 +23,8 @@
 
 | BBC Micro | G80CA-MB |
 |-------------|------------------------------|
-| Keyboard Space | A Button (Right) |
-| Joystick Fire | B Button (Bottom) |
+| Joystick Fire | A Button (Right) |
+| Keyboard Space | B Button (Bottom) |
 | Keyboard Return | X Button (Top) |
 | Keyboard Escape | Y Button (Left) |
 | Keyboard 1 | L1 Button |
