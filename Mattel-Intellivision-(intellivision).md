@@ -1,6 +1,6 @@
 ## Emulator Details
 
-| Emulator| [Retroarch](https://github.com/hrydgard/ppsspp) |
+| Emulator| [Retroarch32](https://github.com/hrydgard/ppsspp) |
 |-------------|------------------------------|
 | Core | FreeIntv |
 | Core Name | [lr-freeintv](https://docs.libretro.com/library/freeintv/) |
@@ -64,32 +64,14 @@
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
-TBA
+NA
 ```
 
 ### Core Configuration Directory Overides
-/home/ark/.config/retroarch/config/Fuse/zxspectrum.cfg
+/home/ark/.config/retroarch32/config/FreeIntv/intellivision.cfg
 
 ```
-TBA
+aspect_ratio_index = "22"
+state_slot = "0"
+video_ctx_scaling = "true"
 ```
-
-### Core Options Directory Override
-/home/ark/.config/retroarch32/config/Fuse/zxspectrum.opt
-
-```
-TBA
-```
-
-### Directory Contents Controller Remap 
-/home/ark/.config/retroarch/config/remaps/TBA/TBA.rmp
-
-```
-TBA
-```
-
-### Directory Content Shader
-/home/ark/.config/retroarch/config/Gambatte/gb.glslp
-
-```
-TBA
