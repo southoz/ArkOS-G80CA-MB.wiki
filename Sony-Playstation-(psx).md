@@ -142,6 +142,15 @@ pcsx_rearmed_spuirq = "disabled"
 pcsx_rearmed_vibration = "enabled"
 ```
 
+### Core Configuration Directory Overides
+/home/ark/.config/retroarch/config/PCSX-ReARMed/psx.cfg
+
+```
+input_analog_deadzone = "0.200000"
+input_analog_sensitivity = "0.600000"
+state_slot = "0"
+```
+
 ### PSX Rearmed Controller Remap 
 /home/ark/.config/retroarch32/config/remaps/TBA
 
