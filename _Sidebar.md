@@ -18,6 +18,7 @@
 * [Atari 2600 (atari2600)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-2600-(atari2600))
 * [Atari 5200 (atari5200)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-5200-(atari5200))
 * [Atari 7800 (atari7800)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-7800-(atari7800))
+* [Mattel Intellivision (intellivision)]https://github.com/southoz/ArkOS-G80CA-MB/wiki/Mattel-Intellivision-(intellivision))
 * [NEC PCE Engine (pcengine)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PCE-Engine-(pcengine))
 * [NEC PC Engine CD (pcenginecd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PC-Engine-CD-(pcenginecd))
 * [NEC Turbografx 16 (turbografx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-(turbografx))
