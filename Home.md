@@ -11,6 +11,9 @@
 ### Firmware Installation
 * Follow the guide [here](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Installation)
 
+### Firmware Upgrade
+* Follow the guide [here](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Upgrade-Guide)
+
 ### Firmware Led Behaviour
 
 The LED on this device is **very basic** and is mainly controlled by hardware and the RK817 power management chip — not by a percentage like on some phones. The Battery Service, batt_led.servic,  from ArkOS has now been disabled as it was calling battery_warning.py that was operating on GPIO 77 instead of the GPIO pins in the G80CA-MB. 
