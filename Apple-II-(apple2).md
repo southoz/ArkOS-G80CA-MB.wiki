@@ -39,10 +39,10 @@
 | Joystick Down | Left Analogue Down |
 | Joystick Left | Left Analogue Left |
 | Joystick Right | Left Analogue Right |
-| Keyboard a | Left Analogue Up |
-| Keyboard z | Left Analogue Down |
-| numpad4 | Left Analogue Left |
-| numpad6 | Left Analogue Right |
+| Keyboard a | Right Analogue Up |
+| Keyboard z | Right Analogue Down |
+| numpad4 | Right Analogue Left |
+| numpad6 | Right Analogue Right |
 
 *** 
 
