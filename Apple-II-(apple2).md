@@ -21,24 +21,28 @@
 | Keyboard Space | A Button (Right) |
 | Joystick Fire | B Button (Bottom) |
 | Keyboard Return | X Button (Top) |
-| Keyboard Escape | Y Button (Left) |
-| Keyboard F1 | L1 Button |
-| Switch Joyport | R1 Button |
-| Turbo Button | L2 Button |
+| Keyboard Space | Y Button (Left) |
+| Keyboard 1 | L1 Button |
+| Keyboard 2 | R1 Button |
+| Keyboard n | L2 Button |
+| Keyboard y | R2 Button |
+| Keyboard j | L3 Button |
+| Pause | R3 Button |
+| Keyboard Escape | Start Button |
+| F3 - Open Disk Select | Select Button |
+| F1 - Help Menu | Function Button |
 | Joystick Up | D-Pad Up |
 | Joystick Down | D-Pad Down |
 | Joystick Left | D-Pad Left |
 | Joystick Right | D-Pad Right |
-| Virtual Keyboard | Start Button |
-| Virtual Statusbar | Select Button |
 | Joystick Up | Left Analogue Up |
 | Joystick Down | Left Analogue Down |
 | Joystick Left | Left Analogue Left |
 | Joystick Right | Left Analogue Right |
-| Mouse Up | Right Analogue Up |
-| Mouse Down | Right Analogue Down |
-| Mouse Left | Right Analogue Left |
-| Mouse Right | Right Analogue Right |
+| Keyboard a | Left Analogue Up |
+| Keyboard z | Left Analogue Down |
+| numpad4 | Left Analogue Left |
+| numpad6 | Left Analogue Right |
 
 *** 
 
@@ -48,16 +52,17 @@
 /opt/linapple/controls/linapple.gptk
 
 ```
-back = esc
-start = enter
+guide = f1
+back = f3
+start = esc
 a = \"
 b = \"
-x = 1
-y = 2
-l1 = r
+x = enter
+y = space
+l1 = 1
 l2 = n
 l3 = j
-r1 = space
+r1 = 2
 r2 = y
 r3 = pause
 up = up
@@ -73,7 +78,6 @@ right_analog_down = z
 right_analog_left = numpad4
 right_analog_right = numpad6
 ```
-
 
 ### Disk Configuration 
 /opt/linapple/conf/normaljoy.conf
