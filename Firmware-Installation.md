@@ -69,4 +69,12 @@ Use a second SD card in the **left slot** so ROMs aren't on the OS card (makes u
 - Name/volume label it exactly **EASYROMS**.
 - Download and extract [EASYROMS.zip](https://drive.google.com/file/d/1Tkn4rv_trnzZfxxZE23sAd3qW1402fxI/view?usp=sharing) to the root of this card.
 - Insert into **left slot**.
-- If the system is not reading from the second SD card selection "Options" -> "Advanced" -> "Switch to SD2 for ROMs" 
+- If the system is not reading from the second SD card, select "Options" -> "Advanced" -> "Switch to SD2 for ROMs" 
+
+## Stuck on Logo During First Boot
+- Possibly a bad flash:
+   - Check the hash of the extracted image and ensure it matches the release page.
+   - Reflash with Balana Ethcher as described above. Let the verify stage run and ensure the flash is sucessful.
+- Bad SD Card
+   - Users have reported that the issue was resolved by using a different SD-Card.
+
