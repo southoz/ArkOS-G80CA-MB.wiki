@@ -61,8 +61,8 @@ If your ROMs are stored on the OS card's ROMs partition, you must back them up f
 1. **Backup Your ROMs**
    - Safely shut down your device (Options → Shutdown).
    - Remove the SD card from the right-hand TF slot and insert it into your computer.
-   - Your computer should show multiple partitions: **BOOT** (small, for system files) and **ROMS** (larger, where your games are stored). If partitions don't mount automatically, use a tool like Disk Management (Windows) or Disk Utility (macOS) to access them.
-   - Open the **ROMS** partition (it may appear as a drive labelled ROMS or similar).
+   - Your computer should show multiple partitions: **BOOT** (small, for system files) and **EASYROMS** (larger, where your games are stored). If partitions don't mount automatically, use a tool like Disk Management (Windows) or Disk Utility (macOS) to access them.
+   - Open the **EASYROMS** partition (it may appear as a drive labelled ROMS or similar).
    - Copy all contents (ROM files, folders, saves, etc.) to a folder on your computer. This may take time depending on size — ensure the backup is complete and verified.
 
 2. **Download and Decompress the New Firmware**
@@ -90,8 +90,8 @@ If your ROMs are stored on the OS card's ROMs partition, you must back them up f
 
 6. **Restore Your ROMs**
    - After flashing (and DTB fix if needed), safely eject and re-insert the SD card.
-   - The new setup will have fresh partitions: **BOOT** and a new empty **ROMS** partition (created/expanded on first boot, but accessible now).
-   - Open the **ROMS** partition.
+   - The new setup will have fresh partitions: **BOOT** and a new empty **EASYROMS** partition (created/expanded on first boot, but accessible now).
+   - Open the **EASYROMS** partition.
    - Copy your backed-up ROM contents back into it. Preserve the folder structure (e.g., if ROMs were in subfolders like /nes or /snes, recreate that).
    - Safely eject the SD card.
 
