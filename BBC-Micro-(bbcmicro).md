@@ -66,33 +66,39 @@
 /home/ark/.config/retroarch/retroarch-core-options.cfg
 
 ```
-TBA
+NA
 ```
 
 ### Core Configuration Directory Overides
-/home/ark/.config/retroarch/config/Fuse/zxspectrum.cfg
+/home/ark/.config/retroarch/config/b2/bbcmicro.cfg
 
 ```
-TBA
+aspect_ratio_index = "22"
+video_ctx_scaling = "true"
 ```
 
 ### Core Options Directory Override
-/home/ark/.config/retroarch32/config/Fuse/zxspectrum.opt
+/home/ark/.config/retroarch32/config/b2/bbcmicro.cfg
 
 ```
-TBA
+b2_autoboot = "true"
+b2_joypad_A = "None"
+b2_joypad_B = "Space"
+b2_joypad_Down = "Cursor down"
+b2_joypad_L = "1"
+b2_joypad_L2 = "n"
+b2_joypad_L3 = "j"
+b2_joypad_Left = "Cursor left"
+b2_joypad_R = "2"
+b2_joypad_R2 = "y"
+b2_joypad_R3 = "Break"
+b2_joypad_Right = "Cursor right"
+b2_joypad_Select = "None"
+b2_joypad_Start = "None"
+b2_joypad_Up = "Cursor up"
+b2_joypad_X = "Return"
+b2_joypad_Y = "Escape"
+b2_model = "B+128"
 ```
 
-### Directory Contents Controller Remap 
-/home/ark/.config/retroarch/config/remaps/TBA/TBA.rmp
-
-```
-TBA
-```
-
-### Directory Content Shader
-/home/ark/.config/retroarch/config/Gambatte/gb.glslp
-
-```
-TBA
 
