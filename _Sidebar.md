@@ -38,6 +38,7 @@
 * [Sega Dreamcast (dc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Dreamcast-(dc))
 * [SNK Neo Geo (neogeo)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-(neogeo))
 * [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-CD-(neogeocd))
+* [Sony Playstation (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sony-Playstation-(psx))
 ### Handheld Systems
 * [Atari Lynx (atarilynx}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-Lynx-(atarilynx))
 * [Bandai WonderSwan (wonderswan)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-(wonderswan))
