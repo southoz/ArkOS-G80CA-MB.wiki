@@ -12,8 +12,8 @@
 
 ## Controls
 
-<p center="align>
-<img width="512" height="365" alt="image" src="https://github.com/user-attachments/assets/3640062a-f877-4782-82cd-dfd2db902650" />
+<p align="center">
+<img width="768" height="548" alt="image" src="https://github.com/user-attachments/assets/3640062a-f877-4782-82cd-dfd2db902650" />
 </p>
 
 ### Emulator Game Controls
