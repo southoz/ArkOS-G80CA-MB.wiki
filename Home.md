@@ -21,8 +21,8 @@ The LED on this device is **very basic** and is mainly controlled by hardware an
 How the LED works:
 
 - **Blue** = normal operation (device is on and battery is not critically low)
-- **Red / Pink** = charging (when plugged in)
 - **Red** = low battery warning (appears when the battery reaches ~10% or critically low voltage)
+- **Red / Pink** = charging (when plugged in)
 
 There is **no smooth colour change** (no yellow/orange), no percentage-based warning before ~10%, and no blinking in everyday use.  
 The LED **only turns red quite late** — when the battery is already very low.  
