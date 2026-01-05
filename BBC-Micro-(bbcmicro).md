@@ -27,15 +27,16 @@
 | Joystick Fire | B Button (Bottom) |
 | Keyboard Return | X Button (Top) |
 | Keyboard Escape | Y Button (Left) |
-| Keyboard F1 | L1 Button |
-| Switch Joyport | R1 Button |
-| Turbo Button | L2 Button |
-| Joystick Up | D-Pad Up |
-| Joystick Down | D-Pad Down |
-| Joystick Left | D-Pad Left |
-| Joystick Right | D-Pad Right |
-| Virtual Keyboard | Start Button |
-| Virtual Statusbar | Select Button |
+| Keyboard 1 | L1 Button |
+| Keyboard 2 | R1 Button |
+| Keyboard n | L2 Button |
+| Keyboard y | r2 Button |
+| Keyboard Up Arrow | D-Pad Up |
+| Keyboard Down Arrow | D-Pad Down |
+| Keyboard Left Arrow | D-Pad Left |
+| Keyboard Right Arrow | D-Pad Right |
+| TBA | Start Button |
+| TBA| Select Button |
 | Joystick Up | Left Analogue Up |
 | Joystick Down | Left Analogue Down |
 | Joystick Left | Left Analogue Left |
